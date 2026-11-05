@@ -35,13 +35,20 @@ __pycache__/
 *.tar
 *.tar.gz
 *.tgz
+*.gz
+*.7z
+*.pkl
+*.pickle
+*.h5
 *.log
 *.tmp
+*.bak
+nohup.out
 
 # Local models, training data, caches, and run outputs
 /.cache/
 /ds/
-/models/
+/data/models/
 /outputs/
 /finetune/.cache/
 /finetune/outputs/
@@ -59,6 +66,8 @@ service_account*.json
 
 # Local editor settings and diagnostic notes
 /.vscode/
-/PENMAN_WARNINGS.md
+/.idea/
+/.claude/
+/archive/notes/PENMAN_WARNINGS.md
 Thumbs.db
 .DS_Store
