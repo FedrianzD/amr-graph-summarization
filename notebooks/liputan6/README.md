@@ -6,15 +6,37 @@ execution contracts differ, not because one is a backup of the other.
 
 | Notebook | Environment | Purpose |
 | --- | --- | --- |
-| `amr_parse_id2id_abdi_kaggle_documents.ipynb` | Kaggle GPU | Parse into SQLite and resume by committed sentence IDs. |
-| `amr_parse_id2id_abdi_gcp_fixed.ipynb` | GCP/local GPU | SQLite parser with persistent output, encoder bounds and truncation logging. |
-| `documents_to_sqlite_kaggle.ipynb` | Kaggle CPU | Convert existing document text files to the parser's SQLite schema. |
-| `build_smatch_adjacency_kaggle.ipynb` | Kaggle CPU | Parallel SMATCH adjacency from ZIP/folder input, resumable output. |
-| `build_smatch_adjacency_gcp.ipynb` | GCP CPU | Adjacency with completeness checks against the parser's Parquet. |
-| `check_extractive_vs_smatch_colab.ipynb` | Colab/local | Compare oracle indices, strongest pair, and highest weighted degree. |
-| `train_gcn.ipynb` | Local | PyG GCNConv pilot training and optional test evaluation. |
+| `kaggle/amr_parse_id2id_abdi_kaggle_documents.ipynb` | Kaggle GPU | Parse into SQLite and resume by committed sentence IDs. |
+| `gcp/amr_parse_id2id_abdi_gcp_fixed.ipynb` | GCP/local GPU | SQLite parser with persistent output, encoder bounds and truncation logging. |
+| `kaggle/documents_to_sqlite_kaggle.ipynb` | Kaggle CPU | Convert existing document text files to the parser's SQLite schema. |
+| `kaggle/build_smatch_adjacency_kaggle.ipynb` | Kaggle CPU | SQLite AMR reader, resume existing NPZ, compute missing documents in batches and atomically merge after every batch. |
+| `gcp/build_smatch_adjacency_gcp.ipynb` | GCP/Colab CPU | Same SQLite-to-NPZ batch workflow with persistent output paths and source completeness checks. |
+| `colab/check_extractive_vs_smatch_colab.ipynb` | Colab/local | Compare oracle indices, strongest pair, and highest weighted degree. |
+| `local/train_gcn.ipynb` | Local | PyG GCNConv pilot training and optional test evaluation. |
+| `colab/train_gcn_colab_e037_e055.ipynb` | Colab GPU | Load shared data once, then run E037–E055 in separate experiment cells; save checkpoints and results directly to Drive. |
+| `local/train_gcn_local_e037_e055.ipynb` | Local GPU | Same E037–E055 sections with the generate_amr kernel, local shared bundle and results under runs/e037-e055-local. |
+
+For E041–E055, upload the existing `artifacts/E022/inputs` bundle to Drive, set
+`BUNDLE_ON_DRIVE` and `RESULTS_ON_DRIVE` in the notebook, select GPU/high-RAM,
+and Run all. Runner code and E024 reference evidence are embedded. Full details
+and the experiment matrix are in `archive/plans/EXPERIMENT_PLAN_E041_E055.md`. Completed runs
+are verified before skipping; partial runs are preserved and stop the queue.
+
+For the local version, select the `generate_amr` Conda kernel and check
+`PROJECT_ROOT`, `BUNDLE`, `REFERENCE`, and `RESULTS` in its setup cell. It uses
+the existing local full-cohort bundle and historical E030–E036 results. No Drive
+mount or installation cell is needed. Keep the computer awake during training.
 
 ## Parser setup
+
+For the adjacency notebooks set `AMR_DATABASES`, `CURRENT_NPZ`, `OUTPUT_ROOT`,
+and either complete sentence-level `SOURCE_TABLE` or canonical `SOURCE_ROOT`.
+`BATCH_DOCUMENTS=1000` commits after each thousand missing complete documents;
+`MAX_DOCUMENTS=10` is a smoke test, set None for the full run. Existing output NPZ
+takes precedence on rerun. A read-only Kaggle input NPZ is first copied into the
+writable output folder. The standalone code is embedded in each notebook.
+Source alignment is required to detect documents missing their last sentences.
+Batch errors are logged; successful matrices are merged before stopping.
 
 Model: `abdiharyadi/mbart-en-id-smaller-indo-amr-parsing-translated-nafkhan`.
 It receives Indonesian text directly; translation is not needed.
@@ -26,7 +48,7 @@ conda run --name generate_amr python scripts/prepare_kaggle_datasets.py
 conda run --name generate_amr python scripts/liputan6/liputan6_to_csv.py --mode sentence
 ```
 
-Attach `artifacts/kaggle/amr-code-modules.zip`, the sentence table, and previous
+Attach `artifacts/shared/kaggle-code/amr-code-modules.zip`, the sentence table, and previous
 graph output if resuming. Set the notebook's explicit paths to the actual mounts.
 Use the corrected Parquet when configured for Parquet; the table builder above
 produces CSV, not Parquet. Kaggle outputs must be under `/kaggle/working`, not
@@ -69,7 +91,7 @@ examples. Start adjacency runs with `MAX_DOCUMENTS = 10`.
 ## Training
 
 ```powershell
-conda run --name generate_amr jupyter notebook notebooks/liputan6/train_gcn.ipynb
+conda run --name generate_amr jupyter notebook notebooks/liputan6/local/train_gcn.ipynb
 ```
 
 The notebook is the only maintained training entry point and uses PyG
@@ -77,14 +99,14 @@ The notebook is the only maintained training entry point and uses PyG
 `archive/scripts/train_gcn_dense.py`; its checkpoints are not interchangeable
 with PyG checkpoints. Do not regenerate this notebook with the archived generator.
 
-Current experiment: top 10,000 AMR-complete train documents ranked by `prob_yes_factuality`
+Current experiment: top 50,000 AMR-complete train documents ranked by `prob_yes_factuality`
 in `data/liputan6/faktualitas_lip6_v2.csv`; canonical dev is validation, canonical
 test is held out. The CSV's `factuality` column is binary and is not the ranking
 score. Ties use lexicographic document ID. `amr_graphs/sqlite/train.sqlite`
 is checked against canonical `clean_article`: exactly one graph for each index
 `0..n-1`, no extra indices, and matching sentence IDs. Incomplete/misaligned
 documents are excluded before selection. This checks coverage, not semantic AMR
-quality. Candidates are checked in score order until 10,000 pass; lower-ranked
+quality. Candidates are checked in score order until 50,000 pass; lower-ranked
 candidates after that cutoff are not audited. Missing selected features/matrices
 still stop the run rather than silently changing the cohort.
 
@@ -97,23 +119,38 @@ available, with individual `{split}/{doc_id}.npy` as fallback.
 
 The notebook generates greedy ROUGE-1 F1 labels from `clean_summary` (not the
 existing `extractive_summary`), with resumable content-keyed oracle caches.
-The current E002 default caps oracle labels at two sentences (`ORACLE_MAX_SENTENCES=2`),
+The current E008–E015 presets cap oracle labels at two sentences (`ORACLE_MAX_SENTENCES=2`),
 stopping earlier when no improvement is possible. Set the cap to `None` only
 with a separate output directory to reproduce the unlimited-label E001 policy.
-It trains `768→256→256` GCN layers with a projected outer residual and an MLP
-`256→128→1`. Weighted BCE uses class counts from the selected train data only.
+The default E016 appends 16 sinusoidal sentence-position features to raw
+768-dimensional SBERT vectors, resetting indices for each document. It trains
+`784→256→256` GCN layers with a projected outer residual and an MLP
+`512→128→1` over concatenated first/second-layer representations. Weighted BCE uses class counts from the selected train data only.
 Dev macro ROUGE-1 F1 selects `best.pt`; `last.pt` is also saved. Prediction is
 ranked top-2 with trigram blocking, without a positive-score threshold.
 
-E001 artifacts are retained under `runs/pyg-gcn-top10000-factuality/`. Current
-E002 outputs use `runs/pyg-gcn-top10000-factuality-oracle2/`: selection/split manifests,
-configuration, input errors, oracle caches, history, and checkpoints. The files
+The portable Colab runner (`scripts/liputan6/train_colab_e016.py`) uses the same
+training cell with the `last.pt` save removed, as requested. Its Drive output
+therefore retains only `best.pt` plus metrics, predictions, logs, configuration,
+and source snapshots. Input staging checks chunk and complete-shard SHA-256
+hashes before training; the frozen cohort and capped-two labels are retained.
+
+E001/E002 artifacts remain in their separate 10k run directories. Current
+E016 defaults to `runs/E016/s42/`; every preset has a separate output:
+selection/split manifests, configuration, input identities/errors, history,
+checkpoints, and dev predictions. The presets use E007's frozen cohort and
+validated oracle caches. See [the exact plan](../../archive/plans/EXPERIMENT_PLAN_E008_E015.md)
+and the [sequential runner](../../scripts/liputan6/run_gcn_experiments.py). The files
 `train_amr_eligibility_checked.csv` and `train_amr_excluded.csv` record the
 checked candidates and exclusion reasons. Activate
 `RUN_TEST_EVALUATION` only after model choices are fixed. The final cell writes
 test ROUGE and predictions directly, without requiring the separate ROUGE CLI.
 Test evaluation can run independently after the imports/config/helpers/model
-cells. Older PyG/dense checkpoint architectures are not compatible.
+cells. E008–E015 overrides retain the original 768-dimensional behavior and
+configuration contracts; E016 requires a newly trained 784-input checkpoint.
+Canonical preprocessing and macro ROUGE F1/no stemming match Lina's scripts.
+The two-sentence oracle cap is intentionally retained for this position-only
+comparison; Lina's unlimited labeling is a separate experimental policy.
 
 See [EXPERIMENTS.md](../../EXPERIMENTS.md) for the exact comparison protocol and results.
 

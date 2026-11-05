@@ -1,17 +1,17 @@
 # Notebooks
 
-The six maintained workflow notebooks live in [`liputan6/`](liputan6/README.md).
+The maintained workflow notebooks live in [`liputan6/`](liputan6/README.md).
 They remain self-contained so they can be uploaded to Kaggle or Colab without
 importing project scripts (the AMR parser still needs the custom model modules).
 
 | Task | Notebook |
 | --- | --- |
-| Parse AMR, one file per document, Kaggle | [Document parser](liputan6/amr_parse_id2id_abdi_kaggle_documents.ipynb) |
-| Parse AMR, GCP/local GPU | [GCP parser](liputan6/amr_parse_id2id_abdi_gcp_fixed.ipynb) |
-| Build SMATCH adjacency, Kaggle | [Kaggle adjacency](liputan6/build_smatch_adjacency_kaggle.ipynb) |
-| Build SMATCH adjacency, GCP | [GCP adjacency](liputan6/build_smatch_adjacency_gcp.ipynb) |
-| Compare extractive oracle with SMATCH | [Analysis](liputan6/check_extractive_vs_smatch_colab.ipynb) |
-| Pilot PyG GCN training | [Training](liputan6/train_gcn.ipynb) |
+| Parse AMR, one file per document, Kaggle | [Document parser](liputan6/kaggle/amr_parse_id2id_abdi_kaggle_documents.ipynb) |
+| Parse AMR, GCP/local GPU | [GCP parser](liputan6/gcp/amr_parse_id2id_abdi_gcp_fixed.ipynb) |
+| Build SMATCH adjacency, Kaggle | [Kaggle adjacency](liputan6/kaggle/build_smatch_adjacency_kaggle.ipynb) |
+| Build SMATCH adjacency, GCP | [GCP adjacency](liputan6/gcp/build_smatch_adjacency_gcp.ipynb) |
+| Compare extractive oracle with SMATCH | [Analysis](liputan6/colab/check_extractive_vs_smatch_colab.ipynb) |
+| Pilot PyG GCN training | [Training](liputan6/local/train_gcn.ipynb) |
 
 Single-document inspection is in
 [`diagnostics/document_pairwise_smatch.ipynb`](diagnostics/document_pairwise_smatch.ipynb).
