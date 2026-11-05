@@ -19,7 +19,7 @@ SOURCE = ROOT / "data/liputan6/source/Liputan6/liputan6/liputan6_data/canonical"
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--predictions", type=Path, default=ROOT / "runs/pyg-gcn-top10000-factuality/test_predictions.jsonl")
+    parser.add_argument("--predictions", type=Path, default=ROOT / "runs/E001/s42/test_predictions.jsonl")
     parser.add_argument("--source-root", type=Path, default=SOURCE)
     parser.add_argument("--split", choices=["dev", "test"], default="test")
     parser.add_argument("--output", type=Path, default=None)

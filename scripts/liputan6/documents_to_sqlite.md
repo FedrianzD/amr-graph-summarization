@@ -18,7 +18,7 @@ dev/test archives, replace `data/liputan6/amr_graphs/extracted/dev` with
 avoids opening hundreds of thousands of separate files. No extraction or
 temporary text files are needed. Existing SQLite rows are checked for equality.
 
-Upload `notebooks/liputan6/documents_to_sqlite_kaggle.ipynb` to Kaggle and
+Upload `notebooks/liputan6/kaggle/documents_to_sqlite_kaggle.ipynb` to Kaggle and
 attach the dataset containing your graph files. Edit `INPUT_DIR`, `SPLIT`, and
 `OUTPUT_DB` for one split at a time, then run all cells. No GPU or
 model download is required. The notebook contains the converter itself.
@@ -83,5 +83,5 @@ Local CLI and checks (from the repository root):
 
 ```powershell
 conda run --name generate_amr python scripts/liputan6/documents_to_sqlite.py --input-dir path/to/train --output artifacts/train.sqlite
-conda run --name generate_amr python tests/verify_sqlite_conversion.py
+conda run --name generate_amr python codex/checks/verify_sqlite_conversion.py
 ```

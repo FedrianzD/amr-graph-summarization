@@ -10,7 +10,7 @@ from pathlib import Path
 
 
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
-OUTPUT_DIR = PROJECT_ROOT / "artifacts/kaggle"
+OUTPUT_DIR = PROJECT_ROOT / "artifacts/shared/kaggle-code"
 
 
 def create_code_modules_zip():
@@ -68,7 +68,7 @@ def main():
     print("\nLiputan6 Kaggle setup:")
     print("1. Upload amr-code-modules.zip and your Liputan6 sentence table.")
     print("2. Attach previous SQLite output and set PREV_DB (or migrate text via PREV_DIR).")
-    print("3. Upload notebooks/liputan6/amr_parse_id2id_abdi_kaggle_documents.ipynb.")
+    print("3. Upload notebooks/liputan6/kaggle/amr_parse_id2id_abdi_kaggle_documents.ipynb.")
     print("4. Set explicit paths, enable GPU/internet, and run the reference smoke tests.")
     print("The checkpoint is downloaded at runtime unless you configure a local copy.")
 
