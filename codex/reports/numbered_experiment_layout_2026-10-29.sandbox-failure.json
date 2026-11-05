@@ -1,0 +1,33 @@
+{
+  "root": "D:\\Github\\generate_amr",
+  "state": "rolled-back",
+  "moves": [
+    {
+      "from": "runs/baseline-smoke",
+      "to": "runs/_archive/smoke/baseline-smoke",
+      "kind": "smoke-test-history",
+      "state": "rolled-back after sandbox denied junction creation; source restored",
+      "files": 3,
+      "verified_files": 3,
+      "protected": [
+        {
+          "path": "best.pt",
+          "bytes": 1054385,
+          "sha256": "aac418f94837bec5a75291301b3af68eda72839da2465c30d42d5885280e7117"
+        },
+        {
+          "path": "history.json",
+          "bytes": 167,
+          "sha256": "d29915e953455a054003eb7473894ea3023fd1a7ca07afd5b2544d12be2c528f"
+        },
+        {
+          "path": "split.json",
+          "bytes": 359,
+          "sha256": "11f0fa28d6e7b8794ed801212c6f1073948b6e2365f98be40058e92f52ed6c20"
+        }
+      ]
+    }
+  ],
+  "compatibility": "Old paths are hidden Windows junctions; targets are physical numbered/category folders",
+  "scientific_files_modified": false
+}

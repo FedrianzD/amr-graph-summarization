@@ -1,0 +1,122 @@
+{
+  "removedEmptyRootFolders": [
+    "models",
+    "outputs"
+  ],
+  "state": "verified-complete",
+  "moves": [
+    {
+      "to": "data/models/flag_bert_base_multilingual_cased",
+      "from": "models/flag_bert_base_multilingual_cased"
+    },
+    {
+      "to": "artifacts/E024/flag-pilot/workbook/final",
+      "from": "outputs/validasi_1000_smatch_vs_flag"
+    },
+    {
+      "to": "artifacts/imports/lina/from Lina.zip",
+      "from": "from Lina.zip"
+    }
+  ],
+  "date": "2026-10-29",
+  "files": [
+    {
+      "from": "D:\\Github\\generate_amr\\models\\flag_bert_base_multilingual_cased\\config.json",
+      "sha256": "4D10C2021C6B5FBE8B70698ABC6CCC6691DC28D1BAE9732F7FA1087782FEBA7E",
+      "to": "D:\\Github\\generate_amr\\data\\models\\flag_bert_base_multilingual_cased\\config.json",
+      "bytes": 625
+    },
+    {
+      "from": "D:\\Github\\generate_amr\\models\\flag_bert_base_multilingual_cased\\model_receipt.json",
+      "sha256": "56BF6B1AFCB1ED8751F9FCA5AEC48E03BDEBD463768DE7128B170795DE4C09DB",
+      "to": "D:\\Github\\generate_amr\\data\\models\\flag_bert_base_multilingual_cased\\model_receipt.json",
+      "bytes": 606
+    },
+    {
+      "from": "D:\\Github\\generate_amr\\models\\flag_bert_base_multilingual_cased\\model.safetensors",
+      "sha256": "876F584F15EBF14887DEC17539C114BB99A032E96B9E72507A51C41E205337FC",
+      "to": "D:\\Github\\generate_amr\\data\\models\\flag_bert_base_multilingual_cased\\model.safetensors",
+      "bytes": 714290682
+    },
+    {
+      "from": "D:\\Github\\generate_amr\\models\\flag_bert_base_multilingual_cased\\tokenizer_config.json",
+      "sha256": "0F6D13E6F4DA6F9E24F22ADA6BC3BE571123D858D7C0C05A8A7CD55A9C23C2E8",
+      "to": "D:\\Github\\generate_amr\\data\\models\\flag_bert_base_multilingual_cased\\tokenizer_config.json",
+      "bytes": 49
+    },
+    {
+      "from": "D:\\Github\\generate_amr\\models\\flag_bert_base_multilingual_cased\\tokenizer.json",
+      "sha256": "F4A4D5BF7301717E261FAFBE26E1EB967F6BA4CB3AE0AB7A29F4642EC229F386",
+      "to": "D:\\Github\\generate_amr\\data\\models\\flag_bert_base_multilingual_cased\\tokenizer.json",
+      "bytes": 1961828
+    },
+    {
+      "from": "D:\\Github\\generate_amr\\models\\flag_bert_base_multilingual_cased\\vocab.txt",
+      "sha256": "FE0FDA7C425B48C516FC8F160D594C8022A0808447475C1A7C6D6479763F310C",
+      "to": "D:\\Github\\generate_amr\\data\\models\\flag_bert_base_multilingual_cased\\vocab.txt",
+      "bytes": 995526
+    },
+    {
+      "from": "D:\\Github\\generate_amr\\models\\flag_bert_base_multilingual_cased\\.cache\\huggingface\\.gitignore",
+      "sha256": "684888C0EBB17F374298B65EE2807526C066094C701BCC7EBBE1C1095F494FC1",
+      "to": "D:\\Github\\generate_amr\\data\\models\\flag_bert_base_multilingual_cased\\.cache\\huggingface\\.gitignore",
+      "bytes": 1
+    },
+    {
+      "from": "D:\\Github\\generate_amr\\models\\flag_bert_base_multilingual_cased\\.cache\\huggingface\\download\\config.json.metadata",
+      "sha256": "C10DD4699501868BB0D4674917334D7C90DD5BF1BD02D0453697B21D342E5D26",
+      "to": "D:\\Github\\generate_amr\\data\\models\\flag_bert_base_multilingual_cased\\.cache\\huggingface\\download\\config.json.metadata",
+      "bytes": 104
+    },
+    {
+      "from": "D:\\Github\\generate_amr\\models\\flag_bert_base_multilingual_cased\\.cache\\huggingface\\download\\model.safetensors.metadata",
+      "sha256": "958C9CE0EFCEDFDD80FBE39C456A44151C952BA657B23CC1065B9A040A6EA821",
+      "to": "D:\\Github\\generate_amr\\data\\models\\flag_bert_base_multilingual_cased\\.cache\\huggingface\\download\\model.safetensors.metadata",
+      "bytes": 128
+    },
+    {
+      "from": "D:\\Github\\generate_amr\\models\\flag_bert_base_multilingual_cased\\.cache\\huggingface\\download\\tokenizer_config.json.metadata",
+      "sha256": "70BA02B0F942E5222F584D182E50BC2EC7DBCACC33890B725A635D6862353BC2",
+      "to": "D:\\Github\\generate_amr\\data\\models\\flag_bert_base_multilingual_cased\\.cache\\huggingface\\download\\tokenizer_config.json.metadata",
+      "bytes": 103
+    },
+    {
+      "from": "D:\\Github\\generate_amr\\models\\flag_bert_base_multilingual_cased\\.cache\\huggingface\\download\\tokenizer.json.metadata",
+      "sha256": "099602EDAADEC29F0FCAFAA79BCF8F6338E6F364544F71B33AEEA8D9C353D2F7",
+      "to": "D:\\Github\\generate_amr\\data\\models\\flag_bert_base_multilingual_cased\\.cache\\huggingface\\download\\tokenizer.json.metadata",
+      "bytes": 103
+    },
+    {
+      "from": "D:\\Github\\generate_amr\\models\\flag_bert_base_multilingual_cased\\.cache\\huggingface\\download\\vocab.txt.metadata",
+      "sha256": "A3BF979FAF2E446C184C0A97D54C5B08A07B75C1C171AEF97E84DF7F9BB6016F",
+      "to": "D:\\Github\\generate_amr\\data\\models\\flag_bert_base_multilingual_cased\\.cache\\huggingface\\download\\vocab.txt.metadata",
+      "bytes": 104
+    },
+    {
+      "from": "D:\\Github\\generate_amr\\outputs\\validasi_1000_smatch_vs_flag\\validasi_1000_SMATCH_vs_FLAG_ground_truth.xlsx",
+      "sha256": "DE826E4B25684C034C7E21BED3BD16FFF9E09DC584DDC71143243E8858113E79",
+      "to": "D:\\Github\\generate_amr\\artifacts\\E024\\flag-pilot\\workbook\\final\\validasi_1000_SMATCH_vs_FLAG_ground_truth.xlsx",
+      "bytes": 1180973
+    },
+    {
+      "from": "D:\\Github\\generate_amr\\outputs\\validasi_1000_smatch_vs_flag\\validasi_1000_SMATCH_vs_FLAG.xlsx",
+      "sha256": "DDA0501C32A622C7CB1C0E283AF8A447BE180663E02167C29C11C39F7EE1E50A",
+      "to": "D:\\Github\\generate_amr\\artifacts\\E024\\flag-pilot\\workbook\\final\\validasi_1000_SMATCH_vs_FLAG.xlsx",
+      "bytes": 1175347
+    },
+    {
+      "from": "D:\\Github\\generate_amr\\from Lina.zip",
+      "sha256": "CC71017F24FAF769D54D75AC1F5CFED743853869FD9A81E64BA7A0D29F603662",
+      "to": "D:\\Github\\generate_amr\\artifacts\\imports\\lina\\from Lina.zip",
+      "bytes": 748990
+    }
+  ],
+  "checks": [
+    "15 relocated files: identical SHA256",
+    "BERT model files match original receipt",
+    "112 Python sources parse",
+    "19 notebooks validate; active cells compile",
+    "Maintained documentation links resolve",
+    "Parser upload packaging preserves 13 module paths"
+  ]
+}

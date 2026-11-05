@@ -1,0 +1,1844 @@
+{
+  "date": "2026-10-29",
+  "root": "D:\\Github\\generate_amr",
+  "moves": [
+    {
+      "from": "EXPERIMENT_PLAN_E008_E015.md",
+      "to": "archive/plans/EXPERIMENT_PLAN_E008_E015.md",
+      "sha256": "57c907f2a513638fd58dcb2d9e2c80aad31371531092aa1e64ba371e61160a2e"
+    },
+    {
+      "from": "EXPERIMENT_PLAN_E030_E040.md",
+      "to": "archive/plans/EXPERIMENT_PLAN_E030_E040.md",
+      "sha256": "3610e165c9be47ab8969bbe2d6afda4927e641cf30ce241a6a7b91b1ee72adfc"
+    },
+    {
+      "from": "EXPERIMENT_PLAN_E041_E055.md",
+      "to": "archive/plans/EXPERIMENT_PLAN_E041_E055.md",
+      "sha256": "077ebc4898dcab51cbba509472b0b969310719e93befb40debde961c1d304a23"
+    },
+    {
+      "from": "HANDOVER.md",
+      "to": "archive/notes/HANDOVER.md",
+      "sha256": "b94cdd054cdec575de44d8d8bb3b6f502cba67784279db88e2ee0b95daa350a6"
+    },
+    {
+      "from": "PENMAN_WARNINGS.md",
+      "to": "archive/notes/PENMAN_WARNINGS.md",
+      "sha256": "a885a42e7c1746b878163971ac4749c2fb867216e0f0be599f1a4d4f53c06335"
+    },
+    {
+      "from": "Bahan Paper SBERT-GCN.md",
+      "to": "docs/research/Bahan Paper SBERT-GCN.md",
+      "sha256": "1692fb7b19300435d540fefc83e531973b84156269f744f9160cf61f8c5b4157"
+    },
+    {
+      "from": "LINA_COMPARISON_AUDIT.md",
+      "to": "docs/research/LINA_COMPARISON_AUDIT.md",
+      "sha256": "18103f979c18a1b72443a085bce448589f575b675f882de8eddd4c58b303da8a"
+    },
+    {
+      "from": "scripts/README.md",
+      "to": "archive/notes/commands_before_cleanup_2026-10-29.md",
+      "sha256": "2fb9d355304942dbb058c74671de3c9c611ad73bfa714be5112a2d0ecc1b69bd"
+    },
+    {
+      "from": "codex/script_placement_review.md",
+      "to": "archive\\notes\\script_placement_review.md",
+      "sha256": "774d86d2b3b9fb3c6a07024d303a5abda4eef6d68459a29ddbab617b2c6182e2"
+    },
+    {
+      "from": "codex/audits/lead_bias_decoding_execution.md",
+      "to": "archive\\notes\\lead_bias_decoding_execution.md",
+      "sha256": "cba7f4635859e0cfbd13363f639425aa68f7ddfe572bc433e448f1b8e0391aa5"
+    },
+    {
+      "from": "codex/audits/lead_bias_followup_plan.md",
+      "to": "archive\\notes\\lead_bias_followup_plan.md",
+      "sha256": "e135d22de6ead7aefb755489a536e36e6619b8c63877bc01b89e6d546a3a302e"
+    }
+  ],
+  "deletions": [
+    {
+      "path": "artifacts\\colab_e016\\train_01.pt.part01",
+      "bytes": 83886080,
+      "sha256": "3e3f4665390b18f3e87ecf83c281f4486af22e705b4fb153dafd5284f84dbf3f",
+      "complete_input": "artifacts\\colab_e016\\train_01.pt",
+      "complete_sha256": "e4b2bd69b34b49936b87ea5058d7d67a873806b92d7a382bb005b86ef7408ecf",
+      "reason": "Transfer chunks concatenate byte-for-byte to verified complete .pt input"
+    },
+    {
+      "path": "artifacts\\colab_e016\\train_01.pt.part02",
+      "bytes": 83886080,
+      "sha256": "ea1f0919d24235c2278c5a7c8907471a4aa2c1a6df4a466495cb3e4d55e4a7be",
+      "complete_input": "artifacts\\colab_e016\\train_01.pt",
+      "complete_sha256": "e4b2bd69b34b49936b87ea5058d7d67a873806b92d7a382bb005b86ef7408ecf",
+      "reason": "Transfer chunks concatenate byte-for-byte to verified complete .pt input"
+    },
+    {
+      "path": "artifacts\\colab_e016\\train_01.pt.part03",
+      "bytes": 43285661,
+      "sha256": "f91879d2a5b526e1a513ab4f21bb89942bf90ba2609703740bc821bfad1a40b8",
+      "complete_input": "artifacts\\colab_e016\\train_01.pt",
+      "complete_sha256": "e4b2bd69b34b49936b87ea5058d7d67a873806b92d7a382bb005b86ef7408ecf",
+      "reason": "Transfer chunks concatenate byte-for-byte to verified complete .pt input"
+    },
+    {
+      "path": "artifacts\\colab_e016\\train_02.pt.part01",
+      "bytes": 83886080,
+      "sha256": "8807540184c485d179c6dc9a9aa31357abd04deece760d3f2940b9a923bb9b17",
+      "complete_input": "artifacts\\colab_e016\\train_02.pt",
+      "complete_sha256": "54df94db92b671932b5b24f5683acfd1a9a2063291d431fcff78bc118f1b1556",
+      "reason": "Transfer chunks concatenate byte-for-byte to verified complete .pt input"
+    },
+    {
+      "path": "artifacts\\colab_e016\\train_02.pt.part02",
+      "bytes": 83886080,
+      "sha256": "b02a6942560678d158bd605d38a3bb41b13c65dae070ee871b5054562d98e220",
+      "complete_input": "artifacts\\colab_e016\\train_02.pt",
+      "complete_sha256": "54df94db92b671932b5b24f5683acfd1a9a2063291d431fcff78bc118f1b1556",
+      "reason": "Transfer chunks concatenate byte-for-byte to verified complete .pt input"
+    },
+    {
+      "path": "artifacts\\colab_e016\\train_02.pt.part03",
+      "bytes": 21256157,
+      "sha256": "470d54f35b601e42ee1be1fa943e077c1985a8c980d1cccea589e4816a4d8eaa",
+      "complete_input": "artifacts\\colab_e016\\train_02.pt",
+      "complete_sha256": "54df94db92b671932b5b24f5683acfd1a9a2063291d431fcff78bc118f1b1556",
+      "reason": "Transfer chunks concatenate byte-for-byte to verified complete .pt input"
+    },
+    {
+      "path": "artifacts\\colab_e016\\train_03.pt.part01",
+      "bytes": 83886080,
+      "sha256": "27af4a41c8d0107f7ccfbfd32340a2c421769995cec3c8c76c320f71cd665db2",
+      "complete_input": "artifacts\\colab_e016\\train_03.pt",
+      "complete_sha256": "6b136f0de60961112f3e8bca2f7201c6a8088cfbd829a4b7538d273ef051a3cb",
+      "reason": "Transfer chunks concatenate byte-for-byte to verified complete .pt input"
+    },
+    {
+      "path": "artifacts\\colab_e016\\train_03.pt.part02",
+      "bytes": 83886080,
+      "sha256": "55809822eb29eecabde17a884a6946ed04a97019cedadd6aac13dc0036f9c1dc",
+      "complete_input": "artifacts\\colab_e016\\train_03.pt",
+      "complete_sha256": "6b136f0de60961112f3e8bca2f7201c6a8088cfbd829a4b7538d273ef051a3cb",
+      "reason": "Transfer chunks concatenate byte-for-byte to verified complete .pt input"
+    },
+    {
+      "path": "artifacts\\colab_e016\\train_03.pt.part03",
+      "bytes": 7308317,
+      "sha256": "490bbed6a89133698a3bdf68a4f7859f83cdde8291949b7a55669843ee7795f9",
+      "complete_input": "artifacts\\colab_e016\\train_03.pt",
+      "complete_sha256": "6b136f0de60961112f3e8bca2f7201c6a8088cfbd829a4b7538d273ef051a3cb",
+      "reason": "Transfer chunks concatenate byte-for-byte to verified complete .pt input"
+    },
+    {
+      "path": "artifacts\\colab_e016\\train_04.pt.part01",
+      "bytes": 83886080,
+      "sha256": "63e55758c9c499cece8f8b324181299eb3b2b7c96da3c520e1bbbfed7cbfd852",
+      "complete_input": "artifacts\\colab_e016\\train_04.pt",
+      "complete_sha256": "0bfe37804327a26b5a71f3146ff6d13621483a1fcf603712289e3bacdaba62c1",
+      "reason": "Transfer chunks concatenate byte-for-byte to verified complete .pt input"
+    },
+    {
+      "path": "artifacts\\colab_e016\\train_04.pt.part02",
+      "bytes": 80267357,
+      "sha256": "c261e7da57a00f05f6fe541e1ba4afe78835976853c22b2fdaad7daa03d77312",
+      "complete_input": "artifacts\\colab_e016\\train_04.pt",
+      "complete_sha256": "0bfe37804327a26b5a71f3146ff6d13621483a1fcf603712289e3bacdaba62c1",
+      "reason": "Transfer chunks concatenate byte-for-byte to verified complete .pt input"
+    },
+    {
+      "path": "artifacts\\colab_e016\\train_05.pt.part01",
+      "bytes": 83886080,
+      "sha256": "f23aca1fe8a9a78a19397e781290c700695bfce10056e5779487de0a11ee5197",
+      "complete_input": "artifacts\\colab_e016\\train_05.pt",
+      "complete_sha256": "bc8dd522527223318bdc704142ae0f7908200cbe45954b3d363f6a2c4a539a13",
+      "reason": "Transfer chunks concatenate byte-for-byte to verified complete .pt input"
+    },
+    {
+      "path": "artifacts\\colab_e016\\train_05.pt.part02",
+      "bytes": 65370461,
+      "sha256": "19aa702032fa98f878ef54d856f2794e86af3bc8fa12d6237b036e88223a29a4",
+      "complete_input": "artifacts\\colab_e016\\train_05.pt",
+      "complete_sha256": "bc8dd522527223318bdc704142ae0f7908200cbe45954b3d363f6a2c4a539a13",
+      "reason": "Transfer chunks concatenate byte-for-byte to verified complete .pt input"
+    },
+    {
+      "path": "artifacts\\colab_e016\\train_06.pt.part01",
+      "bytes": 83886080,
+      "sha256": "606686007a5482ea7460920996bca71b1f263da192ec5c409776094a4c725481",
+      "complete_input": "artifacts\\colab_e016\\train_06.pt",
+      "complete_sha256": "acfd3e4cc0d9386aa50ec9ba9b267a0607d6a97c767fd69a688e0083fa291b56",
+      "reason": "Transfer chunks concatenate byte-for-byte to verified complete .pt input"
+    },
+    {
+      "path": "artifacts\\colab_e016\\train_06.pt.part02",
+      "bytes": 83886080,
+      "sha256": "a42b0f02412cdb9e3c6b6549714f5ad8ec8a0b9f2cde6d2e8b8de9158537beca",
+      "complete_input": "artifacts\\colab_e016\\train_06.pt",
+      "complete_sha256": "acfd3e4cc0d9386aa50ec9ba9b267a0607d6a97c767fd69a688e0083fa291b56",
+      "reason": "Transfer chunks concatenate byte-for-byte to verified complete .pt input"
+    },
+    {
+      "path": "artifacts\\colab_e016\\train_06.pt.part03",
+      "bytes": 17725981,
+      "sha256": "0af67e58fa1504a8c52ae62992bb9e54bd183b3eded3f8559ecaba6f33262e01",
+      "complete_input": "artifacts\\colab_e016\\train_06.pt",
+      "complete_sha256": "acfd3e4cc0d9386aa50ec9ba9b267a0607d6a97c767fd69a688e0083fa291b56",
+      "reason": "Transfer chunks concatenate byte-for-byte to verified complete .pt input"
+    },
+    {
+      "path": "artifacts\\colab_e016\\train_07.pt.part01",
+      "bytes": 83886080,
+      "sha256": "f3af3974cfa75a25a33404fdab1cb123f512318b3a99b69ae7a34af0be7d6778",
+      "complete_input": "artifacts\\colab_e016\\train_07.pt",
+      "complete_sha256": "15b7d7a5092d73cc6c49cd34ed6ac971691b403cd9291e4180f20e472ff62b27",
+      "reason": "Transfer chunks concatenate byte-for-byte to verified complete .pt input"
+    },
+    {
+      "path": "artifacts\\colab_e016\\train_07.pt.part02",
+      "bytes": 83886080,
+      "sha256": "31114617021241024f6ba83e77eaabdab5580934394902ff996c315e184fafc3",
+      "complete_input": "artifacts\\colab_e016\\train_07.pt",
+      "complete_sha256": "15b7d7a5092d73cc6c49cd34ed6ac971691b403cd9291e4180f20e472ff62b27",
+      "reason": "Transfer chunks concatenate byte-for-byte to verified complete .pt input"
+    },
+    {
+      "path": "artifacts\\colab_e016\\train_07.pt.part03",
+      "bytes": 83886080,
+      "sha256": "c25019d3d9e64e987cba96f79476d27619c462596bdd8831779046ce5678dd1d",
+      "complete_input": "artifacts\\colab_e016\\train_07.pt",
+      "complete_sha256": "15b7d7a5092d73cc6c49cd34ed6ac971691b403cd9291e4180f20e472ff62b27",
+      "reason": "Transfer chunks concatenate byte-for-byte to verified complete .pt input"
+    },
+    {
+      "path": "artifacts\\colab_e016\\train_07.pt.part04",
+      "bytes": 83886080,
+      "sha256": "fe9fd4d69afe8c0ca8ceba6a18df17134eab7e057e691c9160e07a66c7d72625",
+      "complete_input": "artifacts\\colab_e016\\train_07.pt",
+      "complete_sha256": "15b7d7a5092d73cc6c49cd34ed6ac971691b403cd9291e4180f20e472ff62b27",
+      "reason": "Transfer chunks concatenate byte-for-byte to verified complete .pt input"
+    },
+    {
+      "path": "artifacts\\colab_e016\\train_07.pt.part05",
+      "bytes": 8665949,
+      "sha256": "0ee5b1aaeaad8909585259322a8f7f3bb7dda46eee7b9f3e7266f7de62a7320e",
+      "complete_input": "artifacts\\colab_e016\\train_07.pt",
+      "complete_sha256": "15b7d7a5092d73cc6c49cd34ed6ac971691b403cd9291e4180f20e472ff62b27",
+      "reason": "Transfer chunks concatenate byte-for-byte to verified complete .pt input"
+    },
+    {
+      "path": "artifacts\\colab_e016\\train_08.pt.part01",
+      "bytes": 83886080,
+      "sha256": "9a48dba6d8319bdf95c0dd891499e5d1852dcaebcf99d6408aa3428c3cd17787",
+      "complete_input": "artifacts\\colab_e016\\train_08.pt",
+      "complete_sha256": "ab61c3df0c85adee82a2e150b518110ed22a0107e3ecb7508e8e459f7f37ad8e",
+      "reason": "Transfer chunks concatenate byte-for-byte to verified complete .pt input"
+    },
+    {
+      "path": "artifacts\\colab_e016\\train_08.pt.part02",
+      "bytes": 83886080,
+      "sha256": "e13ab7fb68e55206b40296543c0f68ae4d7f0293630f008501a077f2bbc2833d",
+      "complete_input": "artifacts\\colab_e016\\train_08.pt",
+      "complete_sha256": "ab61c3df0c85adee82a2e150b518110ed22a0107e3ecb7508e8e459f7f37ad8e",
+      "reason": "Transfer chunks concatenate byte-for-byte to verified complete .pt input"
+    },
+    {
+      "path": "artifacts\\colab_e016\\train_08.pt.part03",
+      "bytes": 14001373,
+      "sha256": "4d3635beaf7627b18cd66f79322b1f450fa2d854d14cbf595c5ced84202ee924",
+      "complete_input": "artifacts\\colab_e016\\train_08.pt",
+      "complete_sha256": "ab61c3df0c85adee82a2e150b518110ed22a0107e3ecb7508e8e459f7f37ad8e",
+      "reason": "Transfer chunks concatenate byte-for-byte to verified complete .pt input"
+    },
+    {
+      "path": "artifacts\\colab_e016\\train_09.pt.part01",
+      "bytes": 83886080,
+      "sha256": "cb60e36652e3073058ba26ea8442102ca48b5f1a0622235a93674694910d9ce3",
+      "complete_input": "artifacts\\colab_e016\\train_09.pt",
+      "complete_sha256": "1ac14cd60a952e774d9c3952b4bf02e97aad3143aed4c002f38f9afc8836bc04",
+      "reason": "Transfer chunks concatenate byte-for-byte to verified complete .pt input"
+    },
+    {
+      "path": "artifacts\\colab_e016\\train_09.pt.part02",
+      "bytes": 83886080,
+      "sha256": "3dc23d7fdb892a8c9174f9b55b8c0b9e924577f99b209f5d214609a7ef1fb4a1",
+      "complete_input": "artifacts\\colab_e016\\train_09.pt",
+      "complete_sha256": "1ac14cd60a952e774d9c3952b4bf02e97aad3143aed4c002f38f9afc8836bc04",
+      "reason": "Transfer chunks concatenate byte-for-byte to verified complete .pt input"
+    },
+    {
+      "path": "artifacts\\colab_e016\\train_09.pt.part03",
+      "bytes": 27297821,
+      "sha256": "0ba73ac4b992d36dc441a73eada60cf39b5d83410a93674187399b18289ecf46",
+      "complete_input": "artifacts\\colab_e016\\train_09.pt",
+      "complete_sha256": "1ac14cd60a952e774d9c3952b4bf02e97aad3143aed4c002f38f9afc8836bc04",
+      "reason": "Transfer chunks concatenate byte-for-byte to verified complete .pt input"
+    },
+    {
+      "path": "artifacts\\colab_e016\\train_10.pt.part01",
+      "bytes": 83886080,
+      "sha256": "992705b0932e4ffb9e659ebbcc056414520ba27abe8125e71c8f22dd37d0e164",
+      "complete_input": "artifacts\\colab_e016\\train_10.pt",
+      "complete_sha256": "e48ef5fc07489a10c4ff3fb5b4d6489c7be063aeef7692d9f44ad657a59836fb",
+      "reason": "Transfer chunks concatenate byte-for-byte to verified complete .pt input"
+    },
+    {
+      "path": "artifacts\\colab_e016\\train_10.pt.part02",
+      "bytes": 83886080,
+      "sha256": "09b7647a1b10b5c9464b248986c621b0749eed2dd5493ec7b953583e1917d67c",
+      "complete_input": "artifacts\\colab_e016\\train_10.pt",
+      "complete_sha256": "e48ef5fc07489a10c4ff3fb5b4d6489c7be063aeef7692d9f44ad657a59836fb",
+      "reason": "Transfer chunks concatenate byte-for-byte to verified complete .pt input"
+    },
+    {
+      "path": "artifacts\\colab_e016\\train_10.pt.part03",
+      "bytes": 25125213,
+      "sha256": "1882feadbd8a39fe203135325c48418c38e33e31f55c576f89a353470ac9a2a3",
+      "complete_input": "artifacts\\colab_e016\\train_10.pt",
+      "complete_sha256": "e48ef5fc07489a10c4ff3fb5b4d6489c7be063aeef7692d9f44ad657a59836fb",
+      "reason": "Transfer chunks concatenate byte-for-byte to verified complete .pt input"
+    },
+    {
+      "path": "artifacts\\colab_e016\\dev_01.pt.part01",
+      "bytes": 83886080,
+      "sha256": "ea330109d320953ebd751af2c647227cbbc36cc2e075cef616d62a21b7ac911a",
+      "complete_input": "artifacts\\colab_e016\\dev_01.pt",
+      "complete_sha256": "fb6598ea7e7e328ceb38eb3cca80b5fa87fdd31b6c072283d043bd8e878a787c",
+      "reason": "Transfer chunks concatenate byte-for-byte to verified complete .pt input"
+    },
+    {
+      "path": "artifacts\\colab_e016\\dev_01.pt.part02",
+      "bytes": 83886080,
+      "sha256": "fb6ee74a1b9797a8b9bb2533d468b51c95de870721e127753be660ba7f300a00",
+      "complete_input": "artifacts\\colab_e016\\dev_01.pt",
+      "complete_sha256": "fb6598ea7e7e328ceb38eb3cca80b5fa87fdd31b6c072283d043bd8e878a787c",
+      "reason": "Transfer chunks concatenate byte-for-byte to verified complete .pt input"
+    },
+    {
+      "path": "artifacts\\colab_e016\\dev_01.pt.part03",
+      "bytes": 29970289,
+      "sha256": "1e0eea89e6f37aa4fb17ce8f324d6598e43a74d83597660f90aea3d2d2c7396f",
+      "complete_input": "artifacts\\colab_e016\\dev_01.pt",
+      "complete_sha256": "fb6598ea7e7e328ceb38eb3cca80b5fa87fdd31b6c072283d043bd8e878a787c",
+      "reason": "Transfer chunks concatenate byte-for-byte to verified complete .pt input"
+    },
+    {
+      "path": "artifacts\\colab_e016\\dev_02.pt.part01",
+      "bytes": 83886080,
+      "sha256": "7583a22eca567838c97533b7e9514f7b3e58f05bf49a1b110446efadf02ace1b",
+      "complete_input": "artifacts\\colab_e016\\dev_02.pt",
+      "complete_sha256": "650d9dba8308de19f00c2e457cc3d17a11b2ae8f0ecdbb27689c15b3721ab172",
+      "reason": "Transfer chunks concatenate byte-for-byte to verified complete .pt input"
+    },
+    {
+      "path": "artifacts\\colab_e016\\dev_02.pt.part02",
+      "bytes": 83886080,
+      "sha256": "eb09ef43bd0b1d5c3c6cd46221c18c188263307749e88c44f50712e221cf3c07",
+      "complete_input": "artifacts\\colab_e016\\dev_02.pt",
+      "complete_sha256": "650d9dba8308de19f00c2e457cc3d17a11b2ae8f0ecdbb27689c15b3721ab172",
+      "reason": "Transfer chunks concatenate byte-for-byte to verified complete .pt input"
+    },
+    {
+      "path": "artifacts\\colab_e016\\dev_02.pt.part03",
+      "bytes": 49266801,
+      "sha256": "f35ecc39adf756ba8068b99173477d7ce188aa9c24bdc341080492b9d1f56b5b",
+      "complete_input": "artifacts\\colab_e016\\dev_02.pt",
+      "complete_sha256": "650d9dba8308de19f00c2e457cc3d17a11b2ae8f0ecdbb27689c15b3721ab172",
+      "reason": "Transfer chunks concatenate byte-for-byte to verified complete .pt input"
+    },
+    {
+      "path": "artifacts\\colab_e016\\dev_03.pt.part01",
+      "bytes": 39107041,
+      "sha256": "96c241fb161f7abb1c3a3d985723106faeffe3eb9246bf408c1091e53a19e476",
+      "complete_input": "artifacts\\colab_e016\\dev_03.pt",
+      "complete_sha256": "96c241fb161f7abb1c3a3d985723106faeffe3eb9246bf408c1091e53a19e476",
+      "reason": "Transfer chunks concatenate byte-for-byte to verified complete .pt input"
+    },
+    {
+      "path": "artifacts\\colab_full_amr_training\\train_extra_01.pt.part01",
+      "bytes": 83886080,
+      "sha256": "316f27f68a55d385563e062aaf42fbf3625f421138df0e3dc7f97555c7dfdc98",
+      "complete_input": "artifacts\\colab_full_amr_training\\train_extra_01.pt",
+      "complete_sha256": "d753294fb82fac6fad6c4f8b5f0cc3e32ac5050a564ef3b315ab1ec972d231e8",
+      "reason": "Transfer chunks concatenate byte-for-byte to verified complete .pt input"
+    },
+    {
+      "path": "artifacts\\colab_full_amr_training\\train_extra_01.pt.part02",
+      "bytes": 83886080,
+      "sha256": "d9bc4d510d737ea0a1c7888063bbfb29637434dfe65242fbd9422ac9b4157b57",
+      "complete_input": "artifacts\\colab_full_amr_training\\train_extra_01.pt",
+      "complete_sha256": "d753294fb82fac6fad6c4f8b5f0cc3e32ac5050a564ef3b315ab1ec972d231e8",
+      "reason": "Transfer chunks concatenate byte-for-byte to verified complete .pt input"
+    },
+    {
+      "path": "artifacts\\colab_full_amr_training\\train_extra_01.pt.part03",
+      "bytes": 83886080,
+      "sha256": "d77db5c934cde2d44ce3694423eb7a23e1fb7b5794d78b8c8e0c0204f3d16972",
+      "complete_input": "artifacts\\colab_full_amr_training\\train_extra_01.pt",
+      "complete_sha256": "d753294fb82fac6fad6c4f8b5f0cc3e32ac5050a564ef3b315ab1ec972d231e8",
+      "reason": "Transfer chunks concatenate byte-for-byte to verified complete .pt input"
+    },
+    {
+      "path": "artifacts\\colab_full_amr_training\\train_extra_01.pt.part04",
+      "bytes": 12469665,
+      "sha256": "54afa24970cb42f31b0b0cc1e47bb4ae088dd83f020c92153b890eab9ca5d20b",
+      "complete_input": "artifacts\\colab_full_amr_training\\train_extra_01.pt",
+      "complete_sha256": "d753294fb82fac6fad6c4f8b5f0cc3e32ac5050a564ef3b315ab1ec972d231e8",
+      "reason": "Transfer chunks concatenate byte-for-byte to verified complete .pt input"
+    },
+    {
+      "path": "artifacts\\colab_full_amr_training\\train_extra_02.pt.part01",
+      "bytes": 83886080,
+      "sha256": "3080a8aeb4ef04a339bef652e0de1620fe0f6d713dadd1e839c2a5b70a79baf0",
+      "complete_input": "artifacts\\colab_full_amr_training\\train_extra_02.pt",
+      "complete_sha256": "cf89228bc805f319d8fb2f02dcaa9309c06338aac7015522ea9760c2fa775888",
+      "reason": "Transfer chunks concatenate byte-for-byte to verified complete .pt input"
+    },
+    {
+      "path": "artifacts\\colab_full_amr_training\\train_extra_02.pt.part02",
+      "bytes": 83886080,
+      "sha256": "c5be002146d2d5fd6fbe936f10b7d7d21b25e88eb0b7646a0c2b100548d411b9",
+      "complete_input": "artifacts\\colab_full_amr_training\\train_extra_02.pt",
+      "complete_sha256": "cf89228bc805f319d8fb2f02dcaa9309c06338aac7015522ea9760c2fa775888",
+      "reason": "Transfer chunks concatenate byte-for-byte to verified complete .pt input"
+    },
+    {
+      "path": "artifacts\\colab_full_amr_training\\train_extra_02.pt.part03",
+      "bytes": 66949473,
+      "sha256": "1e4be2b186cc5606efa90bc3f82378ccfa4dffff0f5d42d439e5af0ac7dffff7",
+      "complete_input": "artifacts\\colab_full_amr_training\\train_extra_02.pt",
+      "complete_sha256": "cf89228bc805f319d8fb2f02dcaa9309c06338aac7015522ea9760c2fa775888",
+      "reason": "Transfer chunks concatenate byte-for-byte to verified complete .pt input"
+    },
+    {
+      "path": "artifacts\\colab_full_amr_training\\train_extra_03.pt.part01",
+      "bytes": 83886080,
+      "sha256": "466feb608724d77c5fada10e89d2d5ea2a74a250674d5b6eec8d72afe25f7f52",
+      "complete_input": "artifacts\\colab_full_amr_training\\train_extra_03.pt",
+      "complete_sha256": "36af6de4596998ab766f428005274f200fc9318cd1e63095b6eaf1847481acd2",
+      "reason": "Transfer chunks concatenate byte-for-byte to verified complete .pt input"
+    },
+    {
+      "path": "artifacts\\colab_full_amr_training\\train_extra_03.pt.part02",
+      "bytes": 83886080,
+      "sha256": "49b299579921d6c0fdee3c54f314943daf5c6ecc9b5ba3b8ec44f8bce1360018",
+      "complete_input": "artifacts\\colab_full_amr_training\\train_extra_03.pt",
+      "complete_sha256": "36af6de4596998ab766f428005274f200fc9318cd1e63095b6eaf1847481acd2",
+      "reason": "Transfer chunks concatenate byte-for-byte to verified complete .pt input"
+    },
+    {
+      "path": "artifacts\\colab_full_amr_training\\train_extra_03.pt.part03",
+      "bytes": 46668897,
+      "sha256": "7d8c648d983b4e73b401d11a2ef62847774ba5bf1530b24c09837f221f5e99fb",
+      "complete_input": "artifacts\\colab_full_amr_training\\train_extra_03.pt",
+      "complete_sha256": "36af6de4596998ab766f428005274f200fc9318cd1e63095b6eaf1847481acd2",
+      "reason": "Transfer chunks concatenate byte-for-byte to verified complete .pt input"
+    },
+    {
+      "path": "artifacts\\colab_full_amr_training\\train_extra_04.pt.part01",
+      "bytes": 83886080,
+      "sha256": "0819e082dbefeff6e27649df1ba3c8cb6f23aa312ba3ccc5f126aefcedb55dfd",
+      "complete_input": "artifacts\\colab_full_amr_training\\train_extra_04.pt",
+      "complete_sha256": "3cd57795239b607e6d8eb0ddec6088d8709229bda14871853f2101b0ce08d207",
+      "reason": "Transfer chunks concatenate byte-for-byte to verified complete .pt input"
+    },
+    {
+      "path": "artifacts\\colab_full_amr_training\\train_extra_04.pt.part02",
+      "bytes": 83886080,
+      "sha256": "c0b2b096bc77182f964060f8267e38606c27d592d9b8b39c56ce9e3f19b8ba54",
+      "complete_input": "artifacts\\colab_full_amr_training\\train_extra_04.pt",
+      "complete_sha256": "3cd57795239b607e6d8eb0ddec6088d8709229bda14871853f2101b0ce08d207",
+      "reason": "Transfer chunks concatenate byte-for-byte to verified complete .pt input"
+    },
+    {
+      "path": "artifacts\\colab_full_amr_training\\train_extra_04.pt.part03",
+      "bytes": 36025057,
+      "sha256": "a4e6cd9090bdebc04bc1af4cdf222c6cdf840bdff9a9baed841f0fedb602c05f",
+      "complete_input": "artifacts\\colab_full_amr_training\\train_extra_04.pt",
+      "complete_sha256": "3cd57795239b607e6d8eb0ddec6088d8709229bda14871853f2101b0ce08d207",
+      "reason": "Transfer chunks concatenate byte-for-byte to verified complete .pt input"
+    },
+    {
+      "path": "artifacts\\colab_full_amr_training\\train_extra_05.pt.part01",
+      "bytes": 83886080,
+      "sha256": "0eb18ee78b20eff75c4be4047a863a19724b89f309180b427cf2428fdf700714",
+      "complete_input": "artifacts\\colab_full_amr_training\\train_extra_05.pt",
+      "complete_sha256": "e970a96f78cdaee7cae1d62117e09d9e39644c145338fca44a6de2c9d7b431c1",
+      "reason": "Transfer chunks concatenate byte-for-byte to verified complete .pt input"
+    },
+    {
+      "path": "artifacts\\colab_full_amr_training\\train_extra_05.pt.part02",
+      "bytes": 83886080,
+      "sha256": "a9bd8dd09fb0c47816fa3b2521ed5779979c145793384f7261c1846ad30f459a",
+      "complete_input": "artifacts\\colab_full_amr_training\\train_extra_05.pt",
+      "complete_sha256": "e970a96f78cdaee7cae1d62117e09d9e39644c145338fca44a6de2c9d7b431c1",
+      "reason": "Transfer chunks concatenate byte-for-byte to verified complete .pt input"
+    },
+    {
+      "path": "artifacts\\colab_full_amr_training\\train_extra_05.pt.part03",
+      "bytes": 15142945,
+      "sha256": "bfc17171df3e5c42a4dd1054eb14ba9b37ed88edfd34de815c3f0e3557780308",
+      "complete_input": "artifacts\\colab_full_amr_training\\train_extra_05.pt",
+      "complete_sha256": "e970a96f78cdaee7cae1d62117e09d9e39644c145338fca44a6de2c9d7b431c1",
+      "reason": "Transfer chunks concatenate byte-for-byte to verified complete .pt input"
+    },
+    {
+      "path": "artifacts\\colab_full_amr_training\\train_extra_06.pt.part01",
+      "bytes": 83886080,
+      "sha256": "bd485dbec409774109c95a1677d7d22837ed17911ebef42415c069969da8aa21",
+      "complete_input": "artifacts\\colab_full_amr_training\\train_extra_06.pt",
+      "complete_sha256": "252b0ad2d5cfd85955b1f4d44157cf1368774d583eca5ab9e1d1b5323d94eace",
+      "reason": "Transfer chunks concatenate byte-for-byte to verified complete .pt input"
+    },
+    {
+      "path": "artifacts\\colab_full_amr_training\\train_extra_06.pt.part02",
+      "bytes": 83886080,
+      "sha256": "17cd1455866473d667410cb4ee7057a354b3e38e8930326b7d3d5fe6ee8a2bf2",
+      "complete_input": "artifacts\\colab_full_amr_training\\train_extra_06.pt",
+      "complete_sha256": "252b0ad2d5cfd85955b1f4d44157cf1368774d583eca5ab9e1d1b5323d94eace",
+      "reason": "Transfer chunks concatenate byte-for-byte to verified complete .pt input"
+    },
+    {
+      "path": "artifacts\\colab_full_amr_training\\train_extra_06.pt.part03",
+      "bytes": 3042977,
+      "sha256": "d874b16537fba159cc4cc5892ffffddeb6f38719a54316a8395e45eb0e317357",
+      "complete_input": "artifacts\\colab_full_amr_training\\train_extra_06.pt",
+      "complete_sha256": "252b0ad2d5cfd85955b1f4d44157cf1368774d583eca5ab9e1d1b5323d94eace",
+      "reason": "Transfer chunks concatenate byte-for-byte to verified complete .pt input"
+    },
+    {
+      "path": "artifacts\\colab_full_amr_training\\train_extra_07.pt.part01",
+      "bytes": 83886080,
+      "sha256": "568df2d2a64fbc39da6cc6095abfc1345ea8f98b6863b249e6888190cb361a3e",
+      "complete_input": "artifacts\\colab_full_amr_training\\train_extra_07.pt",
+      "complete_sha256": "6b3a871a1f93dd8adc60bd12fd0174d89f95d9abdecb35aa7ddbd28b3557444d",
+      "reason": "Transfer chunks concatenate byte-for-byte to verified complete .pt input"
+    },
+    {
+      "path": "artifacts\\colab_full_amr_training\\train_extra_07.pt.part02",
+      "bytes": 83886080,
+      "sha256": "96179bd3c3d87215dde6b8f97aae9487ba4225360f4ddbba0f582492b40f95ad",
+      "complete_input": "artifacts\\colab_full_amr_training\\train_extra_07.pt",
+      "complete_sha256": "6b3a871a1f93dd8adc60bd12fd0174d89f95d9abdecb35aa7ddbd28b3557444d",
+      "reason": "Transfer chunks concatenate byte-for-byte to verified complete .pt input"
+    },
+    {
+      "path": "artifacts\\colab_full_amr_training\\train_extra_07.pt.part03",
+      "bytes": 1192381,
+      "sha256": "036b6dc844af6ad7c027a70c6271156652c9805fa17d4f611a93f2a2caaea57d",
+      "complete_input": "artifacts\\colab_full_amr_training\\train_extra_07.pt",
+      "complete_sha256": "6b3a871a1f93dd8adc60bd12fd0174d89f95d9abdecb35aa7ddbd28b3557444d",
+      "reason": "Transfer chunks concatenate byte-for-byte to verified complete .pt input"
+    },
+    {
+      "path": "artifacts\\colab_full_amr_training\\train_extra_08.pt.part01",
+      "bytes": 83886080,
+      "sha256": "78f5fea2013a23c762d277eadb53612988e116d630c4001362b0844d32880dd7",
+      "complete_input": "artifacts\\colab_full_amr_training\\train_extra_08.pt",
+      "complete_sha256": "73379e02b44ae39eb2aef134f02868096906e5d1d9c55f8ea577b101b04359b7",
+      "reason": "Transfer chunks concatenate byte-for-byte to verified complete .pt input"
+    },
+    {
+      "path": "artifacts\\colab_full_amr_training\\train_extra_08.pt.part02",
+      "bytes": 73301665,
+      "sha256": "4510450012e1f845e99fd1a878ee560acac522385008305e99b926b0ab039ac4",
+      "complete_input": "artifacts\\colab_full_amr_training\\train_extra_08.pt",
+      "complete_sha256": "73379e02b44ae39eb2aef134f02868096906e5d1d9c55f8ea577b101b04359b7",
+      "reason": "Transfer chunks concatenate byte-for-byte to verified complete .pt input"
+    },
+    {
+      "path": "artifacts\\colab_full_amr_training\\train_extra_09.pt.part01",
+      "bytes": 83886080,
+      "sha256": "a8e0de578551dab3dbc2b36473e33d62518a629a9bd7eff70a8be37818aa5ebd",
+      "complete_input": "artifacts\\colab_full_amr_training\\train_extra_09.pt",
+      "complete_sha256": "df8dd5eb4d356a561de0bee464a1e51ae840a4db811a09bfa0d85c1a4d82ec43",
+      "reason": "Transfer chunks concatenate byte-for-byte to verified complete .pt input"
+    },
+    {
+      "path": "artifacts\\colab_full_amr_training\\train_extra_09.pt.part02",
+      "bytes": 73123041,
+      "sha256": "22b03e410df5fb5f4049ea7e60c062593eee450e29e99d040a35c7aee0842c40",
+      "complete_input": "artifacts\\colab_full_amr_training\\train_extra_09.pt",
+      "complete_sha256": "df8dd5eb4d356a561de0bee464a1e51ae840a4db811a09bfa0d85c1a4d82ec43",
+      "reason": "Transfer chunks concatenate byte-for-byte to verified complete .pt input"
+    },
+    {
+      "path": "artifacts\\colab_full_amr_training\\train_extra_10.pt.part01",
+      "bytes": 83886080,
+      "sha256": "db127cd3542e437b649558383132648659a6401e232c958f308c14ee9e147623",
+      "complete_input": "artifacts\\colab_full_amr_training\\train_extra_10.pt",
+      "complete_sha256": "ad7cd58a3378324426efce59fbb053f794af97abfe205965e26ea6d40f2b0839",
+      "reason": "Transfer chunks concatenate byte-for-byte to verified complete .pt input"
+    },
+    {
+      "path": "artifacts\\colab_full_amr_training\\train_extra_10.pt.part02",
+      "bytes": 83886080,
+      "sha256": "f076a6e00e9c862e68e35fea251d47cd6d7e3c923cf945cbae295630d12386bc",
+      "complete_input": "artifacts\\colab_full_amr_training\\train_extra_10.pt",
+      "complete_sha256": "ad7cd58a3378324426efce59fbb053f794af97abfe205965e26ea6d40f2b0839",
+      "reason": "Transfer chunks concatenate byte-for-byte to verified complete .pt input"
+    },
+    {
+      "path": "artifacts\\colab_full_amr_training\\train_extra_10.pt.part03",
+      "bytes": 83886080,
+      "sha256": "a507ca55b3ae24d0fe934adde3055d9c413349758852c7a581533cecc7d71ca1",
+      "complete_input": "artifacts\\colab_full_amr_training\\train_extra_10.pt",
+      "complete_sha256": "ad7cd58a3378324426efce59fbb053f794af97abfe205965e26ea6d40f2b0839",
+      "reason": "Transfer chunks concatenate byte-for-byte to verified complete .pt input"
+    },
+    {
+      "path": "artifacts\\colab_full_amr_training\\train_extra_10.pt.part04",
+      "bytes": 45884129,
+      "sha256": "ff022b36b22225f289134add411df04f80d4f3c7e0e562484b4fa7b1c1116568",
+      "complete_input": "artifacts\\colab_full_amr_training\\train_extra_10.pt",
+      "complete_sha256": "ad7cd58a3378324426efce59fbb053f794af97abfe205965e26ea6d40f2b0839",
+      "reason": "Transfer chunks concatenate byte-for-byte to verified complete .pt input"
+    },
+    {
+      "path": "artifacts\\colab_full_amr_training\\train_extra_11.pt.part01",
+      "bytes": 83886080,
+      "sha256": "591d4fe4b39a31a3e472d86709d9fb8b4f675ce5af9d689a27f2d13e82abccdf",
+      "complete_input": "artifacts\\colab_full_amr_training\\train_extra_11.pt",
+      "complete_sha256": "0c30c1b2f116b9bad39f7c98ff980712f122d754bf7f7cccfdee6bb5fcc43d62",
+      "reason": "Transfer chunks concatenate byte-for-byte to verified complete .pt input"
+    },
+    {
+      "path": "artifacts\\colab_full_amr_training\\train_extra_11.pt.part02",
+      "bytes": 83886080,
+      "sha256": "d1925415d6a599a2ac160f40fef81a3e16f8c1500bd97b2151861622b5850052",
+      "complete_input": "artifacts\\colab_full_amr_training\\train_extra_11.pt",
+      "complete_sha256": "0c30c1b2f116b9bad39f7c98ff980712f122d754bf7f7cccfdee6bb5fcc43d62",
+      "reason": "Transfer chunks concatenate byte-for-byte to verified complete .pt input"
+    },
+    {
+      "path": "artifacts\\colab_full_amr_training\\train_extra_11.pt.part03",
+      "bytes": 83886080,
+      "sha256": "e4941a5a16340a8dca10a3ac07b90b22620fa2fc86ccc5b503fd5ec8aca8c6e4",
+      "complete_input": "artifacts\\colab_full_amr_training\\train_extra_11.pt",
+      "complete_sha256": "0c30c1b2f116b9bad39f7c98ff980712f122d754bf7f7cccfdee6bb5fcc43d62",
+      "reason": "Transfer chunks concatenate byte-for-byte to verified complete .pt input"
+    },
+    {
+      "path": "artifacts\\colab_full_amr_training\\train_extra_11.pt.part04",
+      "bytes": 83886080,
+      "sha256": "4a4c4f6ddd60638e538aa393c88492bd619e5845ccb46807d48336efb0add39f",
+      "complete_input": "artifacts\\colab_full_amr_training\\train_extra_11.pt",
+      "complete_sha256": "0c30c1b2f116b9bad39f7c98ff980712f122d754bf7f7cccfdee6bb5fcc43d62",
+      "reason": "Transfer chunks concatenate byte-for-byte to verified complete .pt input"
+    },
+    {
+      "path": "artifacts\\colab_full_amr_training\\train_extra_11.pt.part05",
+      "bytes": 5301325,
+      "sha256": "77064f4ef1a2baae859caf39949ddf27a2176016bc5453c150a84b45b56b8713",
+      "complete_input": "artifacts\\colab_full_amr_training\\train_extra_11.pt",
+      "complete_sha256": "0c30c1b2f116b9bad39f7c98ff980712f122d754bf7f7cccfdee6bb5fcc43d62",
+      "reason": "Transfer chunks concatenate byte-for-byte to verified complete .pt input"
+    },
+    {
+      "path": "artifacts\\colab_full_amr_training\\train_extra_12.pt.part01",
+      "bytes": 83886080,
+      "sha256": "5ac6a937869318f46f4c88354e02cf42028fc47e4e2bc72da00b8fc39534df66",
+      "complete_input": "artifacts\\colab_full_amr_training\\train_extra_12.pt",
+      "complete_sha256": "875d4a1951b4c9dbcf23e714db1a25a76b6a5f3da05cc095f794f828e068b82d",
+      "reason": "Transfer chunks concatenate byte-for-byte to verified complete .pt input"
+    },
+    {
+      "path": "artifacts\\colab_full_amr_training\\train_extra_12.pt.part02",
+      "bytes": 83886080,
+      "sha256": "638934711a046e2a116ac2efba27919da3e71ec3007f534a5012e3f6c1a9681b",
+      "complete_input": "artifacts\\colab_full_amr_training\\train_extra_12.pt",
+      "complete_sha256": "875d4a1951b4c9dbcf23e714db1a25a76b6a5f3da05cc095f794f828e068b82d",
+      "reason": "Transfer chunks concatenate byte-for-byte to verified complete .pt input"
+    },
+    {
+      "path": "artifacts\\colab_full_amr_training\\train_extra_12.pt.part03",
+      "bytes": 24253153,
+      "sha256": "52abdd55d506b66b8544bec65b1e9c0597ac852a49b8090512868fe15f00bc01",
+      "complete_input": "artifacts\\colab_full_amr_training\\train_extra_12.pt",
+      "complete_sha256": "875d4a1951b4c9dbcf23e714db1a25a76b6a5f3da05cc095f794f828e068b82d",
+      "reason": "Transfer chunks concatenate byte-for-byte to verified complete .pt input"
+    },
+    {
+      "path": "artifacts\\colab_full_amr_training\\train_extra_13.pt.part01",
+      "bytes": 83886080,
+      "sha256": "aafe78a1c8abf5cccc92971721a31c32e7dfb79709d777c30eff244c0b6fc224",
+      "complete_input": "artifacts\\colab_full_amr_training\\train_extra_13.pt",
+      "complete_sha256": "39ce24ec5a8c5356e9fad8945cb3e2a4560ba68d947af4d39ba0fab40f1d12dc",
+      "reason": "Transfer chunks concatenate byte-for-byte to verified complete .pt input"
+    },
+    {
+      "path": "artifacts\\colab_full_amr_training\\train_extra_13.pt.part02",
+      "bytes": 83886080,
+      "sha256": "beaf34d73b9c759b7b3023537e99ff2d669895a5eabacb9b77006b690cdc284a",
+      "complete_input": "artifacts\\colab_full_amr_training\\train_extra_13.pt",
+      "complete_sha256": "39ce24ec5a8c5356e9fad8945cb3e2a4560ba68d947af4d39ba0fab40f1d12dc",
+      "reason": "Transfer chunks concatenate byte-for-byte to verified complete .pt input"
+    },
+    {
+      "path": "artifacts\\colab_full_amr_training\\train_extra_13.pt.part03",
+      "bytes": 76636619,
+      "sha256": "e0406c94d619e65e666c60474b8b8b5bfbfaaa2407c21cd0d6a1c9ab013a4e0b",
+      "complete_input": "artifacts\\colab_full_amr_training\\train_extra_13.pt",
+      "complete_sha256": "39ce24ec5a8c5356e9fad8945cb3e2a4560ba68d947af4d39ba0fab40f1d12dc",
+      "reason": "Transfer chunks concatenate byte-for-byte to verified complete .pt input"
+    },
+    {
+      "path": "codex\\tmp\\simplify_validation\\add_ground_truth.mjs",
+      "bytes": 5222,
+      "sha256": "58d21469e6f06eb550d53ffe7035b257e508cfb9c1f5cf9b104c49968c2653ab"
+    },
+    {
+      "path": "codex\\tmp\\simplify_validation\\before.png",
+      "bytes": 46174,
+      "sha256": "6770358679bab732f1a901e0cb57163eee59c6d9f477a1c8f69893ed5701302e"
+    },
+    {
+      "path": "codex\\tmp\\simplify_validation\\edit.mjs",
+      "bytes": 6113,
+      "sha256": "256e9d82887caf1b087fd02284ed49d666220a39c09d5316de44b7d423b2233c"
+    },
+    {
+      "path": "codex\\tmp\\simplify_validation\\ground-truth.png",
+      "bytes": 54113,
+      "sha256": "5a12ce5d288da2baed892673e685f41d8a361829c1b8d44ccdffe8029af8b5f3"
+    },
+    {
+      "path": "codex\\tmp\\simplify_validation\\gt-summary.png",
+      "bytes": 16151,
+      "sha256": "a25daa9168f1729b09a05e7d24594570ebb002a4f7a1e56ed6aa5a7584d315b3"
+    },
+    {
+      "path": "codex\\tmp\\simplify_validation\\original.inspect.ndjson",
+      "bytes": 19587749,
+      "sha256": "aa535c4a0411e081f2c514365d79dd9d1e54f3b0ae84437a357cf23c93008a3c"
+    },
+    {
+      "path": "codex\\tmp\\simplify_validation\\original.xlsx",
+      "bytes": 1179561,
+      "sha256": "5bc9ffd6dd20f2f172b3fbd9f7cabc7d2f510937ac3e2f44eeb41ed55b09313e"
+    },
+    {
+      "path": "codex\\tmp\\simplify_validation\\predictions.png",
+      "bytes": 62973,
+      "sha256": "d25b22796cd91b07accaa281aa0b23d8535b5e6bef9b5597117fc628439cd3f7"
+    },
+    {
+      "path": "codex\\tmp\\simplify_validation\\rename_labels.mjs",
+      "bytes": 3181,
+      "sha256": "2d6af6ee7b2cda751191f6dc13bf382cb9d60e505550d9392db41ea3ee6b89b7"
+    },
+    {
+      "path": "codex\\tmp\\simplify_validation\\renamed-scores.png",
+      "bytes": 13291,
+      "sha256": "97b20ef202009d547e62f4a9f01eba7dbe40c011d7eea4fad12eaacf7e5510e7"
+    },
+    {
+      "path": "codex\\tmp\\simplify_validation\\renamed-summary.png",
+      "bytes": 16151,
+      "sha256": "a25daa9168f1729b09a05e7d24594570ebb002a4f7a1e56ed6aa5a7584d315b3"
+    },
+    {
+      "path": "codex\\tmp\\simplify_validation\\renamed.xlsx",
+      "bytes": 1175347,
+      "sha256": "dda0501c32a622c7cb1c0e283af8a447be180663e02167c29c11c39f7ee1e50a"
+    },
+    {
+      "path": "codex\\tmp\\simplify_validation\\renamed.xlsx.inspect.ndjson",
+      "bytes": 20461022,
+      "sha256": "f452cb389b2b2c8cdd9070620006121f813479f57713c5b89b8d49177f90f13e"
+    },
+    {
+      "path": "codex\\tmp\\simplify_validation\\review-columns.png",
+      "bytes": 9974,
+      "sha256": "5d92ce76555575b9eb7c969e0f3fb97bd60e3c4252ba016f523a43ee76ab2c50"
+    },
+    {
+      "path": "codex\\tmp\\simplify_validation\\scores.png",
+      "bytes": 20114,
+      "sha256": "8b53a2b69bb34987249d6b752efdf557a9bc66ccb50b39624a895d25c6ad03c5"
+    },
+    {
+      "path": "codex\\tmp\\simplify_validation\\sentences.png",
+      "bytes": 30559,
+      "sha256": "5ab10d0983a2db855ad2780fd01c09a30f603395a4ebf46fddb7b66a28318aea"
+    },
+    {
+      "path": "codex\\tmp\\simplify_validation\\summary.png",
+      "bytes": 45697,
+      "sha256": "8f18f4ad29da461531990b71f7d5ed412b9633201b69e205ffd63928ba7b9262"
+    },
+    {
+      "path": "codex\\tmp\\simplify_validation\\validated.xlsx",
+      "bytes": 1175354,
+      "sha256": "5664b84b5aadec913541540401edd416aa930199caa98783aa5bb0c28cd45c5e"
+    },
+    {
+      "path": "codex\\tmp\\simplify_validation\\validated.xlsx.inspect.ndjson",
+      "bytes": 18925673,
+      "sha256": "dc13d7fc35ce9bfda2bb7792fb7163f2bf5960468e91868cbf61ea8695da5524"
+    },
+    {
+      "path": "codex\\tmp\\simplify_validation\\with_ground_truth.xlsx",
+      "bytes": 1180973,
+      "sha256": "de826e4b25684c034c7e21bed3bd16fff9e09dc584ddc71143243e8858113e79"
+    },
+    {
+      "path": "codex\\tmp\\simplify_validation\\with_ground_truth.xlsx.inspect.ndjson",
+      "bytes": 20889485,
+      "sha256": "51dd5f3d26f8d5a77476754bb12b6ba2828f2ea85f24f72ca8305ece11334d97"
+    },
+    {
+      "path": "artifacts\\flag_e024_lead_bias_followup_dev1000\\cases.json",
+      "bytes": 23305,
+      "sha256": "23bcc39d24feeb7daa227f7a09bfa5d97aefcb912ccb037926ca14b52cbd951f"
+    },
+    {
+      "path": "artifacts\\flag_e024_lead_bias_followup_dev1000\\cases.md",
+      "bytes": 75688,
+      "sha256": "9bd94bce32753573761de7454b3ba3aca8622d864b74f56fd5f657243868edd8"
+    },
+    {
+      "path": "artifacts\\flag_e024_lead_bias_followup_dev1000\\checksums.json",
+      "bytes": 531,
+      "sha256": "20db424629cca2f156bc186fba976002cae80a6a4a2bf173aa2ca0c0e331d907"
+    },
+    {
+      "path": "artifacts\\flag_e024_lead_bias_followup_dev1000\\document_diagnostics.csv",
+      "bytes": 596159,
+      "sha256": "683bb5cf5db9ff7c35c790771e56da8f23ce0bd5121de4914782d46312c4a0b5"
+    },
+    {
+      "path": "artifacts\\flag_e024_lead_bias_followup_dev1000\\provenance.json",
+      "bytes": 4137,
+      "sha256": "650e52b02287bece60dc0c2ed26d7eb3035000bb937d8646ce7450d4a5d7496e"
+    },
+    {
+      "path": "artifacts\\flag_e024_lead_bias_followup_dev1000\\report.md",
+      "bytes": 3920,
+      "sha256": "c34a038f806bc1f40961368680cda2ee86b415890e7133613d09a0b7dbbdccbc"
+    },
+    {
+      "path": "artifacts\\flag_e024_lead_bias_followup_dev1000\\strata.csv",
+      "bytes": 20170,
+      "sha256": "602fcccc44c913230e6304ca3d6ec0fad1e4f9b9478cd67379ec77417f349da3"
+    },
+    {
+      "path": "artifacts\\experiment_record_cleanup\\EXPERIMENTS.proposed.md",
+      "bytes": 43810,
+      "sha256": "94f62d76a9642c8a5748d23dc00b3a97555d69fedd13787ba1fb31839032c82e"
+    },
+    {
+      "path": "artifacts\\experiment_record_cleanup\\runtimes.refreshed.json",
+      "bytes": 23988,
+      "sha256": "470591eef52168d6cbbdac844f4cf8617afbcaccd84cd884bb48fd9f5c3e4284"
+    }
+  ],
+  "preserved": [
+    "canonical articles and provided labels",
+    "datasets/locks",
+    "data/liputan6",
+    "runs checkpoints and frozen sources",
+    "complete training input .pt files and manifests",
+    "current experiment code and progress"
+  ],
+  "verified_upload_duplicates": [
+    {
+      "path": "artifacts\\colab_e016\\train_01.pt.part01",
+      "bytes": 83886080,
+      "sha256": "3e3f4665390b18f3e87ecf83c281f4486af22e705b4fb153dafd5284f84dbf3f",
+      "complete_input": "artifacts\\colab_e016\\train_01.pt",
+      "complete_sha256": "e4b2bd69b34b49936b87ea5058d7d67a873806b92d7a382bb005b86ef7408ecf",
+      "reason": "Transfer chunks concatenate byte-for-byte to verified complete .pt input"
+    },
+    {
+      "path": "artifacts\\colab_e016\\train_01.pt.part02",
+      "bytes": 83886080,
+      "sha256": "ea1f0919d24235c2278c5a7c8907471a4aa2c1a6df4a466495cb3e4d55e4a7be",
+      "complete_input": "artifacts\\colab_e016\\train_01.pt",
+      "complete_sha256": "e4b2bd69b34b49936b87ea5058d7d67a873806b92d7a382bb005b86ef7408ecf",
+      "reason": "Transfer chunks concatenate byte-for-byte to verified complete .pt input"
+    },
+    {
+      "path": "artifacts\\colab_e016\\train_01.pt.part03",
+      "bytes": 43285661,
+      "sha256": "f91879d2a5b526e1a513ab4f21bb89942bf90ba2609703740bc821bfad1a40b8",
+      "complete_input": "artifacts\\colab_e016\\train_01.pt",
+      "complete_sha256": "e4b2bd69b34b49936b87ea5058d7d67a873806b92d7a382bb005b86ef7408ecf",
+      "reason": "Transfer chunks concatenate byte-for-byte to verified complete .pt input"
+    },
+    {
+      "path": "artifacts\\colab_e016\\train_02.pt.part01",
+      "bytes": 83886080,
+      "sha256": "8807540184c485d179c6dc9a9aa31357abd04deece760d3f2940b9a923bb9b17",
+      "complete_input": "artifacts\\colab_e016\\train_02.pt",
+      "complete_sha256": "54df94db92b671932b5b24f5683acfd1a9a2063291d431fcff78bc118f1b1556",
+      "reason": "Transfer chunks concatenate byte-for-byte to verified complete .pt input"
+    },
+    {
+      "path": "artifacts\\colab_e016\\train_02.pt.part02",
+      "bytes": 83886080,
+      "sha256": "b02a6942560678d158bd605d38a3bb41b13c65dae070ee871b5054562d98e220",
+      "complete_input": "artifacts\\colab_e016\\train_02.pt",
+      "complete_sha256": "54df94db92b671932b5b24f5683acfd1a9a2063291d431fcff78bc118f1b1556",
+      "reason": "Transfer chunks concatenate byte-for-byte to verified complete .pt input"
+    },
+    {
+      "path": "artifacts\\colab_e016\\train_02.pt.part03",
+      "bytes": 21256157,
+      "sha256": "470d54f35b601e42ee1be1fa943e077c1985a8c980d1cccea589e4816a4d8eaa",
+      "complete_input": "artifacts\\colab_e016\\train_02.pt",
+      "complete_sha256": "54df94db92b671932b5b24f5683acfd1a9a2063291d431fcff78bc118f1b1556",
+      "reason": "Transfer chunks concatenate byte-for-byte to verified complete .pt input"
+    },
+    {
+      "path": "artifacts\\colab_e016\\train_03.pt.part01",
+      "bytes": 83886080,
+      "sha256": "27af4a41c8d0107f7ccfbfd32340a2c421769995cec3c8c76c320f71cd665db2",
+      "complete_input": "artifacts\\colab_e016\\train_03.pt",
+      "complete_sha256": "6b136f0de60961112f3e8bca2f7201c6a8088cfbd829a4b7538d273ef051a3cb",
+      "reason": "Transfer chunks concatenate byte-for-byte to verified complete .pt input"
+    },
+    {
+      "path": "artifacts\\colab_e016\\train_03.pt.part02",
+      "bytes": 83886080,
+      "sha256": "55809822eb29eecabde17a884a6946ed04a97019cedadd6aac13dc0036f9c1dc",
+      "complete_input": "artifacts\\colab_e016\\train_03.pt",
+      "complete_sha256": "6b136f0de60961112f3e8bca2f7201c6a8088cfbd829a4b7538d273ef051a3cb",
+      "reason": "Transfer chunks concatenate byte-for-byte to verified complete .pt input"
+    },
+    {
+      "path": "artifacts\\colab_e016\\train_03.pt.part03",
+      "bytes": 7308317,
+      "sha256": "490bbed6a89133698a3bdf68a4f7859f83cdde8291949b7a55669843ee7795f9",
+      "complete_input": "artifacts\\colab_e016\\train_03.pt",
+      "complete_sha256": "6b136f0de60961112f3e8bca2f7201c6a8088cfbd829a4b7538d273ef051a3cb",
+      "reason": "Transfer chunks concatenate byte-for-byte to verified complete .pt input"
+    },
+    {
+      "path": "artifacts\\colab_e016\\train_04.pt.part01",
+      "bytes": 83886080,
+      "sha256": "63e55758c9c499cece8f8b324181299eb3b2b7c96da3c520e1bbbfed7cbfd852",
+      "complete_input": "artifacts\\colab_e016\\train_04.pt",
+      "complete_sha256": "0bfe37804327a26b5a71f3146ff6d13621483a1fcf603712289e3bacdaba62c1",
+      "reason": "Transfer chunks concatenate byte-for-byte to verified complete .pt input"
+    },
+    {
+      "path": "artifacts\\colab_e016\\train_04.pt.part02",
+      "bytes": 80267357,
+      "sha256": "c261e7da57a00f05f6fe541e1ba4afe78835976853c22b2fdaad7daa03d77312",
+      "complete_input": "artifacts\\colab_e016\\train_04.pt",
+      "complete_sha256": "0bfe37804327a26b5a71f3146ff6d13621483a1fcf603712289e3bacdaba62c1",
+      "reason": "Transfer chunks concatenate byte-for-byte to verified complete .pt input"
+    },
+    {
+      "path": "artifacts\\colab_e016\\train_05.pt.part01",
+      "bytes": 83886080,
+      "sha256": "f23aca1fe8a9a78a19397e781290c700695bfce10056e5779487de0a11ee5197",
+      "complete_input": "artifacts\\colab_e016\\train_05.pt",
+      "complete_sha256": "bc8dd522527223318bdc704142ae0f7908200cbe45954b3d363f6a2c4a539a13",
+      "reason": "Transfer chunks concatenate byte-for-byte to verified complete .pt input"
+    },
+    {
+      "path": "artifacts\\colab_e016\\train_05.pt.part02",
+      "bytes": 65370461,
+      "sha256": "19aa702032fa98f878ef54d856f2794e86af3bc8fa12d6237b036e88223a29a4",
+      "complete_input": "artifacts\\colab_e016\\train_05.pt",
+      "complete_sha256": "bc8dd522527223318bdc704142ae0f7908200cbe45954b3d363f6a2c4a539a13",
+      "reason": "Transfer chunks concatenate byte-for-byte to verified complete .pt input"
+    },
+    {
+      "path": "artifacts\\colab_e016\\train_06.pt.part01",
+      "bytes": 83886080,
+      "sha256": "606686007a5482ea7460920996bca71b1f263da192ec5c409776094a4c725481",
+      "complete_input": "artifacts\\colab_e016\\train_06.pt",
+      "complete_sha256": "acfd3e4cc0d9386aa50ec9ba9b267a0607d6a97c767fd69a688e0083fa291b56",
+      "reason": "Transfer chunks concatenate byte-for-byte to verified complete .pt input"
+    },
+    {
+      "path": "artifacts\\colab_e016\\train_06.pt.part02",
+      "bytes": 83886080,
+      "sha256": "a42b0f02412cdb9e3c6b6549714f5ad8ec8a0b9f2cde6d2e8b8de9158537beca",
+      "complete_input": "artifacts\\colab_e016\\train_06.pt",
+      "complete_sha256": "acfd3e4cc0d9386aa50ec9ba9b267a0607d6a97c767fd69a688e0083fa291b56",
+      "reason": "Transfer chunks concatenate byte-for-byte to verified complete .pt input"
+    },
+    {
+      "path": "artifacts\\colab_e016\\train_06.pt.part03",
+      "bytes": 17725981,
+      "sha256": "0af67e58fa1504a8c52ae62992bb9e54bd183b3eded3f8559ecaba6f33262e01",
+      "complete_input": "artifacts\\colab_e016\\train_06.pt",
+      "complete_sha256": "acfd3e4cc0d9386aa50ec9ba9b267a0607d6a97c767fd69a688e0083fa291b56",
+      "reason": "Transfer chunks concatenate byte-for-byte to verified complete .pt input"
+    },
+    {
+      "path": "artifacts\\colab_e016\\train_07.pt.part01",
+      "bytes": 83886080,
+      "sha256": "f3af3974cfa75a25a33404fdab1cb123f512318b3a99b69ae7a34af0be7d6778",
+      "complete_input": "artifacts\\colab_e016\\train_07.pt",
+      "complete_sha256": "15b7d7a5092d73cc6c49cd34ed6ac971691b403cd9291e4180f20e472ff62b27",
+      "reason": "Transfer chunks concatenate byte-for-byte to verified complete .pt input"
+    },
+    {
+      "path": "artifacts\\colab_e016\\train_07.pt.part02",
+      "bytes": 83886080,
+      "sha256": "31114617021241024f6ba83e77eaabdab5580934394902ff996c315e184fafc3",
+      "complete_input": "artifacts\\colab_e016\\train_07.pt",
+      "complete_sha256": "15b7d7a5092d73cc6c49cd34ed6ac971691b403cd9291e4180f20e472ff62b27",
+      "reason": "Transfer chunks concatenate byte-for-byte to verified complete .pt input"
+    },
+    {
+      "path": "artifacts\\colab_e016\\train_07.pt.part03",
+      "bytes": 83886080,
+      "sha256": "c25019d3d9e64e987cba96f79476d27619c462596bdd8831779046ce5678dd1d",
+      "complete_input": "artifacts\\colab_e016\\train_07.pt",
+      "complete_sha256": "15b7d7a5092d73cc6c49cd34ed6ac971691b403cd9291e4180f20e472ff62b27",
+      "reason": "Transfer chunks concatenate byte-for-byte to verified complete .pt input"
+    },
+    {
+      "path": "artifacts\\colab_e016\\train_07.pt.part04",
+      "bytes": 83886080,
+      "sha256": "fe9fd4d69afe8c0ca8ceba6a18df17134eab7e057e691c9160e07a66c7d72625",
+      "complete_input": "artifacts\\colab_e016\\train_07.pt",
+      "complete_sha256": "15b7d7a5092d73cc6c49cd34ed6ac971691b403cd9291e4180f20e472ff62b27",
+      "reason": "Transfer chunks concatenate byte-for-byte to verified complete .pt input"
+    },
+    {
+      "path": "artifacts\\colab_e016\\train_07.pt.part05",
+      "bytes": 8665949,
+      "sha256": "0ee5b1aaeaad8909585259322a8f7f3bb7dda46eee7b9f3e7266f7de62a7320e",
+      "complete_input": "artifacts\\colab_e016\\train_07.pt",
+      "complete_sha256": "15b7d7a5092d73cc6c49cd34ed6ac971691b403cd9291e4180f20e472ff62b27",
+      "reason": "Transfer chunks concatenate byte-for-byte to verified complete .pt input"
+    },
+    {
+      "path": "artifacts\\colab_e016\\train_08.pt.part01",
+      "bytes": 83886080,
+      "sha256": "9a48dba6d8319bdf95c0dd891499e5d1852dcaebcf99d6408aa3428c3cd17787",
+      "complete_input": "artifacts\\colab_e016\\train_08.pt",
+      "complete_sha256": "ab61c3df0c85adee82a2e150b518110ed22a0107e3ecb7508e8e459f7f37ad8e",
+      "reason": "Transfer chunks concatenate byte-for-byte to verified complete .pt input"
+    },
+    {
+      "path": "artifacts\\colab_e016\\train_08.pt.part02",
+      "bytes": 83886080,
+      "sha256": "e13ab7fb68e55206b40296543c0f68ae4d7f0293630f008501a077f2bbc2833d",
+      "complete_input": "artifacts\\colab_e016\\train_08.pt",
+      "complete_sha256": "ab61c3df0c85adee82a2e150b518110ed22a0107e3ecb7508e8e459f7f37ad8e",
+      "reason": "Transfer chunks concatenate byte-for-byte to verified complete .pt input"
+    },
+    {
+      "path": "artifacts\\colab_e016\\train_08.pt.part03",
+      "bytes": 14001373,
+      "sha256": "4d3635beaf7627b18cd66f79322b1f450fa2d854d14cbf595c5ced84202ee924",
+      "complete_input": "artifacts\\colab_e016\\train_08.pt",
+      "complete_sha256": "ab61c3df0c85adee82a2e150b518110ed22a0107e3ecb7508e8e459f7f37ad8e",
+      "reason": "Transfer chunks concatenate byte-for-byte to verified complete .pt input"
+    },
+    {
+      "path": "artifacts\\colab_e016\\train_09.pt.part01",
+      "bytes": 83886080,
+      "sha256": "cb60e36652e3073058ba26ea8442102ca48b5f1a0622235a93674694910d9ce3",
+      "complete_input": "artifacts\\colab_e016\\train_09.pt",
+      "complete_sha256": "1ac14cd60a952e774d9c3952b4bf02e97aad3143aed4c002f38f9afc8836bc04",
+      "reason": "Transfer chunks concatenate byte-for-byte to verified complete .pt input"
+    },
+    {
+      "path": "artifacts\\colab_e016\\train_09.pt.part02",
+      "bytes": 83886080,
+      "sha256": "3dc23d7fdb892a8c9174f9b55b8c0b9e924577f99b209f5d214609a7ef1fb4a1",
+      "complete_input": "artifacts\\colab_e016\\train_09.pt",
+      "complete_sha256": "1ac14cd60a952e774d9c3952b4bf02e97aad3143aed4c002f38f9afc8836bc04",
+      "reason": "Transfer chunks concatenate byte-for-byte to verified complete .pt input"
+    },
+    {
+      "path": "artifacts\\colab_e016\\train_09.pt.part03",
+      "bytes": 27297821,
+      "sha256": "0ba73ac4b992d36dc441a73eada60cf39b5d83410a93674187399b18289ecf46",
+      "complete_input": "artifacts\\colab_e016\\train_09.pt",
+      "complete_sha256": "1ac14cd60a952e774d9c3952b4bf02e97aad3143aed4c002f38f9afc8836bc04",
+      "reason": "Transfer chunks concatenate byte-for-byte to verified complete .pt input"
+    },
+    {
+      "path": "artifacts\\colab_e016\\train_10.pt.part01",
+      "bytes": 83886080,
+      "sha256": "992705b0932e4ffb9e659ebbcc056414520ba27abe8125e71c8f22dd37d0e164",
+      "complete_input": "artifacts\\colab_e016\\train_10.pt",
+      "complete_sha256": "e48ef5fc07489a10c4ff3fb5b4d6489c7be063aeef7692d9f44ad657a59836fb",
+      "reason": "Transfer chunks concatenate byte-for-byte to verified complete .pt input"
+    },
+    {
+      "path": "artifacts\\colab_e016\\train_10.pt.part02",
+      "bytes": 83886080,
+      "sha256": "09b7647a1b10b5c9464b248986c621b0749eed2dd5493ec7b953583e1917d67c",
+      "complete_input": "artifacts\\colab_e016\\train_10.pt",
+      "complete_sha256": "e48ef5fc07489a10c4ff3fb5b4d6489c7be063aeef7692d9f44ad657a59836fb",
+      "reason": "Transfer chunks concatenate byte-for-byte to verified complete .pt input"
+    },
+    {
+      "path": "artifacts\\colab_e016\\train_10.pt.part03",
+      "bytes": 25125213,
+      "sha256": "1882feadbd8a39fe203135325c48418c38e33e31f55c576f89a353470ac9a2a3",
+      "complete_input": "artifacts\\colab_e016\\train_10.pt",
+      "complete_sha256": "e48ef5fc07489a10c4ff3fb5b4d6489c7be063aeef7692d9f44ad657a59836fb",
+      "reason": "Transfer chunks concatenate byte-for-byte to verified complete .pt input"
+    },
+    {
+      "path": "artifacts\\colab_e016\\dev_01.pt.part01",
+      "bytes": 83886080,
+      "sha256": "ea330109d320953ebd751af2c647227cbbc36cc2e075cef616d62a21b7ac911a",
+      "complete_input": "artifacts\\colab_e016\\dev_01.pt",
+      "complete_sha256": "fb6598ea7e7e328ceb38eb3cca80b5fa87fdd31b6c072283d043bd8e878a787c",
+      "reason": "Transfer chunks concatenate byte-for-byte to verified complete .pt input"
+    },
+    {
+      "path": "artifacts\\colab_e016\\dev_01.pt.part02",
+      "bytes": 83886080,
+      "sha256": "fb6ee74a1b9797a8b9bb2533d468b51c95de870721e127753be660ba7f300a00",
+      "complete_input": "artifacts\\colab_e016\\dev_01.pt",
+      "complete_sha256": "fb6598ea7e7e328ceb38eb3cca80b5fa87fdd31b6c072283d043bd8e878a787c",
+      "reason": "Transfer chunks concatenate byte-for-byte to verified complete .pt input"
+    },
+    {
+      "path": "artifacts\\colab_e016\\dev_01.pt.part03",
+      "bytes": 29970289,
+      "sha256": "1e0eea89e6f37aa4fb17ce8f324d6598e43a74d83597660f90aea3d2d2c7396f",
+      "complete_input": "artifacts\\colab_e016\\dev_01.pt",
+      "complete_sha256": "fb6598ea7e7e328ceb38eb3cca80b5fa87fdd31b6c072283d043bd8e878a787c",
+      "reason": "Transfer chunks concatenate byte-for-byte to verified complete .pt input"
+    },
+    {
+      "path": "artifacts\\colab_e016\\dev_02.pt.part01",
+      "bytes": 83886080,
+      "sha256": "7583a22eca567838c97533b7e9514f7b3e58f05bf49a1b110446efadf02ace1b",
+      "complete_input": "artifacts\\colab_e016\\dev_02.pt",
+      "complete_sha256": "650d9dba8308de19f00c2e457cc3d17a11b2ae8f0ecdbb27689c15b3721ab172",
+      "reason": "Transfer chunks concatenate byte-for-byte to verified complete .pt input"
+    },
+    {
+      "path": "artifacts\\colab_e016\\dev_02.pt.part02",
+      "bytes": 83886080,
+      "sha256": "eb09ef43bd0b1d5c3c6cd46221c18c188263307749e88c44f50712e221cf3c07",
+      "complete_input": "artifacts\\colab_e016\\dev_02.pt",
+      "complete_sha256": "650d9dba8308de19f00c2e457cc3d17a11b2ae8f0ecdbb27689c15b3721ab172",
+      "reason": "Transfer chunks concatenate byte-for-byte to verified complete .pt input"
+    },
+    {
+      "path": "artifacts\\colab_e016\\dev_02.pt.part03",
+      "bytes": 49266801,
+      "sha256": "f35ecc39adf756ba8068b99173477d7ce188aa9c24bdc341080492b9d1f56b5b",
+      "complete_input": "artifacts\\colab_e016\\dev_02.pt",
+      "complete_sha256": "650d9dba8308de19f00c2e457cc3d17a11b2ae8f0ecdbb27689c15b3721ab172",
+      "reason": "Transfer chunks concatenate byte-for-byte to verified complete .pt input"
+    },
+    {
+      "path": "artifacts\\colab_e016\\dev_03.pt.part01",
+      "bytes": 39107041,
+      "sha256": "96c241fb161f7abb1c3a3d985723106faeffe3eb9246bf408c1091e53a19e476",
+      "complete_input": "artifacts\\colab_e016\\dev_03.pt",
+      "complete_sha256": "96c241fb161f7abb1c3a3d985723106faeffe3eb9246bf408c1091e53a19e476",
+      "reason": "Transfer chunks concatenate byte-for-byte to verified complete .pt input"
+    },
+    {
+      "path": "artifacts\\colab_full_amr_training\\train_extra_01.pt.part01",
+      "bytes": 83886080,
+      "sha256": "316f27f68a55d385563e062aaf42fbf3625f421138df0e3dc7f97555c7dfdc98",
+      "complete_input": "artifacts\\colab_full_amr_training\\train_extra_01.pt",
+      "complete_sha256": "d753294fb82fac6fad6c4f8b5f0cc3e32ac5050a564ef3b315ab1ec972d231e8",
+      "reason": "Transfer chunks concatenate byte-for-byte to verified complete .pt input"
+    },
+    {
+      "path": "artifacts\\colab_full_amr_training\\train_extra_01.pt.part02",
+      "bytes": 83886080,
+      "sha256": "d9bc4d510d737ea0a1c7888063bbfb29637434dfe65242fbd9422ac9b4157b57",
+      "complete_input": "artifacts\\colab_full_amr_training\\train_extra_01.pt",
+      "complete_sha256": "d753294fb82fac6fad6c4f8b5f0cc3e32ac5050a564ef3b315ab1ec972d231e8",
+      "reason": "Transfer chunks concatenate byte-for-byte to verified complete .pt input"
+    },
+    {
+      "path": "artifacts\\colab_full_amr_training\\train_extra_01.pt.part03",
+      "bytes": 83886080,
+      "sha256": "d77db5c934cde2d44ce3694423eb7a23e1fb7b5794d78b8c8e0c0204f3d16972",
+      "complete_input": "artifacts\\colab_full_amr_training\\train_extra_01.pt",
+      "complete_sha256": "d753294fb82fac6fad6c4f8b5f0cc3e32ac5050a564ef3b315ab1ec972d231e8",
+      "reason": "Transfer chunks concatenate byte-for-byte to verified complete .pt input"
+    },
+    {
+      "path": "artifacts\\colab_full_amr_training\\train_extra_01.pt.part04",
+      "bytes": 12469665,
+      "sha256": "54afa24970cb42f31b0b0cc1e47bb4ae088dd83f020c92153b890eab9ca5d20b",
+      "complete_input": "artifacts\\colab_full_amr_training\\train_extra_01.pt",
+      "complete_sha256": "d753294fb82fac6fad6c4f8b5f0cc3e32ac5050a564ef3b315ab1ec972d231e8",
+      "reason": "Transfer chunks concatenate byte-for-byte to verified complete .pt input"
+    },
+    {
+      "path": "artifacts\\colab_full_amr_training\\train_extra_02.pt.part01",
+      "bytes": 83886080,
+      "sha256": "3080a8aeb4ef04a339bef652e0de1620fe0f6d713dadd1e839c2a5b70a79baf0",
+      "complete_input": "artifacts\\colab_full_amr_training\\train_extra_02.pt",
+      "complete_sha256": "cf89228bc805f319d8fb2f02dcaa9309c06338aac7015522ea9760c2fa775888",
+      "reason": "Transfer chunks concatenate byte-for-byte to verified complete .pt input"
+    },
+    {
+      "path": "artifacts\\colab_full_amr_training\\train_extra_02.pt.part02",
+      "bytes": 83886080,
+      "sha256": "c5be002146d2d5fd6fbe936f10b7d7d21b25e88eb0b7646a0c2b100548d411b9",
+      "complete_input": "artifacts\\colab_full_amr_training\\train_extra_02.pt",
+      "complete_sha256": "cf89228bc805f319d8fb2f02dcaa9309c06338aac7015522ea9760c2fa775888",
+      "reason": "Transfer chunks concatenate byte-for-byte to verified complete .pt input"
+    },
+    {
+      "path": "artifacts\\colab_full_amr_training\\train_extra_02.pt.part03",
+      "bytes": 66949473,
+      "sha256": "1e4be2b186cc5606efa90bc3f82378ccfa4dffff0f5d42d439e5af0ac7dffff7",
+      "complete_input": "artifacts\\colab_full_amr_training\\train_extra_02.pt",
+      "complete_sha256": "cf89228bc805f319d8fb2f02dcaa9309c06338aac7015522ea9760c2fa775888",
+      "reason": "Transfer chunks concatenate byte-for-byte to verified complete .pt input"
+    },
+    {
+      "path": "artifacts\\colab_full_amr_training\\train_extra_03.pt.part01",
+      "bytes": 83886080,
+      "sha256": "466feb608724d77c5fada10e89d2d5ea2a74a250674d5b6eec8d72afe25f7f52",
+      "complete_input": "artifacts\\colab_full_amr_training\\train_extra_03.pt",
+      "complete_sha256": "36af6de4596998ab766f428005274f200fc9318cd1e63095b6eaf1847481acd2",
+      "reason": "Transfer chunks concatenate byte-for-byte to verified complete .pt input"
+    },
+    {
+      "path": "artifacts\\colab_full_amr_training\\train_extra_03.pt.part02",
+      "bytes": 83886080,
+      "sha256": "49b299579921d6c0fdee3c54f314943daf5c6ecc9b5ba3b8ec44f8bce1360018",
+      "complete_input": "artifacts\\colab_full_amr_training\\train_extra_03.pt",
+      "complete_sha256": "36af6de4596998ab766f428005274f200fc9318cd1e63095b6eaf1847481acd2",
+      "reason": "Transfer chunks concatenate byte-for-byte to verified complete .pt input"
+    },
+    {
+      "path": "artifacts\\colab_full_amr_training\\train_extra_03.pt.part03",
+      "bytes": 46668897,
+      "sha256": "7d8c648d983b4e73b401d11a2ef62847774ba5bf1530b24c09837f221f5e99fb",
+      "complete_input": "artifacts\\colab_full_amr_training\\train_extra_03.pt",
+      "complete_sha256": "36af6de4596998ab766f428005274f200fc9318cd1e63095b6eaf1847481acd2",
+      "reason": "Transfer chunks concatenate byte-for-byte to verified complete .pt input"
+    },
+    {
+      "path": "artifacts\\colab_full_amr_training\\train_extra_04.pt.part01",
+      "bytes": 83886080,
+      "sha256": "0819e082dbefeff6e27649df1ba3c8cb6f23aa312ba3ccc5f126aefcedb55dfd",
+      "complete_input": "artifacts\\colab_full_amr_training\\train_extra_04.pt",
+      "complete_sha256": "3cd57795239b607e6d8eb0ddec6088d8709229bda14871853f2101b0ce08d207",
+      "reason": "Transfer chunks concatenate byte-for-byte to verified complete .pt input"
+    },
+    {
+      "path": "artifacts\\colab_full_amr_training\\train_extra_04.pt.part02",
+      "bytes": 83886080,
+      "sha256": "c0b2b096bc77182f964060f8267e38606c27d592d9b8b39c56ce9e3f19b8ba54",
+      "complete_input": "artifacts\\colab_full_amr_training\\train_extra_04.pt",
+      "complete_sha256": "3cd57795239b607e6d8eb0ddec6088d8709229bda14871853f2101b0ce08d207",
+      "reason": "Transfer chunks concatenate byte-for-byte to verified complete .pt input"
+    },
+    {
+      "path": "artifacts\\colab_full_amr_training\\train_extra_04.pt.part03",
+      "bytes": 36025057,
+      "sha256": "a4e6cd9090bdebc04bc1af4cdf222c6cdf840bdff9a9baed841f0fedb602c05f",
+      "complete_input": "artifacts\\colab_full_amr_training\\train_extra_04.pt",
+      "complete_sha256": "3cd57795239b607e6d8eb0ddec6088d8709229bda14871853f2101b0ce08d207",
+      "reason": "Transfer chunks concatenate byte-for-byte to verified complete .pt input"
+    },
+    {
+      "path": "artifacts\\colab_full_amr_training\\train_extra_05.pt.part01",
+      "bytes": 83886080,
+      "sha256": "0eb18ee78b20eff75c4be4047a863a19724b89f309180b427cf2428fdf700714",
+      "complete_input": "artifacts\\colab_full_amr_training\\train_extra_05.pt",
+      "complete_sha256": "e970a96f78cdaee7cae1d62117e09d9e39644c145338fca44a6de2c9d7b431c1",
+      "reason": "Transfer chunks concatenate byte-for-byte to verified complete .pt input"
+    },
+    {
+      "path": "artifacts\\colab_full_amr_training\\train_extra_05.pt.part02",
+      "bytes": 83886080,
+      "sha256": "a9bd8dd09fb0c47816fa3b2521ed5779979c145793384f7261c1846ad30f459a",
+      "complete_input": "artifacts\\colab_full_amr_training\\train_extra_05.pt",
+      "complete_sha256": "e970a96f78cdaee7cae1d62117e09d9e39644c145338fca44a6de2c9d7b431c1",
+      "reason": "Transfer chunks concatenate byte-for-byte to verified complete .pt input"
+    },
+    {
+      "path": "artifacts\\colab_full_amr_training\\train_extra_05.pt.part03",
+      "bytes": 15142945,
+      "sha256": "bfc17171df3e5c42a4dd1054eb14ba9b37ed88edfd34de815c3f0e3557780308",
+      "complete_input": "artifacts\\colab_full_amr_training\\train_extra_05.pt",
+      "complete_sha256": "e970a96f78cdaee7cae1d62117e09d9e39644c145338fca44a6de2c9d7b431c1",
+      "reason": "Transfer chunks concatenate byte-for-byte to verified complete .pt input"
+    },
+    {
+      "path": "artifacts\\colab_full_amr_training\\train_extra_06.pt.part01",
+      "bytes": 83886080,
+      "sha256": "bd485dbec409774109c95a1677d7d22837ed17911ebef42415c069969da8aa21",
+      "complete_input": "artifacts\\colab_full_amr_training\\train_extra_06.pt",
+      "complete_sha256": "252b0ad2d5cfd85955b1f4d44157cf1368774d583eca5ab9e1d1b5323d94eace",
+      "reason": "Transfer chunks concatenate byte-for-byte to verified complete .pt input"
+    },
+    {
+      "path": "artifacts\\colab_full_amr_training\\train_extra_06.pt.part02",
+      "bytes": 83886080,
+      "sha256": "17cd1455866473d667410cb4ee7057a354b3e38e8930326b7d3d5fe6ee8a2bf2",
+      "complete_input": "artifacts\\colab_full_amr_training\\train_extra_06.pt",
+      "complete_sha256": "252b0ad2d5cfd85955b1f4d44157cf1368774d583eca5ab9e1d1b5323d94eace",
+      "reason": "Transfer chunks concatenate byte-for-byte to verified complete .pt input"
+    },
+    {
+      "path": "artifacts\\colab_full_amr_training\\train_extra_06.pt.part03",
+      "bytes": 3042977,
+      "sha256": "d874b16537fba159cc4cc5892ffffddeb6f38719a54316a8395e45eb0e317357",
+      "complete_input": "artifacts\\colab_full_amr_training\\train_extra_06.pt",
+      "complete_sha256": "252b0ad2d5cfd85955b1f4d44157cf1368774d583eca5ab9e1d1b5323d94eace",
+      "reason": "Transfer chunks concatenate byte-for-byte to verified complete .pt input"
+    },
+    {
+      "path": "artifacts\\colab_full_amr_training\\train_extra_07.pt.part01",
+      "bytes": 83886080,
+      "sha256": "568df2d2a64fbc39da6cc6095abfc1345ea8f98b6863b249e6888190cb361a3e",
+      "complete_input": "artifacts\\colab_full_amr_training\\train_extra_07.pt",
+      "complete_sha256": "6b3a871a1f93dd8adc60bd12fd0174d89f95d9abdecb35aa7ddbd28b3557444d",
+      "reason": "Transfer chunks concatenate byte-for-byte to verified complete .pt input"
+    },
+    {
+      "path": "artifacts\\colab_full_amr_training\\train_extra_07.pt.part02",
+      "bytes": 83886080,
+      "sha256": "96179bd3c3d87215dde6b8f97aae9487ba4225360f4ddbba0f582492b40f95ad",
+      "complete_input": "artifacts\\colab_full_amr_training\\train_extra_07.pt",
+      "complete_sha256": "6b3a871a1f93dd8adc60bd12fd0174d89f95d9abdecb35aa7ddbd28b3557444d",
+      "reason": "Transfer chunks concatenate byte-for-byte to verified complete .pt input"
+    },
+    {
+      "path": "artifacts\\colab_full_amr_training\\train_extra_07.pt.part03",
+      "bytes": 1192381,
+      "sha256": "036b6dc844af6ad7c027a70c6271156652c9805fa17d4f611a93f2a2caaea57d",
+      "complete_input": "artifacts\\colab_full_amr_training\\train_extra_07.pt",
+      "complete_sha256": "6b3a871a1f93dd8adc60bd12fd0174d89f95d9abdecb35aa7ddbd28b3557444d",
+      "reason": "Transfer chunks concatenate byte-for-byte to verified complete .pt input"
+    },
+    {
+      "path": "artifacts\\colab_full_amr_training\\train_extra_08.pt.part01",
+      "bytes": 83886080,
+      "sha256": "78f5fea2013a23c762d277eadb53612988e116d630c4001362b0844d32880dd7",
+      "complete_input": "artifacts\\colab_full_amr_training\\train_extra_08.pt",
+      "complete_sha256": "73379e02b44ae39eb2aef134f02868096906e5d1d9c55f8ea577b101b04359b7",
+      "reason": "Transfer chunks concatenate byte-for-byte to verified complete .pt input"
+    },
+    {
+      "path": "artifacts\\colab_full_amr_training\\train_extra_08.pt.part02",
+      "bytes": 73301665,
+      "sha256": "4510450012e1f845e99fd1a878ee560acac522385008305e99b926b0ab039ac4",
+      "complete_input": "artifacts\\colab_full_amr_training\\train_extra_08.pt",
+      "complete_sha256": "73379e02b44ae39eb2aef134f02868096906e5d1d9c55f8ea577b101b04359b7",
+      "reason": "Transfer chunks concatenate byte-for-byte to verified complete .pt input"
+    },
+    {
+      "path": "artifacts\\colab_full_amr_training\\train_extra_09.pt.part01",
+      "bytes": 83886080,
+      "sha256": "a8e0de578551dab3dbc2b36473e33d62518a629a9bd7eff70a8be37818aa5ebd",
+      "complete_input": "artifacts\\colab_full_amr_training\\train_extra_09.pt",
+      "complete_sha256": "df8dd5eb4d356a561de0bee464a1e51ae840a4db811a09bfa0d85c1a4d82ec43",
+      "reason": "Transfer chunks concatenate byte-for-byte to verified complete .pt input"
+    },
+    {
+      "path": "artifacts\\colab_full_amr_training\\train_extra_09.pt.part02",
+      "bytes": 73123041,
+      "sha256": "22b03e410df5fb5f4049ea7e60c062593eee450e29e99d040a35c7aee0842c40",
+      "complete_input": "artifacts\\colab_full_amr_training\\train_extra_09.pt",
+      "complete_sha256": "df8dd5eb4d356a561de0bee464a1e51ae840a4db811a09bfa0d85c1a4d82ec43",
+      "reason": "Transfer chunks concatenate byte-for-byte to verified complete .pt input"
+    },
+    {
+      "path": "artifacts\\colab_full_amr_training\\train_extra_10.pt.part01",
+      "bytes": 83886080,
+      "sha256": "db127cd3542e437b649558383132648659a6401e232c958f308c14ee9e147623",
+      "complete_input": "artifacts\\colab_full_amr_training\\train_extra_10.pt",
+      "complete_sha256": "ad7cd58a3378324426efce59fbb053f794af97abfe205965e26ea6d40f2b0839",
+      "reason": "Transfer chunks concatenate byte-for-byte to verified complete .pt input"
+    },
+    {
+      "path": "artifacts\\colab_full_amr_training\\train_extra_10.pt.part02",
+      "bytes": 83886080,
+      "sha256": "f076a6e00e9c862e68e35fea251d47cd6d7e3c923cf945cbae295630d12386bc",
+      "complete_input": "artifacts\\colab_full_amr_training\\train_extra_10.pt",
+      "complete_sha256": "ad7cd58a3378324426efce59fbb053f794af97abfe205965e26ea6d40f2b0839",
+      "reason": "Transfer chunks concatenate byte-for-byte to verified complete .pt input"
+    },
+    {
+      "path": "artifacts\\colab_full_amr_training\\train_extra_10.pt.part03",
+      "bytes": 83886080,
+      "sha256": "a507ca55b3ae24d0fe934adde3055d9c413349758852c7a581533cecc7d71ca1",
+      "complete_input": "artifacts\\colab_full_amr_training\\train_extra_10.pt",
+      "complete_sha256": "ad7cd58a3378324426efce59fbb053f794af97abfe205965e26ea6d40f2b0839",
+      "reason": "Transfer chunks concatenate byte-for-byte to verified complete .pt input"
+    },
+    {
+      "path": "artifacts\\colab_full_amr_training\\train_extra_10.pt.part04",
+      "bytes": 45884129,
+      "sha256": "ff022b36b22225f289134add411df04f80d4f3c7e0e562484b4fa7b1c1116568",
+      "complete_input": "artifacts\\colab_full_amr_training\\train_extra_10.pt",
+      "complete_sha256": "ad7cd58a3378324426efce59fbb053f794af97abfe205965e26ea6d40f2b0839",
+      "reason": "Transfer chunks concatenate byte-for-byte to verified complete .pt input"
+    },
+    {
+      "path": "artifacts\\colab_full_amr_training\\train_extra_11.pt.part01",
+      "bytes": 83886080,
+      "sha256": "591d4fe4b39a31a3e472d86709d9fb8b4f675ce5af9d689a27f2d13e82abccdf",
+      "complete_input": "artifacts\\colab_full_amr_training\\train_extra_11.pt",
+      "complete_sha256": "0c30c1b2f116b9bad39f7c98ff980712f122d754bf7f7cccfdee6bb5fcc43d62",
+      "reason": "Transfer chunks concatenate byte-for-byte to verified complete .pt input"
+    },
+    {
+      "path": "artifacts\\colab_full_amr_training\\train_extra_11.pt.part02",
+      "bytes": 83886080,
+      "sha256": "d1925415d6a599a2ac160f40fef81a3e16f8c1500bd97b2151861622b5850052",
+      "complete_input": "artifacts\\colab_full_amr_training\\train_extra_11.pt",
+      "complete_sha256": "0c30c1b2f116b9bad39f7c98ff980712f122d754bf7f7cccfdee6bb5fcc43d62",
+      "reason": "Transfer chunks concatenate byte-for-byte to verified complete .pt input"
+    },
+    {
+      "path": "artifacts\\colab_full_amr_training\\train_extra_11.pt.part03",
+      "bytes": 83886080,
+      "sha256": "e4941a5a16340a8dca10a3ac07b90b22620fa2fc86ccc5b503fd5ec8aca8c6e4",
+      "complete_input": "artifacts\\colab_full_amr_training\\train_extra_11.pt",
+      "complete_sha256": "0c30c1b2f116b9bad39f7c98ff980712f122d754bf7f7cccfdee6bb5fcc43d62",
+      "reason": "Transfer chunks concatenate byte-for-byte to verified complete .pt input"
+    },
+    {
+      "path": "artifacts\\colab_full_amr_training\\train_extra_11.pt.part04",
+      "bytes": 83886080,
+      "sha256": "4a4c4f6ddd60638e538aa393c88492bd619e5845ccb46807d48336efb0add39f",
+      "complete_input": "artifacts\\colab_full_amr_training\\train_extra_11.pt",
+      "complete_sha256": "0c30c1b2f116b9bad39f7c98ff980712f122d754bf7f7cccfdee6bb5fcc43d62",
+      "reason": "Transfer chunks concatenate byte-for-byte to verified complete .pt input"
+    },
+    {
+      "path": "artifacts\\colab_full_amr_training\\train_extra_11.pt.part05",
+      "bytes": 5301325,
+      "sha256": "77064f4ef1a2baae859caf39949ddf27a2176016bc5453c150a84b45b56b8713",
+      "complete_input": "artifacts\\colab_full_amr_training\\train_extra_11.pt",
+      "complete_sha256": "0c30c1b2f116b9bad39f7c98ff980712f122d754bf7f7cccfdee6bb5fcc43d62",
+      "reason": "Transfer chunks concatenate byte-for-byte to verified complete .pt input"
+    },
+    {
+      "path": "artifacts\\colab_full_amr_training\\train_extra_12.pt.part01",
+      "bytes": 83886080,
+      "sha256": "5ac6a937869318f46f4c88354e02cf42028fc47e4e2bc72da00b8fc39534df66",
+      "complete_input": "artifacts\\colab_full_amr_training\\train_extra_12.pt",
+      "complete_sha256": "875d4a1951b4c9dbcf23e714db1a25a76b6a5f3da05cc095f794f828e068b82d",
+      "reason": "Transfer chunks concatenate byte-for-byte to verified complete .pt input"
+    },
+    {
+      "path": "artifacts\\colab_full_amr_training\\train_extra_12.pt.part02",
+      "bytes": 83886080,
+      "sha256": "638934711a046e2a116ac2efba27919da3e71ec3007f534a5012e3f6c1a9681b",
+      "complete_input": "artifacts\\colab_full_amr_training\\train_extra_12.pt",
+      "complete_sha256": "875d4a1951b4c9dbcf23e714db1a25a76b6a5f3da05cc095f794f828e068b82d",
+      "reason": "Transfer chunks concatenate byte-for-byte to verified complete .pt input"
+    },
+    {
+      "path": "artifacts\\colab_full_amr_training\\train_extra_12.pt.part03",
+      "bytes": 24253153,
+      "sha256": "52abdd55d506b66b8544bec65b1e9c0597ac852a49b8090512868fe15f00bc01",
+      "complete_input": "artifacts\\colab_full_amr_training\\train_extra_12.pt",
+      "complete_sha256": "875d4a1951b4c9dbcf23e714db1a25a76b6a5f3da05cc095f794f828e068b82d",
+      "reason": "Transfer chunks concatenate byte-for-byte to verified complete .pt input"
+    },
+    {
+      "path": "artifacts\\colab_full_amr_training\\train_extra_13.pt.part01",
+      "bytes": 83886080,
+      "sha256": "aafe78a1c8abf5cccc92971721a31c32e7dfb79709d777c30eff244c0b6fc224",
+      "complete_input": "artifacts\\colab_full_amr_training\\train_extra_13.pt",
+      "complete_sha256": "39ce24ec5a8c5356e9fad8945cb3e2a4560ba68d947af4d39ba0fab40f1d12dc",
+      "reason": "Transfer chunks concatenate byte-for-byte to verified complete .pt input"
+    },
+    {
+      "path": "artifacts\\colab_full_amr_training\\train_extra_13.pt.part02",
+      "bytes": 83886080,
+      "sha256": "beaf34d73b9c759b7b3023537e99ff2d669895a5eabacb9b77006b690cdc284a",
+      "complete_input": "artifacts\\colab_full_amr_training\\train_extra_13.pt",
+      "complete_sha256": "39ce24ec5a8c5356e9fad8945cb3e2a4560ba68d947af4d39ba0fab40f1d12dc",
+      "reason": "Transfer chunks concatenate byte-for-byte to verified complete .pt input"
+    },
+    {
+      "path": "artifacts\\colab_full_amr_training\\train_extra_13.pt.part03",
+      "bytes": 76636619,
+      "sha256": "e0406c94d619e65e666c60474b8b8b5bfbfaaa2407c21cd0d6a1c9ab013a4e0b",
+      "complete_input": "artifacts\\colab_full_amr_training\\train_extra_13.pt",
+      "complete_sha256": "39ce24ec5a8c5356e9fad8945cb3e2a4560ba68d947af4d39ba0fab40f1d12dc",
+      "reason": "Transfer chunks concatenate byte-for-byte to verified complete .pt input"
+    }
+  ],
+  "pending_scratch_deletions": [
+    {
+      "path": "codex/tmp/simplify_validation",
+      "files": 21,
+      "bytes": 84904877.0,
+      "reason": "Temporary previews or superseded drafts; final outputs preserved elsewhere"
+    },
+    {
+      "path": "artifacts/flag_e024_lead_bias_followup_dev1000",
+      "files": 7,
+      "bytes": 723910.0,
+      "reason": "Temporary previews or superseded drafts; final outputs preserved elsewhere"
+    },
+    {
+      "path": "artifacts/experiment_record_cleanup",
+      "files": 2,
+      "bytes": 67798.0,
+      "reason": "Temporary previews or superseded drafts; final outputs preserved elsewhere"
+    }
+  ],
+  "deletion_state": "Completed: all 108 approved files removed and protected-file SHA256 values unchanged",
+  "candidate_files": 108.0,
+  "candidate_bytes": 5356412493.0,
+  "pending_scratch_files": [
+    {
+      "path": "codex\\tmp\\simplify_validation\\add_ground_truth.mjs",
+      "bytes": 5222,
+      "sha256": "58d21469e6f06eb550d53ffe7035b257e508cfb9c1f5cf9b104c49968c2653ab"
+    },
+    {
+      "path": "codex\\tmp\\simplify_validation\\before.png",
+      "bytes": 46174,
+      "sha256": "6770358679bab732f1a901e0cb57163eee59c6d9f477a1c8f69893ed5701302e"
+    },
+    {
+      "path": "codex\\tmp\\simplify_validation\\edit.mjs",
+      "bytes": 6113,
+      "sha256": "256e9d82887caf1b087fd02284ed49d666220a39c09d5316de44b7d423b2233c"
+    },
+    {
+      "path": "codex\\tmp\\simplify_validation\\ground-truth.png",
+      "bytes": 54113,
+      "sha256": "5a12ce5d288da2baed892673e685f41d8a361829c1b8d44ccdffe8029af8b5f3"
+    },
+    {
+      "path": "codex\\tmp\\simplify_validation\\gt-summary.png",
+      "bytes": 16151,
+      "sha256": "a25daa9168f1729b09a05e7d24594570ebb002a4f7a1e56ed6aa5a7584d315b3"
+    },
+    {
+      "path": "codex\\tmp\\simplify_validation\\original.inspect.ndjson",
+      "bytes": 19587749,
+      "sha256": "aa535c4a0411e081f2c514365d79dd9d1e54f3b0ae84437a357cf23c93008a3c"
+    },
+    {
+      "path": "codex\\tmp\\simplify_validation\\original.xlsx",
+      "bytes": 1179561,
+      "sha256": "5bc9ffd6dd20f2f172b3fbd9f7cabc7d2f510937ac3e2f44eeb41ed55b09313e"
+    },
+    {
+      "path": "codex\\tmp\\simplify_validation\\predictions.png",
+      "bytes": 62973,
+      "sha256": "d25b22796cd91b07accaa281aa0b23d8535b5e6bef9b5597117fc628439cd3f7"
+    },
+    {
+      "path": "codex\\tmp\\simplify_validation\\rename_labels.mjs",
+      "bytes": 3181,
+      "sha256": "2d6af6ee7b2cda751191f6dc13bf382cb9d60e505550d9392db41ea3ee6b89b7"
+    },
+    {
+      "path": "codex\\tmp\\simplify_validation\\renamed-scores.png",
+      "bytes": 13291,
+      "sha256": "97b20ef202009d547e62f4a9f01eba7dbe40c011d7eea4fad12eaacf7e5510e7"
+    },
+    {
+      "path": "codex\\tmp\\simplify_validation\\renamed-summary.png",
+      "bytes": 16151,
+      "sha256": "a25daa9168f1729b09a05e7d24594570ebb002a4f7a1e56ed6aa5a7584d315b3"
+    },
+    {
+      "path": "codex\\tmp\\simplify_validation\\renamed.xlsx",
+      "bytes": 1175347,
+      "sha256": "dda0501c32a622c7cb1c0e283af8a447be180663e02167c29c11c39f7ee1e50a"
+    },
+    {
+      "path": "codex\\tmp\\simplify_validation\\renamed.xlsx.inspect.ndjson",
+      "bytes": 20461022,
+      "sha256": "f452cb389b2b2c8cdd9070620006121f813479f57713c5b89b8d49177f90f13e"
+    },
+    {
+      "path": "codex\\tmp\\simplify_validation\\review-columns.png",
+      "bytes": 9974,
+      "sha256": "5d92ce76555575b9eb7c969e0f3fb97bd60e3c4252ba016f523a43ee76ab2c50"
+    },
+    {
+      "path": "codex\\tmp\\simplify_validation\\scores.png",
+      "bytes": 20114,
+      "sha256": "8b53a2b69bb34987249d6b752efdf557a9bc66ccb50b39624a895d25c6ad03c5"
+    },
+    {
+      "path": "codex\\tmp\\simplify_validation\\sentences.png",
+      "bytes": 30559,
+      "sha256": "5ab10d0983a2db855ad2780fd01c09a30f603395a4ebf46fddb7b66a28318aea"
+    },
+    {
+      "path": "codex\\tmp\\simplify_validation\\summary.png",
+      "bytes": 45697,
+      "sha256": "8f18f4ad29da461531990b71f7d5ed412b9633201b69e205ffd63928ba7b9262"
+    },
+    {
+      "path": "codex\\tmp\\simplify_validation\\validated.xlsx",
+      "bytes": 1175354,
+      "sha256": "5664b84b5aadec913541540401edd416aa930199caa98783aa5bb0c28cd45c5e"
+    },
+    {
+      "path": "codex\\tmp\\simplify_validation\\validated.xlsx.inspect.ndjson",
+      "bytes": 18925673,
+      "sha256": "dc13d7fc35ce9bfda2bb7792fb7163f2bf5960468e91868cbf61ea8695da5524"
+    },
+    {
+      "path": "codex\\tmp\\simplify_validation\\with_ground_truth.xlsx",
+      "bytes": 1180973,
+      "sha256": "de826e4b25684c034c7e21bed3bd16fff9e09dc584ddc71143243e8858113e79"
+    },
+    {
+      "path": "codex\\tmp\\simplify_validation\\with_ground_truth.xlsx.inspect.ndjson",
+      "bytes": 20889485,
+      "sha256": "51dd5f3d26f8d5a77476754bb12b6ba2828f2ea85f24f72ca8305ece11334d97"
+    },
+    {
+      "path": "artifacts\\flag_e024_lead_bias_followup_dev1000\\cases.json",
+      "bytes": 23305,
+      "sha256": "23bcc39d24feeb7daa227f7a09bfa5d97aefcb912ccb037926ca14b52cbd951f"
+    },
+    {
+      "path": "artifacts\\flag_e024_lead_bias_followup_dev1000\\cases.md",
+      "bytes": 75688,
+      "sha256": "9bd94bce32753573761de7454b3ba3aca8622d864b74f56fd5f657243868edd8"
+    },
+    {
+      "path": "artifacts\\flag_e024_lead_bias_followup_dev1000\\checksums.json",
+      "bytes": 531,
+      "sha256": "20db424629cca2f156bc186fba976002cae80a6a4a2bf173aa2ca0c0e331d907"
+    },
+    {
+      "path": "artifacts\\flag_e024_lead_bias_followup_dev1000\\document_diagnostics.csv",
+      "bytes": 596159,
+      "sha256": "683bb5cf5db9ff7c35c790771e56da8f23ce0bd5121de4914782d46312c4a0b5"
+    },
+    {
+      "path": "artifacts\\flag_e024_lead_bias_followup_dev1000\\provenance.json",
+      "bytes": 4137,
+      "sha256": "650e52b02287bece60dc0c2ed26d7eb3035000bb937d8646ce7450d4a5d7496e"
+    },
+    {
+      "path": "artifacts\\flag_e024_lead_bias_followup_dev1000\\report.md",
+      "bytes": 3920,
+      "sha256": "c34a038f806bc1f40961368680cda2ee86b415890e7133613d09a0b7dbbdccbc"
+    },
+    {
+      "path": "artifacts\\flag_e024_lead_bias_followup_dev1000\\strata.csv",
+      "bytes": 20170,
+      "sha256": "602fcccc44c913230e6304ca3d6ec0fad1e4f9b9478cd67379ec77417f349da3"
+    },
+    {
+      "path": "artifacts\\experiment_record_cleanup\\EXPERIMENTS.proposed.md",
+      "bytes": 43810,
+      "sha256": "94f62d76a9642c8a5748d23dc00b3a97555d69fedd13787ba1fb31839032c82e"
+    },
+    {
+      "path": "artifacts\\experiment_record_cleanup\\runtimes.refreshed.json",
+      "bytes": 23988,
+      "sha256": "470591eef52168d6cbbdac844f4cf8617afbcaccd84cd884bb48fd9f5c3e4284"
+    }
+  ],
+  "review": "Independent review issue fixed. Exact 108-file deletion scope explicitly approved by user and executed. All protected file hashes unchanged; final layout check passed.",
+  "current_root_documents": [
+    "README.md",
+    "AGENTS.md",
+    "EXPERIMENTS.md"
+  ],
+  "modified_source_files": [
+    ".gitignore",
+    "README.md",
+    "EXPERIMENTS.md",
+    "scripts/README.md",
+    "data/README.md",
+    "codex/README.md",
+    "archive/README.md",
+    "notebooks/liputan6/README.md",
+    "codex/maintenance/reorganize_experiment_record.py",
+    "codex/checks/check_project_layout.py"
+  ],
+  "verification": {
+    "python_files_parse": 109,
+    "notebook_schemas_and_active_cell_compile": 19,
+    "source_markdown_links": "passed; generated outputs optional",
+    "module_packaging": "passed; 13 files",
+    "clean_checkout_link_regressions": "3 tests passed",
+    "authoritative_cohort_lock": "passed: exact 116663 IDs, order, split isolation, tamper and missing-file rejection",
+    "git_diff_check": "passed",
+    "deletions_executed": 108,
+    "post_deletion_layout_check": "Passed: 109 Python files, 19 notebook schemas/active cell compilation, source Markdown links, and 13-file parser-module packaging",
+    "protected_files_unchanged": 39
+  },
+  "authorization": "User explicitly approved: I approve permanently deleting the 108 files listed in the cleanup inventory",
+  "protected_files": [
+    {
+      "path": "artifacts\\colab_e016\\dev_01.pt",
+      "sha256": "fb6598ea7e7e328ceb38eb3cca80b5fa87fdd31b6c072283d043bd8e878a787c"
+    },
+    {
+      "path": "artifacts\\colab_e016\\dev_02.pt",
+      "sha256": "650d9dba8308de19f00c2e457cc3d17a11b2ae8f0ecdbb27689c15b3721ab172"
+    },
+    {
+      "path": "artifacts\\colab_e016\\dev_03.pt",
+      "sha256": "96c241fb161f7abb1c3a3d985723106faeffe3eb9246bf408c1091e53a19e476"
+    },
+    {
+      "path": "artifacts\\colab_e016\\train_01.pt",
+      "sha256": "e4b2bd69b34b49936b87ea5058d7d67a873806b92d7a382bb005b86ef7408ecf"
+    },
+    {
+      "path": "artifacts\\colab_e016\\train_02.pt",
+      "sha256": "54df94db92b671932b5b24f5683acfd1a9a2063291d431fcff78bc118f1b1556"
+    },
+    {
+      "path": "artifacts\\colab_e016\\train_03.pt",
+      "sha256": "6b136f0de60961112f3e8bca2f7201c6a8088cfbd829a4b7538d273ef051a3cb"
+    },
+    {
+      "path": "artifacts\\colab_e016\\train_04.pt",
+      "sha256": "0bfe37804327a26b5a71f3146ff6d13621483a1fcf603712289e3bacdaba62c1"
+    },
+    {
+      "path": "artifacts\\colab_e016\\train_05.pt",
+      "sha256": "bc8dd522527223318bdc704142ae0f7908200cbe45954b3d363f6a2c4a539a13"
+    },
+    {
+      "path": "artifacts\\colab_e016\\train_06.pt",
+      "sha256": "acfd3e4cc0d9386aa50ec9ba9b267a0607d6a97c767fd69a688e0083fa291b56"
+    },
+    {
+      "path": "artifacts\\colab_e016\\train_07.pt",
+      "sha256": "15b7d7a5092d73cc6c49cd34ed6ac971691b403cd9291e4180f20e472ff62b27"
+    },
+    {
+      "path": "artifacts\\colab_e016\\train_08.pt",
+      "sha256": "ab61c3df0c85adee82a2e150b518110ed22a0107e3ecb7508e8e459f7f37ad8e"
+    },
+    {
+      "path": "artifacts\\colab_e016\\train_09.pt",
+      "sha256": "1ac14cd60a952e774d9c3952b4bf02e97aad3143aed4c002f38f9afc8836bc04"
+    },
+    {
+      "path": "artifacts\\colab_e016\\train_10.pt",
+      "sha256": "e48ef5fc07489a10c4ff3fb5b4d6489c7be063aeef7692d9f44ad657a59836fb"
+    },
+    {
+      "path": "artifacts\\colab_full_amr_training\\train_extra_01.pt",
+      "sha256": "d753294fb82fac6fad6c4f8b5f0cc3e32ac5050a564ef3b315ab1ec972d231e8"
+    },
+    {
+      "path": "artifacts\\colab_full_amr_training\\train_extra_02.pt",
+      "sha256": "cf89228bc805f319d8fb2f02dcaa9309c06338aac7015522ea9760c2fa775888"
+    },
+    {
+      "path": "artifacts\\colab_full_amr_training\\train_extra_03.pt",
+      "sha256": "36af6de4596998ab766f428005274f200fc9318cd1e63095b6eaf1847481acd2"
+    },
+    {
+      "path": "artifacts\\colab_full_amr_training\\train_extra_04.pt",
+      "sha256": "3cd57795239b607e6d8eb0ddec6088d8709229bda14871853f2101b0ce08d207"
+    },
+    {
+      "path": "artifacts\\colab_full_amr_training\\train_extra_05.pt",
+      "sha256": "e970a96f78cdaee7cae1d62117e09d9e39644c145338fca44a6de2c9d7b431c1"
+    },
+    {
+      "path": "artifacts\\colab_full_amr_training\\train_extra_06.pt",
+      "sha256": "252b0ad2d5cfd85955b1f4d44157cf1368774d583eca5ab9e1d1b5323d94eace"
+    },
+    {
+      "path": "artifacts\\colab_full_amr_training\\train_extra_07.pt",
+      "sha256": "6b3a871a1f93dd8adc60bd12fd0174d89f95d9abdecb35aa7ddbd28b3557444d"
+    },
+    {
+      "path": "artifacts\\colab_full_amr_training\\train_extra_08.pt",
+      "sha256": "73379e02b44ae39eb2aef134f02868096906e5d1d9c55f8ea577b101b04359b7"
+    },
+    {
+      "path": "artifacts\\colab_full_amr_training\\train_extra_09.pt",
+      "sha256": "df8dd5eb4d356a561de0bee464a1e51ae840a4db811a09bfa0d85c1a4d82ec43"
+    },
+    {
+      "path": "artifacts\\colab_full_amr_training\\train_extra_10.pt",
+      "sha256": "ad7cd58a3378324426efce59fbb053f794af97abfe205965e26ea6d40f2b0839"
+    },
+    {
+      "path": "artifacts\\colab_full_amr_training\\train_extra_11.pt",
+      "sha256": "0c30c1b2f116b9bad39f7c98ff980712f122d754bf7f7cccfdee6bb5fcc43d62"
+    },
+    {
+      "path": "artifacts\\colab_full_amr_training\\train_extra_12.pt",
+      "sha256": "875d4a1951b4c9dbcf23e714db1a25a76b6a5f3da05cc095f794f828e068b82d"
+    },
+    {
+      "path": "artifacts\\colab_full_amr_training\\train_extra_13.pt",
+      "sha256": "39ce24ec5a8c5356e9fad8945cb3e2a4560ba68d947af4d39ba0fab40f1d12dc"
+    },
+    {
+      "path": "datasets/locks/liputan6_train_116663/split_manifest.json",
+      "sha256": "119ba3ae61cfd1d8f8d4ebb37d71a0899a74ca5482c66cc232b7d9fb02f0bf5d"
+    },
+    {
+      "path": "datasets/locks/liputan6_train_116663/lock.json",
+      "sha256": "372407d007955b17876637411dce87e5d0ca36baf8a2fb2b066ac79729eb3a71"
+    },
+    {
+      "path": "artifacts/colab_full_amr_training/split_manifest.json",
+      "sha256": "119ba3ae61cfd1d8f8d4ebb37d71a0899a74ca5482c66cc232b7d9fb02f0bf5d"
+    },
+    {
+      "path": "artifacts/colab_full_amr_training/bundle_manifest.json",
+      "sha256": "7aabc553dce5016bb23679adc4f5a7714b4aefb2bf1ad23edc0d75c47f7a2be5"
+    },
+    {
+      "path": "artifacts/colab_e016/bundle_manifest.json",
+      "sha256": "dded3d0599ef0c4e2d59862570601d814335df3137d616c0ec6c8a52d913d114"
+    },
+    {
+      "path": "runs/e024-layernorm-all-amr-complete-lr1e-4-position16-s42/best.pt",
+      "sha256": "16b8c562962d4baa642a17daf487b8489e5fe5c77b04d7ed8410cffaa0b12edf"
+    },
+    {
+      "path": "runs/e024-layernorm-all-amr-complete-lr1e-4-position16-s42/config.json",
+      "sha256": "34ee22bbb3db254704878d2152580e140e59d57e7a3ece031c301d5f8be349df"
+    },
+    {
+      "path": "artifacts/flag_e024_lead_bias_followup_dev1000_reviewed/report.md",
+      "sha256": "900ee4399ad75222596eee031586458baaab025558f5e56687b46c0cd4360347"
+    },
+    {
+      "path": "artifacts/flag_e024_lead_bias_followup_dev1000_reviewed/qualitative_review.md",
+      "sha256": "c9162232f824002f3145dd11440541b640e8fc03b511c48541bce46c5425e602"
+    },
+    {
+      "path": "artifacts/flag_e024_lead_bias_followup_dev1000_reviewed/checksums.json",
+      "sha256": "7357b607f79216003a520bade94404b778da43ba5d3844b6d3eb117be5967fff"
+    },
+    {
+      "path": "artifacts/flag_e024_lead_bias_decoding_dev1000/predictions_logits.json",
+      "sha256": "7ea0e63e6831b0f7b9efb1482c0b3302ba60e0ce730246d5775972598256bd72"
+    },
+    {
+      "path": "outputs/validasi_1000_smatch_vs_flag/validasi_1000_SMATCH_vs_FLAG_ground_truth.xlsx",
+      "sha256": "de826e4b25684c034c7e21bed3bd16fff9e09dc584ddc71143243e8858113e79"
+    },
+    {
+      "path": "outputs/validasi_1000_smatch_vs_flag/validasi_1000_SMATCH_vs_FLAG.xlsx",
+      "sha256": "dda0501c32a622c7cb1c0e283af8a447be180663e02167c29c11c39f7ee1e50a"
+    }
+  ],
+  "deleted_files": 108,
+  "bytes_removed": 5356412493.0,
+  "empty_directories_removed": [
+    "codex/tmp/simplify_validation",
+    "artifacts/flag_e024_lead_bias_followup_dev1000",
+    "artifacts/experiment_record_cleanup",
+    "codex/tmp"
+  ],
+  "completed_utc": "2026-10-29T03:52:40.2501308Z"
+}

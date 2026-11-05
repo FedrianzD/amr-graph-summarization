@@ -1,0 +1,421 @@
+{
+  "date": "2026-10-29",
+  "root": "D:\\Github\\generate_amr",
+  "authorization": "User requested experiment-number folders, clear checkpoint organization, and removal of unnecessary artifacts",
+  "strategy": "Physical numbered/category directories with hidden historical-path junctions; no scientific file contents changed",
+  "e030_e040": "Cancelled controller history, no checkpoints; completed E030-E036 checkpoints retained individually",
+  "moves": [
+    {
+      "from": "runs/baseline-smoke",
+      "to": "runs/_archive/smoke/baseline-smoke",
+      "kind": "smoke-test-history"
+    },
+    {
+      "from": "runs/e008-concat-no-edges-s42",
+      "to": "runs/E008/s42",
+      "kind": "experiment"
+    },
+    {
+      "from": "runs/e008-e015",
+      "to": "runs/studies/E008-E015",
+      "kind": "study-history"
+    },
+    {
+      "from": "runs/e009-concat-lr1e-4-s42",
+      "to": "runs/E009/s42",
+      "kind": "experiment"
+    },
+    {
+      "from": "runs/e010-concat-posweight1-s42",
+      "to": "runs/E010/s42",
+      "kind": "experiment"
+    },
+    {
+      "from": "runs/e016-concat-position16-s42",
+      "to": "runs/E016/s42",
+      "kind": "experiment"
+    },
+    {
+      "from": "runs/e017-context-position16-s42",
+      "to": "runs/E017/s42",
+      "kind": "experiment"
+    },
+    {
+      "from": "runs/e018-smatch-mean-plus-std-position16-s42",
+      "to": "runs/E018/s42",
+      "kind": "experiment"
+    },
+    {
+      "from": "runs/e019-layernorm-position16-s42",
+      "to": "runs/E019/s42",
+      "kind": "experiment"
+    },
+    {
+      "from": "runs/e020-gatv2-position16-s42-retry1",
+      "to": "runs/E020/s42-retry1",
+      "kind": "experiment"
+    },
+    {
+      "from": "runs/e021-layernorm-builtin-extractive-position16-s42",
+      "to": "runs/E021/s42",
+      "kind": "experiment"
+    },
+    {
+      "from": "runs/e022-layernorm-all-amr-complete-position16-s42",
+      "to": "runs/E022/s42",
+      "kind": "experiment"
+    },
+    {
+      "from": "runs/e023-layernorm-all-amr-complete-20ep-position16-s42",
+      "to": "runs/E023/s42",
+      "kind": "experiment"
+    },
+    {
+      "from": "runs/e024-flag-comparison-train1000-dev500-s42",
+      "to": "runs/E024/flag-pilot-s42",
+      "kind": "experiment"
+    },
+    {
+      "from": "runs/e024-layernorm-all-amr-complete-lr1e-4-position16-s42",
+      "to": "runs/E024/smatch-s42",
+      "kind": "experiment"
+    },
+    {
+      "from": "runs/e024-rematch-no-verbatlas-layernorm-all-amr-complete-lr1e-4-position16-s42",
+      "to": "runs/E024/rematch-s42",
+      "kind": "experiment"
+    },
+    {
+      "from": "runs/e024-wlk-h2-layernorm-all-amr-complete-lr1e-4-position16-s42",
+      "to": "runs/E024/wlk-h2-s42",
+      "kind": "experiment"
+    },
+    {
+      "from": "runs/e025-layernorm-all-amr-complete-warmup4000-position16-s42",
+      "to": "runs/E025/s42",
+      "kind": "experiment"
+    },
+    {
+      "from": "runs/e026-layernorm-all-amr-complete-relative-position16-s42",
+      "to": "runs/E026/s42",
+      "kind": "experiment"
+    },
+    {
+      "from": "runs/e027-layernorm-all-amr-complete-learned-position16-s42",
+      "to": "runs/E027/s42",
+      "kind": "experiment"
+    },
+    {
+      "from": "runs/e028-layernorm-all-amr-complete-position32-s42",
+      "to": "runs/E028/s42",
+      "kind": "experiment"
+    },
+    {
+      "from": "runs/e029-layernorm-top50000-lr1e-4-position16-s42",
+      "to": "runs/E029/s42",
+      "kind": "experiment"
+    },
+    {
+      "from": "runs/e030-e024-study-s42",
+      "to": "runs/E030/s42",
+      "kind": "experiment"
+    },
+    {
+      "from": "runs/e030-e040",
+      "to": "runs/studies/E030-E040",
+      "kind": "study-history"
+    },
+    {
+      "from": "runs/e031-e024-study-s42",
+      "to": "runs/E031/s42",
+      "kind": "experiment"
+    },
+    {
+      "from": "runs/e032-e024-study-s42",
+      "to": "runs/E032/s42",
+      "kind": "experiment"
+    },
+    {
+      "from": "runs/e033-e024-study-s42",
+      "to": "runs/E033/s42",
+      "kind": "experiment"
+    },
+    {
+      "from": "runs/e034-e024-study-s42",
+      "to": "runs/E034/s42",
+      "kind": "experiment"
+    },
+    {
+      "from": "runs/e035-e024-study-s42",
+      "to": "runs/E035/s42",
+      "kind": "experiment"
+    },
+    {
+      "from": "runs/e036-e024-study-s42",
+      "to": "runs/E036/s42",
+      "kind": "experiment"
+    },
+    {
+      "from": "runs/gcn-gpu-smoke",
+      "to": "runs/_archive/smoke/gcn-gpu-smoke",
+      "kind": "smoke-test-history"
+    },
+    {
+      "from": "runs/gcn-pilot",
+      "to": "runs/_archive/smoke/gcn-pilot",
+      "kind": "smoke-test-history"
+    },
+    {
+      "from": "runs/gcn-progress-smoke",
+      "to": "runs/_archive/smoke/gcn-progress-smoke",
+      "kind": "smoke-test-history"
+    },
+    {
+      "from": "runs/gcn-smoke",
+      "to": "runs/_archive/smoke/gcn-smoke",
+      "kind": "smoke-test-history"
+    },
+    {
+      "from": "runs/lead_bias_study_pilot3seeds",
+      "to": "runs/studies/LEAD-bias-pilot3seeds",
+      "kind": "study-history"
+    },
+    {
+      "from": "runs/pyg-gcn-notebook-smoke",
+      "to": "runs/_archive/smoke/pyg-gcn-notebook-smoke",
+      "kind": "smoke-test-history"
+    },
+    {
+      "from": "runs/pyg-gcn-smoke",
+      "to": "runs/_archive/smoke/pyg-gcn-smoke",
+      "kind": "smoke-test-history"
+    },
+    {
+      "from": "runs/pyg-gcn-top10000-factuality",
+      "to": "runs/E001/s42",
+      "kind": "experiment"
+    },
+    {
+      "from": "runs/pyg-gcn-top10000-factuality-oracle2",
+      "to": "runs/E002/s42",
+      "kind": "experiment"
+    },
+    {
+      "from": "runs/pyg-gcn-top50000-factuality-oracle2",
+      "to": "runs/E003/s42",
+      "kind": "experiment"
+    },
+    {
+      "from": "runs/pyg-gcn-top50000-factuality-oracle2-concat",
+      "to": "runs/E007/s42",
+      "kind": "experiment"
+    },
+    {
+      "from": "runs/pyg-gcn-top50000-factuality-oracle2-dropout02",
+      "to": "runs/E006/s42",
+      "kind": "experiment"
+    },
+    {
+      "from": "runs/pyg-gcn-top50000-factuality-oracle2-lr3e-4",
+      "to": "runs/E004/s42",
+      "kind": "experiment"
+    },
+    {
+      "from": "runs/pyg-gcn-top50000-factuality-oracle2-wd1e-4",
+      "to": "runs/E005/s42",
+      "kind": "experiment"
+    },
+    {
+      "from": "artifacts/amr_missing_ids",
+      "to": "artifacts/data-preparation/amr-missing-ids",
+      "kind": "generated-inputs-or-research-evidence"
+    },
+    {
+      "from": "artifacts/amr_sentence_coverage_audit",
+      "to": "artifacts/data-preparation/amr-coverage",
+      "kind": "generated-inputs-or-research-evidence"
+    },
+    {
+      "from": "artifacts/amr_unprocessed_sentences_after_friend_merge",
+      "to": "artifacts/data-preparation/unprocessed-after-merge",
+      "kind": "generated-inputs-or-research-evidence"
+    },
+    {
+      "from": "artifacts/amr_unstarted_documents",
+      "to": "artifacts/data-preparation/unstarted-documents",
+      "kind": "generated-inputs-or-research-evidence"
+    },
+    {
+      "from": "artifacts/colab_e016",
+      "to": "artifacts/experiments/E016/inputs",
+      "kind": "generated-inputs-or-research-evidence"
+    },
+    {
+      "from": "artifacts/colab_e016_validation",
+      "to": "artifacts/experiments/E016/validation",
+      "kind": "generated-inputs-or-research-evidence"
+    },
+    {
+      "from": "artifacts/colab_e018_validation",
+      "to": "artifacts/experiments/E018/validation",
+      "kind": "generated-inputs-or-research-evidence"
+    },
+    {
+      "from": "artifacts/colab_full_amr_training",
+      "to": "artifacts/experiments/E022/inputs",
+      "kind": "generated-inputs-or-research-evidence"
+    },
+    {
+      "from": "artifacts/decoding_pilots",
+      "to": "artifacts/experiments/E024/decoding-pilots",
+      "kind": "generated-inputs-or-research-evidence"
+    },
+    {
+      "from": "artifacts/e023",
+      "to": "artifacts/experiments/E023/source",
+      "kind": "generated-inputs-or-research-evidence"
+    },
+    {
+      "from": "artifacts/e024-e025",
+      "to": "artifacts/studies/E024-E025/source",
+      "kind": "generated-inputs-or-research-evidence"
+    },
+    {
+      "from": "artifacts/e024-rematch-no-verbatlas-s42",
+      "to": "artifacts/experiments/E024/rematch/source",
+      "kind": "generated-inputs-or-research-evidence"
+    },
+    {
+      "from": "artifacts/e024-wlk-h2-s42",
+      "to": "artifacts/experiments/E024/wlk-h2/source",
+      "kind": "generated-inputs-or-research-evidence"
+    },
+    {
+      "from": "artifacts/e026",
+      "to": "artifacts/experiments/E026/source",
+      "kind": "generated-inputs-or-research-evidence"
+    },
+    {
+      "from": "artifacts/e027",
+      "to": "artifacts/experiments/E027/source",
+      "kind": "generated-inputs-or-research-evidence"
+    },
+    {
+      "from": "artifacts/e028",
+      "to": "artifacts/experiments/E028/source",
+      "kind": "generated-inputs-or-research-evidence"
+    },
+    {
+      "from": "artifacts/e029",
+      "to": "artifacts/experiments/E029/source",
+      "kind": "generated-inputs-or-research-evidence"
+    },
+    {
+      "from": "artifacts/e030-e040",
+      "to": "artifacts/studies/E030-E040/source",
+      "kind": "generated-inputs-or-research-evidence"
+    },
+    {
+      "from": "artifacts/e030-e040-recovery1",
+      "to": "artifacts/studies/E030-E040/recovery-1",
+      "kind": "generated-inputs-or-research-evidence"
+    },
+    {
+      "from": "artifacts/e030-e040-recovery2",
+      "to": "artifacts/studies/E030-E040/recovery-2",
+      "kind": "generated-inputs-or-research-evidence"
+    },
+    {
+      "from": "artifacts/e030-e040-stop-after-e037",
+      "to": "artifacts/studies/E030-E040/stop-after-E037",
+      "kind": "generated-inputs-or-research-evidence"
+    },
+    {
+      "from": "artifacts/experiment_runtimes",
+      "to": "artifacts/reports/experiment-runtimes",
+      "kind": "generated-inputs-or-research-evidence"
+    },
+    {
+      "from": "artifacts/flag_e024_comparison_audit",
+      "to": "artifacts/experiments/E024/flag-pilot/comparison-audit",
+      "kind": "generated-inputs-or-research-evidence"
+    },
+    {
+      "from": "artifacts/flag_e024_error_analysis_dev1000",
+      "to": "artifacts/experiments/E024/flag-pilot/dev1000-predictions",
+      "kind": "generated-inputs-or-research-evidence"
+    },
+    {
+      "from": "artifacts/flag_e024_lead_bias_decoding_dev1000",
+      "to": "artifacts/experiments/E024/flag-pilot/decoder-audit",
+      "kind": "generated-inputs-or-research-evidence"
+    },
+    {
+      "from": "artifacts/flag_e024_lead_bias_followup_dev1000_reviewed",
+      "to": "artifacts/experiments/E024/flag-pilot/error-review",
+      "kind": "generated-inputs-or-research-evidence"
+    },
+    {
+      "from": "artifacts/flag_e024_training_preflight",
+      "to": "artifacts/experiments/E024/flag-pilot/training-preflight",
+      "kind": "generated-inputs-or-research-evidence"
+    },
+    {
+      "from": "artifacts/flag_hybrid_bundle_audit",
+      "to": "artifacts/experiments/E024/flag-pilot/feature-audit",
+      "kind": "generated-inputs-or-research-evidence"
+    },
+    {
+      "from": "artifacts/flag_output_cleanup",
+      "to": "artifacts/experiments/E024/flag-pilot/preparation-receipt",
+      "kind": "generated-inputs-or-research-evidence"
+    },
+    {
+      "from": "artifacts/flag_validation_workbook",
+      "to": "artifacts/experiments/E024/flag-pilot/workbook",
+      "kind": "generated-inputs-or-research-evidence"
+    },
+    {
+      "from": "artifacts/friend_train_pt_merge",
+      "to": "artifacts/data-preparation/feature-merge",
+      "kind": "generated-inputs-or-research-evidence"
+    },
+    {
+      "from": "artifacts/kaggle",
+      "to": "artifacts/shared/kaggle-code",
+      "kind": "generated-inputs-or-research-evidence"
+    },
+    {
+      "from": "artifacts/lead_bias_study_pilot3seeds",
+      "to": "artifacts/studies/LEAD-bias-pilot3seeds",
+      "kind": "generated-inputs-or-research-evidence"
+    },
+    {
+      "from": "artifacts/lina_audit",
+      "to": "artifacts/reports/lina-audit",
+      "kind": "generated-inputs-or-research-evidence"
+    },
+    {
+      "from": "artifacts/paper_review",
+      "to": "artifacts/reports/paper-review",
+      "kind": "generated-inputs-or-research-evidence"
+    },
+    {
+      "from": "artifacts/server_amr_resume",
+      "to": "artifacts/data-preparation/server-resume",
+      "kind": "generated-inputs-or-research-evidence"
+    },
+    {
+      "from": "artifacts/smatch_train1000_full_dev",
+      "to": "artifacts/experiments/E024/pilot-smatch/full-dev-evaluation",
+      "kind": "generated-inputs-or-research-evidence"
+    }
+  ],
+  "preserve": [
+    "all model checkpoints, including smoke history",
+    "frozen code, configuration, original manifest and checksum records",
+    "locked cohort and source datasets"
+  ],
+  "delete_only": "Derived interpreter caches, stale process lock files after confirming no active training/controller, and empty compiler cache",
+  "windows_layout_note": "Artifacts grouped under experiments/E### because existing e023/e026 directories collide case-insensitively with direct E023/E026 parent folders; dry-run caught this before any move."
+}

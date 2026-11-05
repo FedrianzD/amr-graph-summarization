@@ -123,5 +123,6 @@ Text generation metrics:
 conda run --name generate_amr python finetune/evaluation/eval_gen.py --in-tokens path\to\prediction.txt --in-reference-tokens path\to\reference.txt
 ```
 
-`postprocess.py` dan `sandbox.py` masih memiliki path/model contoh yang
-hard-coded dan dipertahankan sebagai utilitas pengembangan, bukan CLI umum.
+Contoh postprocessing, tokenizer sandbox, dan wrapper debug evaluasi dipindahkan
+ke [Codex legacy tools](../../codex/legacy/README.md). File tersebut menyimpan
+path/model historis yang hard-coded dan bukan CLI pipeline umum.
