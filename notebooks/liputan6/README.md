@@ -10,19 +10,14 @@ execution contracts differ, not because one is a backup of the other.
 | `gcp/amr_parse_id2id_abdi_gcp_fixed.ipynb` | GCP/local GPU | SQLite parser with persistent output, encoder bounds and truncation logging. |
 | `kaggle/documents_to_sqlite_kaggle.ipynb` | Kaggle CPU | Convert existing document text files to the parser's SQLite schema. |
 | `kaggle/build_smatch_adjacency_kaggle.ipynb` | Kaggle CPU | SQLite AMR reader, resume existing NPZ, compute missing documents in batches and atomically merge after every batch. |
-| `gcp/build_smatch_adjacency_gcp.ipynb` | GCP/Colab CPU | Same SQLite-to-NPZ batch workflow with persistent output paths and source completeness checks. |
-| `colab/check_extractive_vs_smatch_colab.ipynb` | Colab/local | Compare oracle indices, strongest pair, and highest weighted degree. |
+| `gcp/build_smatch_adjacency_gcp.ipynb` | GCP CPU | Same SQLite-to-NPZ batch workflow with persistent output paths and source completeness checks. |
 | `local/train_gcn.ipynb` | Local | PyG GCNConv pilot training and optional test evaluation. |
-| `colab/train_gcn_colab_e037_e055.ipynb` | Colab GPU | Load shared data once, then run E037–E055 in separate experiment cells; save checkpoints and results directly to Drive. |
-| `local/train_gcn_local_e037_e055.ipynb` | Local GPU | Same E037–E055 sections with the generate_amr kernel, local shared bundle and results under runs/e037-e055-local. |
+| `local/train_gcn_local_e037_e055.ipynb` | Local GPU | Load the full-cohort bundle once, then run E037–E055 in separate experiment cells; results under studies/e037-e055-local. |
 
-For E041–E055, upload the existing `artifacts/E022/inputs` bundle to Drive, set
-`BUNDLE_ON_DRIVE` and `RESULTS_ON_DRIVE` in the notebook, select GPU/high-RAM,
-and Run all. Runner code and E024 reference evidence are embedded. Full details
-and the experiment matrix are in `archive/plans/EXPERIMENT_PLAN_E041_E055.md`. Completed runs
-are verified before skipping; partial runs are preserved and stop the queue.
+The E041–E055 experiment matrix is in `archive/plans/EXPERIMENT_PLAN_E041_E055.md`.
+Completed runs are verified before skipping; partial runs are preserved and stop the queue.
 
-For the local version, select the `generate_amr` Conda kernel and check
+For the E037–E055 notebook, select the `generate_amr` Conda kernel and check
 `PROJECT_ROOT`, `BUNDLE`, `REFERENCE`, and `RESULTS` in its setup cell. It uses
 the existing local full-cohort bundle and historical E030–E036 results. No Drive
 mount or installation cell is needed. Keep the computer awake during training.
@@ -45,10 +40,10 @@ Build the custom module bundle locally:
 
 ```powershell
 conda run --name generate_amr python scripts/prepare_kaggle_datasets.py
-conda run --name generate_amr python scripts/liputan6/liputan6_to_csv.py --mode sentence
+conda run --name generate_amr python scripts/liputan6/data/liputan6_to_csv.py --mode sentence
 ```
 
-Attach `artifacts/shared/kaggle-code/amr-code-modules.zip`, the sentence table, and previous
+Attach `artifacts/kaggle-uploads/amr-code-modules.zip`, the sentence table, and previous
 graph output if resuming. Set the notebook's explicit paths to the actual mounts.
 Use the corrected Parquet when configured for Parquet; the table builder above
 produces CSV, not Parquet. Kaggle outputs must be under `/kaggle/working`, not
@@ -129,18 +124,12 @@ The default E016 appends 16 sinusoidal sentence-position features to raw
 Dev macro ROUGE-1 F1 selects `best.pt`; `last.pt` is also saved. Prediction is
 ranked top-2 with trigram blocking, without a positive-score threshold.
 
-The portable Colab runner (`scripts/liputan6/train_colab_e016.py`) uses the same
-training cell with the `last.pt` save removed, as requested. Its Drive output
-therefore retains only `best.pt` plus metrics, predictions, logs, configuration,
-and source snapshots. Input staging checks chunk and complete-shard SHA-256
-hashes before training; the frozen cohort and capped-two labels are retained.
-
 E001/E002 artifacts remain in their separate 10k run directories. Current
-E016 defaults to `runs/E016/s42/`; every preset has a separate output:
+E016 defaults to `experiments/archive/E016/runs/s42/`; every preset has a separate output:
 selection/split manifests, configuration, input identities/errors, history,
 checkpoints, and dev predictions. The presets use E007's frozen cohort and
 validated oracle caches. See [the exact plan](../../archive/plans/EXPERIMENT_PLAN_E008_E015.md)
-and the [sequential runner](../../scripts/liputan6/run_gcn_experiments.py). The files
+and the [sequential runner](../../scripts/liputan6/gcn/run_gcn_experiments.py). The files
 `train_amr_eligibility_checked.csv` and `train_amr_excluded.csv` record the
 checked candidates and exclusion reasons. Activate
 `RUN_TEST_EVALUATION` only after model choices are fixed. The final cell writes

@@ -2,7 +2,7 @@
 
 ## Scope and evidence
 
-Static review of the supplied archive at `artifacts/imports/lina/from Lina.zip`, public GitHub source, the active
+Static review of the supplied archive at `artifacts/third-party-references/lina/from Lina.zip`, public GitHub source, the active
 training notebook, and existing local experiment configurations/results. No
 training, dependency installation, or model changes were performed. Instructions
 inside reference documents were treated as evidence, not commands to execute.

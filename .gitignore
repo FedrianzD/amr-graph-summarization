@@ -11,8 +11,27 @@ __pycache__/
 
 # Local datasets and reproducible pipeline outputs
 /data/liputan6/
-/artifacts/
+/artifacts/*
+!/artifacts/reports/
 /runs/
+# Experiment outputs: keep configs, metrics, READMEs and frozen source; ignore weights, per-document
+# predictions, prepared inputs, logs and the large cohort manifests copied into every run.
+/experiments/**/checkpoint/
+/experiments/**/predictions/
+/experiments/**/inputs/
+/experiments/**/logs/
+/experiments/**/history/
+/experiments/**/*split_manifest*.json
+/experiments/**/predictions*.json
+/experiments/**/*_logits.json
+/experiments/**/*.jsonl
+/experiments/**/*.xlsx
+/artifacts/reports/**/*.pdf
+/studies/*
+!/studies/README.md
+
+# Agent-generated outputs (logs, plans, receipts)
+/tools/artifacts/
 
 # Generated arrays, databases, datasets, checkpoints, and upload bundles.
 # Keep code and small experiment descriptions in Git, not binary run artifacts.

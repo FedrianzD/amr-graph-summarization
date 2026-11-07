@@ -14,4 +14,4 @@ manifest checksums, selection rules and per-document dev article/AMR hashes.
 Both representations must use the exact same train/dev lists and sentence
 oracle labels.
 
-See [comparison commands](../../../scripts/liputan6/flag_e024_comparison.md).
+See [comparison commands](../../../scripts/liputan6/flag/flag_e024_comparison.md).

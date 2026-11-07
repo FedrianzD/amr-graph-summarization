@@ -18,7 +18,7 @@ same preprocessing, BERT model, graph construction and feature policy.
 Maintained prediction command:
 
 ```powershell
-conda run --name generate_amr python scripts/liputan6/export_flag_validation_predictions.py
+conda run --name generate_amr python experiments/E024/analyses/flag-pilot/dev1000-predictions/source/export_flag_validation_predictions.py
 ```
 
 The export preserves existing results instead of overwriting them. Prediction

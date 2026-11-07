@@ -16,8 +16,8 @@ only training graphs.
 Build using the maintained command from the repository root:
 
 ```powershell
-conda run --name generate_amr python scripts/liputan6/build_flag_adjacency.py
+conda run --name generate_amr python scripts/liputan6/flag/build_flag_adjacency.py
 ```
 
-See [the command documentation](../../../scripts/liputan6/build_flag_adjacency.md)
+See [the command documentation](../../../scripts/liputan6/flag/build_flag_adjacency.md)
 for output format, validation, and node/literal conventions.

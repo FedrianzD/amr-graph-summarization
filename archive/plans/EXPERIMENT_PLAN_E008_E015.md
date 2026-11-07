@@ -4,7 +4,7 @@ Status: implemented; see [the experiment record](../../EXPERIMENTS.md) for live 
 entry point remains [train_gcn.ipynb](../../notebooks/liputan6/local/train_gcn.ipynb).
 This plan specifies six alternatives and two replication runs. The notebook
 defaults to E008 and includes all variants. The
-[sequential runner](../../scripts/liputan6/run_gcn_experiments.py) executes frozen
+[sequential runner](../../scripts/liputan6/gcn/run_gcn_experiments.py) executes frozen
 notebook copies in separate processes, waiting for validated completion before
 starting the next run. Results belong in [EXPERIMENTS.md](../../EXPERIMENTS.md).
 

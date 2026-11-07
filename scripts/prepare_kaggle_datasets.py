@@ -10,7 +10,7 @@ from pathlib import Path
 
 
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
-OUTPUT_DIR = PROJECT_ROOT / "artifacts/shared/kaggle-code"
+OUTPUT_DIR = PROJECT_ROOT / "artifacts/kaggle-uploads"
 
 
 def create_code_modules_zip():

@@ -1,7 +1,7 @@
 # Notebooks
 
 The maintained workflow notebooks live in [`liputan6/`](liputan6/README.md).
-They remain self-contained so they can be uploaded to Kaggle or Colab without
+They remain self-contained so they can be uploaded to Kaggle or GCP without
 importing project scripts (the AMR parser still needs the custom model modules).
 
 | Task | Notebook |
@@ -10,7 +10,7 @@ importing project scripts (the AMR parser still needs the custom model modules).
 | Parse AMR, GCP/local GPU | [GCP parser](liputan6/gcp/amr_parse_id2id_abdi_gcp_fixed.ipynb) |
 | Build SMATCH adjacency, Kaggle | [Kaggle adjacency](liputan6/kaggle/build_smatch_adjacency_kaggle.ipynb) |
 | Build SMATCH adjacency, GCP | [GCP adjacency](liputan6/gcp/build_smatch_adjacency_gcp.ipynb) |
-| Compare extractive oracle with SMATCH | [Analysis](liputan6/colab/check_extractive_vs_smatch_colab.ipynb) |
+| Compare extractive oracle with SMATCH | `scripts/liputan6/graphs/check_extractive_vs_smatch.py --help` |
 | Pilot PyG GCN training | [Training](liputan6/local/train_gcn.ipynb) |
 
 Single-document inspection is in
