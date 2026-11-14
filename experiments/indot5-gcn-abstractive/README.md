@@ -12,7 +12,9 @@ originally run on XL-Sum. The ablation is the same run with `USE_GCN = False`.
   the copy that was uploaded is in each run's `source/`. Exact settings are in each run's `config/config.json`.
 - **Model:** base `Wikidepia/IndoT5-base` (not the AMR-to-text fine-tune), prefix `ringkas: `, 512 source / 64 target tokens.
 - **Training:** Lina's defaults: 5 epochs, batch 8 × 2, LR 3e-4 (GCN 1e-3), fp32, Kaggle Tesla T4.
-- **Selection:** best dev ROUGE-1 on a fixed seed-42 sample of 1,000 dev documents; dev loss uses all 10,972.
+- **Selection:** best dev ROUGE-1. The `hybrid_tadaptive` run used Lina's fixed seed-42 sample of 1,000 dev documents;
+  from 14 November 2026 the notebooks score all 10,972 each epoch (`VAL_GEN_LIMIT = None`). Dev loss always uses all 10,972.
+  Runs selected on different dev sets are not directly comparable; `RUN_FULL_DEV = True` re-scores a finished run's best checkpoint on all dev documents.
 - **Status:** `hybrid_tadaptive` run complete (dev only). Baseline, `amr_smatch` and test evaluation pending.
 
 ## Dev result (macro ROUGE F1 × 100, 1,000-document dev sample)
