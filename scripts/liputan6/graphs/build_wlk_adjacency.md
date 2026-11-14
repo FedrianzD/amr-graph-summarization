@@ -68,7 +68,7 @@ guard the adjacency-only comparison.
 For a new run, choose an unused output directory:
 
 ```powershell
-conda run --name generate_amr --no-capture-output python scripts/liputan6/gcn/train_gcn.py --bundle experiments/E022/inputs --output runs/NEW_E024_WLK_RUN --experiment E024 --platform local --reference-run experiments/E022/runs/s42 --adjacency-bundle data/liputan6/adjacency_matrices_wlk_h2 --adjacency-reference-run experiments/E024/runs/smatch-s42
+conda run --name generate_amr --no-capture-output python scripts/liputan6/gcn/train_gcn.py --bundle datasets/bundles/liputan6_full_116663 --output runs/NEW_E024_WLK_RUN --experiment E024 --platform local --reference-run experiments/E022/runs/s42 --adjacency-bundle data/liputan6/adjacency_matrices_wlk_h2 --adjacency-reference-run experiments/E024/runs/smatch-s42
 ```
 
 The run saves `wlk_consumption.json`, the adjacency build report and cohort

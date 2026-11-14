@@ -19,7 +19,7 @@ import refine_flag_alignments as refine
 ROOT = graphs.ROOT
 LOCK = ROOT / "datasets/locks/flag_e024_comparison_train1000_dev500"
 OUTPUT = ROOT / "data/liputan6/flag_e024_comparison_train1000_dev500"
-ORIGINAL = ROOT / "experiments/E022/inputs"
+ORIGINAL = ROOT / "datasets/bundles/liputan6_full_116663"
 
 
 def create_or_verify_lock(args):

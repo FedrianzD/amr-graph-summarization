@@ -21,7 +21,7 @@ full-cohort E024 checkpoint. See the experiment record for each run's cohort.
 | Exact full-cohort article IDs | [Dataset lock](datasets/locks/liputan6_train_116663/README.md) |
 | Parsed AMR graphs | `data/liputan6/amr_graphs/sqlite/{train,dev,test}.sqlite` |
 | Sentence embeddings and graph matrices | [Data layout](data/README.md) |
-| Prepared full-cohort inputs consumed by the current loader | `experiments/E022/inputs/` |
+| Prepared full-cohort inputs consumed by the current loader | `datasets/bundles/liputan6_full_116663/` |
 | E024 checkpoint and its original configuration | `experiments/E024/runs/smatch-s42/` |
 
 The prepared inputs contain embeddings, matrices, text and saved oracle labels.
@@ -51,7 +51,7 @@ Do not install into base/global Python or create a venv. Dependencies are in
 Before a new full-cohort run:
 
 ```powershell
-conda run --name generate_amr python scripts/liputan6/data/lock_training_dataset.py --manifest experiments/E022/inputs/split_manifest.json
+conda run --name generate_amr python scripts/liputan6/data/lock_training_dataset.py --manifest datasets/bundles/liputan6_full_116663/split_manifest.json
 ```
 
 ## Project layout

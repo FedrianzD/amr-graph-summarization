@@ -10,7 +10,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[3]
 DEFAULT_LOCK = ROOT / "datasets/locks/liputan6_train_116663"
-DEFAULT_MANIFEST = ROOT / "experiments/E022/inputs/split_manifest.json"
+DEFAULT_MANIFEST = ROOT / "datasets/bundles/liputan6_full_116663/split_manifest.json"
 COUNT = 116663
 
 

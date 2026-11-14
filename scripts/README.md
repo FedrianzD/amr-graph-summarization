@@ -26,19 +26,19 @@ ordered IDs. This is separate from the 1,000-document FLAG/LEAD pilot.
 1. Verify the intended manifest:
 
    ```powershell
-   conda run --name generate_amr python scripts/liputan6/data/lock_training_dataset.py --manifest experiments/E022/inputs/split_manifest.json
+   conda run --name generate_amr python scripts/liputan6/data/lock_training_dataset.py --manifest datasets/bundles/liputan6_full_116663/split_manifest.json
    ```
 
    Add `--verify-inputs` to check canonical article and AMR fingerprints.
 
-2. Use the existing complete inputs under `experiments/E022/inputs/`.
+2. Use the existing complete inputs under `datasets/bundles/liputan6_full_116663/`.
    `build_full_cohort_bundle.py` is the historical E022/E024 input builder; it depends
    on earlier frozen inputs. Do not run it to redefine cohort membership.
 
 3. To reproduce E024 in a **new** output directory:
 
    ```powershell
-   conda run --no-capture-output --name generate_amr python scripts/liputan6/gcn/train_gcn.py --bundle experiments/E022/inputs --output experiments/E024/runs/NEW_RUN --experiment E024 --platform local --reference-run experiments/E022/runs/s42
+   conda run --no-capture-output --name generate_amr python scripts/liputan6/gcn/train_gcn.py --bundle datasets/bundles/liputan6_full_116663 --output experiments/E024/runs/NEW_RUN --experiment E024 --platform local --reference-run experiments/E022/runs/s42
    ```
 
    The loader reads saved oracle labels; it does not relabel every epoch.

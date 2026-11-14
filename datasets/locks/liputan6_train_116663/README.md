@@ -11,7 +11,7 @@ these two files together. A new cohort needs a new lock directory.
 Before training, verify the exact manifest the run will consume:
 
 ```powershell
-conda run --name generate_amr python scripts/liputan6/data/lock_training_dataset.py --manifest experiments/E022/inputs/split_manifest.json
+conda run --name generate_amr python scripts/liputan6/data/lock_training_dataset.py --manifest datasets/bundles/liputan6_full_116663/split_manifest.json
 ```
 
 For a full source-content verification, also rehash the canonical articles and
@@ -34,7 +34,7 @@ from scripts.liputan6.lock_training_dataset import load_locked_train_ids
 
 train_ids = load_locked_train_ids(
     "datasets/locks/liputan6_train_116663",
-    manifest_path="experiments/E022/inputs/split_manifest.json",
+    manifest_path="datasets/bundles/liputan6_full_116663/split_manifest.json",
 )
 ```
 

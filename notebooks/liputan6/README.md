@@ -13,6 +13,8 @@ execution contracts differ, not because one is a backup of the other.
 | `gcp/build_smatch_adjacency_gcp.ipynb` | GCP CPU | Same SQLite-to-NPZ batch workflow with persistent output paths and source completeness checks. |
 | `local/train_gcn.ipynb` | Local | PyG GCNConv pilot training and optional test evaluation. |
 | `local/train_gcn_local_e037_e055.ipynb` | Local GPU | Load the full-cohort bundle once, then run E037–E055 in separate experiment cells; results under studies/e037-e055-local. |
+| `local/train_indot5_gcn_abstractive.ipynb` | Local GPU | Abstractive IndoT5 with or without a sentence GCN (Lina's XL-Sum pipeline on the locked Liputan6 cohort); results under experiments/indot5-gcn-abstractive. |
+| `kaggle/train_indot5_gcn_abstractive_kaggle.ipynb` | Kaggle GPU | Same pipeline with epoch-level resume and a self-stop before the 12-hour limit. Reads the dataset made from `artifacts/kaggle-uploads/liputan6-indot5-gcn-abstractive.zip`. |
 
 The E041–E055 experiment matrix is in `archive/plans/EXPERIMENT_PLAN_E041_E055.md`.
 Completed runs are verified before skipping; partial runs are preserved and stop the queue.

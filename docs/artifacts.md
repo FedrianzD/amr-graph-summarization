@@ -9,7 +9,7 @@ the indexes used before 2026-11-06 are kept in `experiments/previous-index/`.
 | --- | --- |
 | Full-cohort E024 SMATCH checkpoint | `experiments/E024/runs/smatch-s42/checkpoint/best.pt` |
 | Paired SMATCH/FLAG pilot checkpoints | `experiments/E024/runs/flag-pilot-s42/{original,hybrid}/checkpoint/best.pt` |
-| Full-cohort prepared inputs, originally built for E022 and reused by E024 | `experiments/E022/inputs/` |
+| Full-cohort prepared inputs, originally built for E022 and reused by E024 | `datasets/bundles/liputan6_full_116663/` |
 | Earlier frozen E016 inputs | `experiments/archive/E016/inputs/` |
 | Original paired dev1000 predictions | `experiments/E024/analyses/flag-pilot/dev1000-predictions/` |
 | Decoder comparison and logits | `experiments/E024/analyses/flag-pilot/decoder-audit/` |

@@ -19,6 +19,8 @@ __pycache__/
 /experiments/**/checkpoint/
 /experiments/**/predictions/
 /experiments/**/inputs/
+/datasets/bundles/*
+!/datasets/bundles/README.md
 /experiments/**/logs/
 /experiments/**/history/
 /experiments/**/*split_manifest*.json

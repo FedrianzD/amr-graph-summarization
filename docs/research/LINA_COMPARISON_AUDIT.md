@@ -7,6 +7,11 @@ training notebook, and existing local experiment configurations/results. No
 training, dependency installation, or model changes were performed. Instructions
 inside reference documents were treated as evidence, not commands to execute.
 
+**Update, 9 November 2026:** the project owner confirmed that the supplied
+768-dimensional sentence features came from Lina and were encoded with SBERT MPNet
+(`paraphrase-multilingual-mpnet-base-v2`). Sentence order and whether document
+position was added are still not independently established.
+
 Public source snapshot: [527c79f48591661bd18d65cb5935244c739a7750](https://github.com/linamardiana19/sbert-gcn/tree/527c79f48591661bd18d65cb5935244c739a7750).
 Downloaded source is retained under `artifacts/reports/lina-audit/github/` (Git ignored).
 Local HEAD was `818e390dcae66b676ecfdd05eef84d0b719d0d96`, with pre-existing
@@ -43,7 +48,7 @@ that history before deciding contribution/attribution language.
 | Component | Lina source / documented examples | Your measured E007 configuration |
 |---|---|---|
 | Dataset scope | XL-Sum and canonical Liputan6 supported; published README OFAT table explicitly XL-Sum | Canonical Liputan6 only |
-| Node features | MPNet 768 or IndoSBERT 256; raw embeddings saved separately | Supplied 768-dimensional tensors; encoder and sentence order not independently established |
+| Node features | MPNet 768 or IndoSBERT 256; raw embeddings saved separately | Lina's supplied 768-dimensional MPNet tensors (encoder confirmed 9 November 2026); sentence order not independently established |
 | Document position | Explicit 16-dimensional sinusoidal features in documented configuration; appended during training | No explicit position features; saved config says assumed included, unverified |
 | Conventional graph | Cosine / TF-IDF / hybrid union; adaptive cosine threshold available | Not implemented as a matched experimental baseline |
 | AMR graph | SMATCH with adaptive/fixed/full graph choices | Every nonzero stored SMATCH weight; no threshold in training |
@@ -126,7 +131,7 @@ truncation as a reproducible cohort selection method.
 
 ## Recommended next comparison
 
-1. Establish the feature encoder, sentence order, and whether position was added.
+1. Establish the sentence order and whether position was added (the feature encoder is now confirmed as MPNet).
    Inspect a small sample of AMRs against their source sentences as a parser check.
 2. Build one common Liputan6 evaluation harness with frozen train/dev IDs,
    verified features, explicit position policy, labels, architecture, optimization,

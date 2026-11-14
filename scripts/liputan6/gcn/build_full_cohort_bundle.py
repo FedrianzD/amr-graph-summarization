@@ -24,7 +24,7 @@ from project_layout import run_file  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[3]
 BASE = ROOT / 'experiments/archive/E016/inputs'
-OUT = ROOT / 'experiments/E022/inputs'
+OUT = ROOT / 'datasets/bundles/liputan6_full_116663'
 PARENT = ROOT / 'experiments/archive/E019/runs/s42'
 
 

@@ -22,7 +22,7 @@ project_layout.add_script_dirs()
 from project_layout import run_file  # noqa: E402
 
 REFERENCE = ROOT / 'experiments/E024/runs/smatch-s42'
-BUNDLE = ROOT / 'experiments/E022/inputs'
+BUNDLE = ROOT / 'datasets/bundles/liputan6_full_116663'
 METRICS = ('rouge1_f1', 'rouge2_f1', 'rougeL_f1')
 
 
@@ -339,7 +339,7 @@ def main():
                 target = run_path(experiment)
                 target.mkdir(parents=True, exist_ok=False)
                 command = [sys.executable, '-u', str(args.sources / 'train_colab_followups.py'),
-                           '--bundle', 'experiments/E022/inputs', '--output', str(target.relative_to(ROOT)),
+                           '--bundle', 'datasets/bundles/liputan6_full_116663', '--output', str(target.relative_to(ROOT)),
                            '--experiment', experiment, '--platform', 'local', '--reference-run', str(REFERENCE.relative_to(ROOT))]
                 if experiment == 'E040':
                     assert digest(study / 'frozen_challenger.json') == state['challenger_record_sha256']

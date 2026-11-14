@@ -21,10 +21,13 @@ Train + dev time: 00:27:34.
 
 Full record: [EXPERIMENTS.md](../../EXPERIMENTS.md#e022).
 
+## Cohort
+
+Uses the standalone full-cohort bundle [`datasets/bundles/liputan6_full_116663/`](../../datasets/bundles/liputan6_full_116663/): 116,663 train and 10,972 dev documents.
+
 ## Contents
 
 - `runs/`
   - [`s42/`](runs/s42/)
-- [`inputs/`](inputs/) — prepared training bundle (sentence features, graph matrices, saved oracle labels, split manifest). Reused by E024 and the later full-cohort runs (see EXPERIMENTS.md for each cohort).
 
 Every run folder follows the layout in [experiments/README.md](../README.md#run-folder-layout).

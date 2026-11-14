@@ -21,6 +21,10 @@ Train + dev time: 00:23:40.
 
 Full record: [EXPERIMENTS.md](../../EXPERIMENTS.md#e033).
 
+## Cohort
+
+Uses the standalone full-cohort bundle [`datasets/bundles/liputan6_full_116663/`](../../../datasets/bundles/liputan6_full_116663/): 116,663 train and 10,972 dev documents.
+
 ## Contents
 
 - `runs/`
