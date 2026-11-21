@@ -14,7 +14,9 @@ execution contracts differ, not because one is a backup of the other.
 | `local/train_gcn.ipynb` | Local | PyG GCNConv pilot training and optional test evaluation. |
 | `local/train_gcn_local_e037_e055.ipynb` | Local GPU | Load the full-cohort bundle once, then run E037–E055 in separate experiment cells; results under studies/e037-e055-local. |
 | `local/train_indot5_gcn_abstractive.ipynb` | Local GPU | Abstractive IndoT5 with or without a sentence GCN (Lina's XL-Sum pipeline on the locked Liputan6 cohort); results under experiments/indot5-gcn-abstractive. |
-| `kaggle/train_indot5_gcn_abstractive_kaggle.ipynb` | Kaggle GPU | Same pipeline with epoch-level resume and a self-stop before the 12-hour limit. Reads the dataset made from `artifacts/kaggle-uploads/liputan6-indot5-gcn-abstractive.zip`. |
+| `kaggle/train_indot5_gcn_abstractive_kaggle.ipynb` | Kaggle GPU | Same pipeline with epoch-level resume and a self-stop before the 12-hour limit. Reads the 193,702-document dataset made from `artifacts/kaggle-uploads/liputan6-full-193702.zip` (3 epochs). |
+| `kaggle/train_e061_full_cohort_kaggle.ipynb` | Kaggle GPU | E061: the E024 protocol on the 193,702-document lock, via `train_gcn.py --experiment E061`; same zip as IndoT5. Needs about 14 GB RAM. |
+| `colab/train_e061_full_cohort_colab.ipynb` | Colab GPU, High-RAM | Same E061 run; downloads the Kaggle dataset with kagglehub (credentials from Colab Secrets), checks RAM first and writes the run to Drive. |
 
 The E041–E055 experiment matrix is in `archive/plans/EXPERIMENT_PLAN_E041_E055.md`.
 Completed runs are verified before skipping; partial runs are preserved and stop the queue.

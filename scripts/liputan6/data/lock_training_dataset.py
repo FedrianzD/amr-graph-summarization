@@ -1,4 +1,4 @@
-"""Create or verify the immutable 116,663-document Liputan6 training cohort."""
+"""Create or verify an immutable Liputan6 training cohort (default lock: 116,663 documents)."""
 import argparse
 import hashlib
 import json
@@ -11,7 +11,6 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[3]
 DEFAULT_LOCK = ROOT / "datasets/locks/liputan6_train_116663"
 DEFAULT_MANIFEST = ROOT / "datasets/bundles/liputan6_full_116663/split_manifest.json"
-COUNT = 116663
 
 
 def digest(path):
@@ -37,8 +36,8 @@ def read_manifest(path):
     if any(not isinstance(i, str) or not i or not i.isdigit() for group in groups for i in group):
         raise ValueError("Expected numeric document IDs stored as strings")
     sets = [set(group) for group in groups]
-    if len(groups[0]) != COUNT or any(len(g) != len(s) for g, s in zip(groups, sets)):
-        raise ValueError("Wrong train count or duplicate split IDs")
+    if not groups[0] or any(len(g) != len(s) for g, s in zip(groups, sets)):
+        raise ValueError("Empty train split or duplicate split IDs")
     if any(sets[i] & sets[j] for i in range(3) for j in range(i + 1, 3)):
         raise ValueError("Train/dev/test overlap")
     return manifest
@@ -83,8 +82,8 @@ def input_rows(manifest, source, database):
     with ThreadPoolExecutor(max_workers=16) as pool:
         for row in pool.map(one, enumerate(ids)):
             rows.append(row)
-            if len(rows) % 10000 == 0 or len(rows) == COUNT:
-                print(f"Checked source/AMR alignment {len(rows):,}/{COUNT:,}", flush=True)
+            if len(rows) % 10000 == 0 or len(rows) == len(ids):
+                print(f"Checked source/AMR alignment {len(rows):,}/{len(ids):,}", flush=True)
     return rows
 
 
@@ -94,8 +93,6 @@ def load_locked_train_ids(folder=DEFAULT_LOCK, manifest_path=None):
     receipt = json.loads((folder / "lock.json").read_text())
     if receipt["schema_version"] != "liputan6-training-lock-json-v1":
         raise ValueError("Unsupported lock schema")
-    if receipt["train_documents"] != COUNT:
-        raise ValueError("Wrong document count in lock receipt")
     for name, expected in receipt["files_sha256"].items():
         if name != "split_manifest.json" or digest(folder / name) != expected:
             raise ValueError(f"Lock checksum mismatch: {name}")
@@ -103,6 +100,8 @@ def load_locked_train_ids(folder=DEFAULT_LOCK, manifest_path=None):
         raise ValueError("Incomplete lock receipt")
     frozen = read_manifest(folder / "split_manifest.json")
     ids = frozen["train"]
+    if receipt["train_documents"] != len(ids):
+        raise ValueError("Wrong document count in lock receipt")
     if ordered_hash(ids) != receipt["ordered_train_ids_sha256"]:
         raise ValueError("Locked IDs/order changed")
     if any(len(frozen[s]) != receipt[f"{s}_documents"] for s in ("dev", "test")):
@@ -139,7 +138,7 @@ def main():
             stage.mkdir()
             (stage / "split_manifest.json").write_text(json.dumps(manifest, indent=2) + "\n")
             receipt = dict(schema_version="liputan6-training-lock-json-v1", created_utc=datetime.now(timezone.utc).isoformat(),
-                           train_documents=COUNT, train_sentences=sum(r["sentence_count"] for r in rows),
+                           train_documents=len(manifest["train"]), train_sentences=sum(r["sentence_count"] for r in rows),
                            dev_documents=len(manifest["dev"]), test_documents=len(manifest["test"]),
                            ordered_train_ids_sha256=ordered_hash(manifest["train"]),
                            origin_manifest_sha256=digest(args.manifest),

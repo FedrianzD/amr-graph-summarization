@@ -2,7 +2,7 @@
 
 One folder per numbered experiment. Everything an experiment produced lives under its folder.
 
-**Active** (top level): `E024/` (full-cohort SMATCH experiment and its analyses) and `E022/`
+**Active** (top level): `E061/` (E024 on the full 193,702-document cohort), `E024/` (full-cohort SMATCH experiment and its analyses) and `E022/`
 (which built the full-cohort bundle now in [`datasets/bundles/liputan6_full_116663/`](../datasets/bundles/README.md)),
 and the named experiment [`indot5-gcn-abstractive/`](indot5-gcn-abstractive/README.md) (abstractive IndoT5 + sentence GCN, Lina port).
 **Archived**: every other experiment is under [`archive/`](archive/) with the same layout

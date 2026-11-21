@@ -12,7 +12,7 @@ from project_layout import run_file  # noqa: E402
 project_layout.add_script_dirs()
 
 STUDY_IDS = tuple(f'E{i:03d}' for i in range(30, 56))
-EXPANDED_IDS = ('E022', 'E023', 'E024', 'E025', 'E026', 'E027', 'E028') + STUDY_IDS
+EXPANDED_IDS = ('E022', 'E023', 'E024', 'E025', 'E026', 'E027', 'E028', 'E061') + STUDY_IDS
 
 
 def digest(path):
@@ -309,6 +309,54 @@ def configure_e029(scope, config, reference, manifest, report, bundle):
         comparison='E024 data-size ablation; E019 learning-rate ablation')
 
 
+def configure_e061(scope, config, reference, manifest, report, bundle):
+    """E024 protocol on the full 193,702-document cohort (new lock, new bundle).
+
+    Every E024 setting is kept; only the training cohort and the label-derived loss weight
+    change. The first 116,663 train documents must equal the cohort E024 trained on, and
+    dev/test membership must be unchanged.
+    """
+    from lock_training_dataset import load_locked_train_ids
+    lock = Path(__file__).resolve().parents[3] / 'datasets/locks/liputan6_train_193702'
+    load_locked_train_ids(lock, manifest_path=bundle / 'split_manifest.json')  # exact IDs, order, membership
+    parent = json.loads((run_file(reference, 'config.json')).read_text(encoding='utf-8'))
+    summary = json.loads((run_file(reference, 'training_summary.json')).read_text())
+    history = json.loads((run_file(reference, 'history.json')).read_text())
+    assert summary['status'] == 'completed' and summary['experiment'] == 'E024'
+    assert summary['epochs'] == len(history) == 10 and summary['test_evaluated'] is False
+    assert 'E024 TRAINING COMPLETED' in (run_file(reference, 'training.log')).read_text()
+    full = json.loads((run_file(reference, 'split_manifest.json')).read_text())
+    assert len(full['train']) == parent['train_documents'] == 116663
+    assert manifest['train'][:len(full['train'])] == full['train'], 'E024 cohort is not the ordered prefix'
+    assert manifest['dev'] == full['dev'] and manifest['test'] == full['test']
+    assert len(manifest['train']) == config['train_documents'] == report['coverage']['train_documents'] == 193702
+    assert len(set(manifest['train'])) == len(manifest['train'])
+    assert report['bundle'] == 'liputan6_full_193702' and report['test_used_for_training'] is False
+    assert report['split_manifest_sha256'] == config['split_manifest_sha256']
+    assert parent['execution']['experiment'] == 'E024'
+    for key in ('architecture', 'model', 'position_encoding', 'selection', 'oracle',
+                'document_context', 'hidden_normalization', 'graph_policy', 'checkpoint_metric'):
+        assert config[key] == parent[key], f'E024 protocol changed: {key}'
+    scope['LEARNING_RATE'] = config['training']['lr'] = 1e-4
+    for key, value in parent['training'].items():
+        if key not in ('positive_labels', 'negative_labels', 'effective_pos_weight'):
+            assert config['training'][key] == value, f'E024 training changed: {key}'
+    for constant, key in (('EPOCHS', 'epochs'), ('BATCH_SIZE', 'batch_size'),
+                          ('LEARNING_RATE', 'lr'), ('WEIGHT_DECAY', 'weight_decay'),
+                          ('GRADIENT_CLIP', 'gradient_clip'), ('SEED', 'seed'),
+                          ('PATIENCE', 'patience'), ('POS_WEIGHT', 'requested_pos_weight')):
+        assert scope[constant] == config['training'][key], constant
+    assert scope['RUN_TEST_EVALUATION'] is False
+    assert scope['DROPOUT'] == .3 and scope['POSITION_DIM'] == 16
+    config['execution'].update(reference_config_sha256=digest(run_file(reference, 'config.json')),
+        lock_json_sha256=digest(lock / 'lock.json'), consumed_manifest_sha256=digest(bundle / 'split_manifest.json'),
+        change={'train_documents': {'from': 116663, 'to': 193702},
+                'effective_pos_weight': {'from': parent['training']['effective_pos_weight'],
+                                         'to': config['training']['effective_pos_weight']}},
+        initialization='from scratch; no parent weights',
+        comparison='E024; training cohort only (full 193,702-document lock)')
+
+
 def main(argv=None, shared_examples=None, load_only=False):
     """Run independently while optionally reusing verified, immutable CPU inputs."""
     stdout, stderr = sys.stdout, sys.stderr
@@ -331,7 +379,7 @@ def _main(argv=None, shared_examples=None, load_only=False):
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--bundle", type=Path, required=True)
     parser.add_argument("--output", type=Path, required=True)
-    parser.add_argument("--experiment", choices=("E017", "E018", "E019", "E020", "E021", "E022", "E023", "E024", "E025", "E026", "E027", "E028", "E029") + STUDY_IDS, required=True)
+    parser.add_argument("--experiment", choices=("E017", "E018", "E019", "E020", "E021", "E022", "E023", "E024", "E025", "E026", "E027", "E028", "E029", "E061") + STUDY_IDS, required=True)
     parser.add_argument('--challenger-record', type=Path, help='Frozen candidate-selection record (E040 only)')
     parser.add_argument('--reference-run', type=Path, help='Completed E022 for E023-E025; completed E024 for E026-E040')
     parser.add_argument("--labels", type=Path, help="Frozen canonical extractive_summary labels (E021 only)")
@@ -346,7 +394,7 @@ def _main(argv=None, shared_examples=None, load_only=False):
         parser.error('--adjacency-bundle and --adjacency-reference-run must be used together')
     if args.adjacency_metric != 'wlk' and args.adjacency_bundle is None:
         parser.error('--adjacency-metric requires --adjacency-bundle')
-    if (args.experiment in ('E023', 'E024', 'E025', 'E026', 'E027', 'E028', 'E029') + STUDY_IDS) != (args.reference_run is not None):
+    if (args.experiment in ('E023', 'E024', 'E025', 'E026', 'E027', 'E028', 'E029', 'E061') + STUDY_IDS) != (args.reference_run is not None):
         parser.error('--reference-run is required only for E023-E040')
     if (args.experiment == 'E040') != (args.challenger_record is not None):
         parser.error('--challenger-record is required only for E040')
@@ -421,7 +469,7 @@ def _main(argv=None, shared_examples=None, load_only=False):
     parent_id = 'E019' if args.experiment in ('E021', 'E022') else 'E016'
     if args.experiment in ('E023', 'E024', 'E025'):
         parent_id = 'E022'
-    if args.experiment in ('E026', 'E027', 'E028', 'E029') + STUDY_IDS:
+    if args.experiment in ('E026', 'E027', 'E028', 'E029', 'E061') + STUDY_IDS:
         parent_id = 'E024'
         scope['LEARNING_RATE'] = 1e-4
     scope.update(OUTPUT=output, EXPERIMENT_ID=args.experiment, PARENT_ID=parent_id,
@@ -520,7 +568,10 @@ def _main(argv=None, shared_examples=None, load_only=False):
     positive = sum(int(e["graph"].y.sum()) for e in train)
     negative = sum(e["graph"].num_nodes for e in train) - positive
     if args.experiment in EXPANDED_IDS:
-        assert report['experiment'] == 'E022' and report['parent'] == 'E019'
+        if args.experiment == 'E061':
+            assert report['bundle'] == 'liputan6_full_193702'
+        else:
+            assert report['experiment'] == 'E022' and report['parent'] == 'E019'
         assert len(train) == report['coverage']['train_documents'] > parent['train_documents']
         assert positive == report['train_labels']['positive'] > 0
         assert negative == report['train_labels']['negative'] > 0
@@ -622,6 +673,10 @@ def _main(argv=None, shared_examples=None, load_only=False):
         (output / 'reference_config.json').write_bytes((run_file(args.reference_run, 'config.json')).read_bytes())
     if args.experiment == 'E029':
         configure_e029(scope, config, args.reference_run, manifest, report, bundle)
+        (output / 'reference_config.json').write_bytes((run_file(args.reference_run, 'config.json')).read_bytes())
+    if args.experiment == 'E061':
+        config['training']['lr'] = scope['LEARNING_RATE']
+        configure_e061(scope, config, args.reference_run, manifest, report, bundle)
         (output / 'reference_config.json').write_bytes((run_file(args.reference_run, 'config.json')).read_bytes())
     if args.experiment in STUDY_IDS:
         from gcn_study_variants import configure
