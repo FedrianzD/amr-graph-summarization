@@ -25,12 +25,12 @@ The differences from E024 are within single-seed noise.
 
 | Split | Decoder | Raw R1 | Raw R2 | Raw RL | Cleaned R1 | Cleaned R2 | Cleaned RL |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| dev | Base: top-2 + trigram blocking | 34.9911 | 18.1106 | 28.4152 | 35.9505 | 18.6630 | 29.2196 |
-| dev | TF-IDF selection | 34.9980 | 18.1523 | 28.4163 | 35.9612 | 18.7074 | 29.2238 |
-| dev | TF-IDF threshold (dev-locked 0.0) | 34.9980 | 18.1523 | 28.4163 | 35.9612 | 18.7074 | 29.2238 |
-| test | Base: top-2 + trigram blocking | 37.7123 | 20.7111 | 30.5739 | 38.7158 | 21.3148 | 31.4119 |
-| test | TF-IDF selection | 37.7025 | 20.7421 | 30.5850 | 38.7088 | 21.3477 | 31.4273 |
-| test | TF-IDF threshold (dev-locked 0.0) | 37.7025 | 20.7421 | 30.5850 | 38.7088 | 21.3477 | 31.4273 |
+| dev | Base: top-2 + trigram blocking | 34.9912 | 18.1106 | 28.4151 | 35.9506 | 18.6630 | 29.2195 |
+| dev | TF-IDF selection | 34.9981 | 18.1523 | 28.4162 | 35.9613 | 18.7074 | 29.2238 |
+| dev | TF-IDF threshold (dev-locked 0.0) | 34.9981 | 18.1523 | 28.4162 | 35.9613 | 18.7074 | 29.2238 |
+| test | Base: top-2 + trigram blocking | 37.7123 | 20.7111 | 30.5739 | 38.7157 | 21.3147 | 31.4117 |
+| test | TF-IDF selection | 37.7025 | 20.7421 | 30.5850 | 38.7087 | 21.3477 | 31.4272 |
+| test | TF-IDF threshold (dev-locked 0.0) | 37.7025 | 20.7421 | 30.5850 | 38.7087 | 21.3477 | 31.4272 |
 
 The dev search chose threshold 0.0, which equals TF-IDF selection.
 
@@ -60,42 +60,42 @@ Decoding every seed's checkpoint (dev search chose threshold 0.0 for all seven, 
 
 | Split | Decoder | Raw R1 / R2 / RL (mean ± std over 7 seeds) | Cleaned R1 / R2 / RL |
 | --- | --- | --- | --- |
-| dev | Base: top-2 + trigram blocking | 34.9823 ± 0.0311 / 18.1308 ± 0.0393 / 28.4139 ± 0.0269 | 35.9638 ± 0.0521 / 18.6940 ± 0.0519 / 29.2374 ± 0.0436 |
-| dev | TF-IDF selection (= threshold, dev chose 0.0) | 35.0049 ± 0.0255 / 18.1759 ± 0.0362 / 28.4249 ± 0.0228 | 35.9916 ± 0.0494 / 18.7433 ± 0.0494 / 29.2531 ± 0.0408 |
-| test | Base: top-2 + trigram blocking | 37.7491 ± 0.0379 / 20.7692 ± 0.0490 / 30.6137 ± 0.0377 | 38.7707 ± 0.0551 / 21.3841 ± 0.0610 / 31.4686 ± 0.0510 |
-| test | TF-IDF selection (= threshold, dev chose 0.0) | 37.7357 ± 0.0427 / 20.7888 ± 0.0502 / 30.6189 ± 0.0330 | 38.7606 ± 0.0612 / 21.4060 ± 0.0623 / 31.4786 ± 0.0470 |
+| dev | Base: top-2 + trigram blocking | 34.9825 ± 0.0311 / 18.1308 ± 0.0393 / 28.4139 ± 0.0269 | 35.9640 ± 0.0521 / 18.6940 ± 0.0519 / 29.2373 ± 0.0436 |
+| dev | TF-IDF selection (= threshold, dev chose 0.0) | 35.0051 ± 0.0255 / 18.1759 ± 0.0362 / 28.4248 ± 0.0228 | 35.9918 ± 0.0494 / 18.7433 ± 0.0494 / 29.2530 ± 0.0408 |
+| test | Base: top-2 + trigram blocking | 37.7491 ± 0.0379 / 20.7692 ± 0.0490 / 30.6137 ± 0.0377 | 38.7706 ± 0.0551 / 21.3840 ± 0.0610 / 31.4685 ± 0.0510 |
+| test | TF-IDF selection (= threshold, dev chose 0.0) | 37.7357 ± 0.0427 / 20.7888 ± 0.0502 / 30.6189 ± 0.0330 | 38.7605 ± 0.0612 / 21.4059 ± 0.0623 / 31.4785 ± 0.0470 |
 
 TF-IDF selection gives a small, consistent dev gain and no reliable test gain; details in [EXPERIMENTS.md](../../EXPERIMENTS.md#e061-seeds).
 
-E024 against E061's best seed (123), same script and cleaner; each model uses its own dev-locked threshold (E024 0.3, seed 123 0.0). Seed 123 is also above the seven-seed mean on test, so this pairing overstates the E061 advantage (see [EXPERIMENTS.md](../../EXPERIMENTS.md#e061-seeds)).
+E024 against E061's best seed (123) and the 7-seed mean, same script and cleaner; each model uses its own dev-locked threshold (E024 0.3, seed 123 0.0). Seed 123 is also above the seven-seed mean on test, so this pairing overstates the E061 advantage (see [EXPERIMENTS.md](../../EXPERIMENTS.md#e061-seeds)).
 
 Dev:
 
 | Model / decoder | Raw R1 | Raw R2 | Raw RL | Cleaned R1 | Cleaned R2 | Cleaned RL |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| E024 base (top-2 + trigram blocking) | 34.9792 | 18.1984 | 28.4216 | 36.0318 | 18.8008 | 29.3041 |
-| E024 TF-IDF selection | 35.0124 | 18.2499 | 28.4379 | 36.0719 | 18.8573 | 29.3265 |
-| E024 TF-IDF threshold (0.3) | 35.0128 | 18.2504 | 28.4383 | 36.0723 | 18.8578 | 29.3269 |
-| E061 seed 123 base (top-2 + trigram blocking) | 35.0280 | 18.1973 | 28.4559 | 36.0538 | 18.7849 | 29.3150 |
-| E061 seed 123 TF-IDF selection | 35.0512 | 18.2436 | 28.4688 | 36.0826 | 18.8355 | 29.3330 |
-| E061 seed 123 TF-IDF threshold (0.0) | 35.0512 | 18.2436 | 28.4688 | 36.0826 | 18.8355 | 29.3330 |
-| E061 7-seed mean base (top-2 + trigram blocking) | 34.9823 | 18.1308 | 28.4139 | 35.9638 | 18.6940 | 29.2374 |
-| E061 7-seed mean TF-IDF selection | 35.0049 | 18.1759 | 28.4249 | 35.9916 | 18.7433 | 29.2531 |
-| E061 7-seed mean TF-IDF threshold (0.0) | 35.0049 | 18.1759 | 28.4249 | 35.9916 | 18.7433 | 29.2531 |
+| E024 base (top-2 + trigram blocking) | 34.9794 | 18.1984 | 28.4215 | 36.0319 | 18.8008 | 29.3040 |
+| E024 TF-IDF selection | 35.0128 | 18.2498 | 28.4378 | 36.0722 | 18.8572 | 29.3264 |
+| E024 TF-IDF threshold (0.3) | 35.0132 | 18.2504 | 28.4381 | 36.0726 | 18.8578 | 29.3268 |
+| E061 seed 123 base (top-2 + trigram blocking) | 35.0282 | 18.1973 | 28.4558 | 36.0539 | 18.7849 | 29.3149 |
+| E061 seed 123 TF-IDF selection | 35.0514 | 18.2436 | 28.4687 | 36.0828 | 18.8355 | 29.3329 |
+| E061 seed 123 TF-IDF threshold (0.0) | 35.0514 | 18.2436 | 28.4687 | 36.0828 | 18.8355 | 29.3329 |
+| E061 7-seed mean base (top-2 + trigram blocking) | 34.9825 | 18.1308 | 28.4139 | 35.9640 | 18.6940 | 29.2373 |
+| E061 7-seed mean TF-IDF selection | 35.0051 | 18.1759 | 28.4248 | 35.9918 | 18.7433 | 29.2530 |
+| E061 7-seed mean TF-IDF threshold (0.0) | 35.0051 | 18.1759 | 28.4248 | 35.9918 | 18.7433 | 29.2530 |
 
 Test:
 
 | Model / decoder | Raw R1 | Raw R2 | Raw RL | Cleaned R1 | Cleaned R2 | Cleaned RL |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| E024 base (top-2 + trigram blocking) | 37.7152 | 20.7760 | 30.5320 | 38.7949 | 21.4241 | 31.4336 |
-| E024 TF-IDF selection | 37.7352 | 20.8233 | 30.5679 | 38.8178 | 21.4735 | 31.4742 |
-| E024 TF-IDF threshold (0.3) | 37.7346 | 20.8232 | 30.5677 | 38.8172 | 21.4734 | 31.4741 |
-| E061 seed 123 base (top-2 + trigram blocking) | 37.8197 | 20.8528 | 30.6708 | 38.8757 | 21.4885 | 31.5540 |
-| E061 seed 123 TF-IDF selection | 37.8236 | 20.8824 | 30.6771 | 38.8816 | 21.5197 | 31.5633 |
-| E061 seed 123 TF-IDF threshold (0.0) | 37.8236 | 20.8824 | 30.6771 | 38.8816 | 21.5197 | 31.5633 |
-| E061 7-seed mean base (top-2 + trigram blocking) | 37.7491 | 20.7692 | 30.6137 | 38.7707 | 21.3841 | 31.4686 |
-| E061 7-seed mean TF-IDF selection | 37.7357 | 20.7888 | 30.6189 | 38.7606 | 21.4060 | 31.4786 |
-| E061 7-seed mean TF-IDF threshold (0.0) | 37.7357 | 20.7888 | 30.6189 | 38.7606 | 21.4060 | 31.4786 |
+| E024 base (top-2 + trigram blocking) | 37.7152 | 20.7760 | 30.5320 | 38.7947 | 21.4241 | 31.4335 |
+| E024 TF-IDF selection | 37.7352 | 20.8233 | 30.5679 | 38.8177 | 21.4735 | 31.4741 |
+| E024 TF-IDF threshold (0.3) | 37.7346 | 20.8232 | 30.5677 | 38.8171 | 21.4734 | 31.4740 |
+| E061 seed 123 base (top-2 + trigram blocking) | 37.8197 | 20.8528 | 30.6708 | 38.8756 | 21.4884 | 31.5539 |
+| E061 seed 123 TF-IDF selection | 37.8236 | 20.8824 | 30.6771 | 38.8814 | 21.5196 | 31.5632 |
+| E061 seed 123 TF-IDF threshold (0.0) | 37.8236 | 20.8824 | 30.6771 | 38.8814 | 21.5196 | 31.5632 |
+| E061 7-seed mean base (top-2 + trigram blocking) | 37.7491 | 20.7692 | 30.6137 | 38.7706 | 21.3840 | 31.4685 |
+| E061 7-seed mean TF-IDF selection | 37.7357 | 20.7888 | 30.6189 | 38.7605 | 21.4059 | 31.4785 |
+| E061 7-seed mean TF-IDF threshold (0.0) | 37.7357 | 20.7888 | 30.6189 | 38.7605 | 21.4059 | 31.4785 |
 
 ## Cohort
 
