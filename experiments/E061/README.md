@@ -97,6 +97,21 @@ Test:
 | E061 7-seed mean TF-IDF selection | 37.7357 | 20.7888 | 30.6189 | 38.7605 | 21.4059 | 31.4785 |
 | E061 7-seed mean TF-IDF threshold (0.0) | 37.7357 | 20.7888 | 30.6189 | 38.7605 | 21.4059 | 31.4785 |
 
+## Length-only decoding
+
+The TF-IDF selection rule without its TF-IDF check: rank by score, keep sentences of 8-55 whitespace tokens, take the top two, restore source order. Run on every seed's saved logits; nothing tuned, dev and test scored once.
+
+| Split | Decoder | Raw R1 / R2 / RL (mean over 7 seeds) |
+| --- | --- | --- |
+| dev | Base: top-2 + trigram blocking | 34.9825 / 18.1308 / 28.4139 |
+| dev | TF-IDF selection | 35.0051 / 18.1759 / 28.4248 |
+| dev | Length-only | 35.0056 / 18.1757 / 28.4253 |
+| test | Base: top-2 + trigram blocking | 37.7491 / 20.7692 / 30.6137 |
+| test | TF-IDF selection | 37.7357 / 20.7888 / 30.6189 |
+| test | Length-only | 37.7335 / 20.7864 / 30.6170 |
+
+The TF-IDF check changes the selection in at most 2 of 10,972 documents per seed, so length-only and TF-IDF selection are practically the same decoder. Details and cleaned scores: [EXPERIMENTS.md](../../EXPERIMENTS.md#e061-length-only).
+
 ## Cohort
 
 Uses [`datasets/bundles/liputan6_full_193702/`](../../datasets/bundles/README.md) under the lock [`datasets/locks/liputan6_train_193702/`](../../datasets/locks/liputan6_train_193702/README.md): 193,702 train, 10,972 dev and 10,972 test documents. Manifest SHA-256 `2b63fa6b637047387b28fd54640e32dd4351c04e6b506569d3677affd814f7f8`; bundle manifest `c47d2997972441506c6d22d35c7a4eefdb385511f610cf1a117a17b36701cbf0`.
@@ -107,6 +122,7 @@ Uses [`datasets/bundles/liputan6_full_193702/`](../../datasets/bundles/README.md
 - `runs/smatch-s{7,43,45,123,2024,2026}/` - the six seed-study runs (same layout).
 - `analyses/seed-study/` - seed-study summary and the notebook copy that produced it.
 - `analyses/seed-decoding/s{7,43,45,123,2024,2026}/` - base, TF-IDF selection and TF-IDF threshold decodings per seed.
+- `analyses/decoding-length-only/` - 8-55-token filter without the TF-IDF check, all seven seeds, dev and test (`summary.json`, per-seed selections, script copy in `source/`).
 - `analyses/decoding-selection/` - base, TF-IDF selection and TF-IDF threshold decodings on dev and test (`summary.json`, per-document selections, script copy in `source/`).
 
 Every run folder follows the layout in [experiments/README.md](../README.md#run-folder-layout).
