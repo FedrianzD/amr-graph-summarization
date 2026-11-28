@@ -1,94 +1,53 @@
+# Only code, notebooks and READMEs go to the remote. Data, bundles, run outputs,
+# results and agent tools stay on this machine.
+
+# Local-only folders
+/archive/
+/tools/
+/data/
+
+# Datasets and experiments: keep READMEs only
+/datasets/**
+!/datasets/**/
+!/datasets/**/README.md
+/experiments/**
+!/experiments/**/
+!/experiments/**/README.md
+
 # Python and notebook caches
-venv*/
-.venv/
 __pycache__/
 *.py[cod]
 .ipynb_checkpoints/
 .pytest_cache/
-.mypy_cache/
-.ruff_cache/
-*.egg-info/
 
-# Local datasets and reproducible pipeline outputs
-/data/liputan6/
-/artifacts/*
-!/artifacts/reports/
-/runs/
-# Experiment outputs: keep configs, metrics, READMEs and frozen source; ignore weights, per-document
-# predictions, prepared inputs, logs and the large cohort manifests copied into every run.
-/experiments/**/checkpoint/
-/experiments/**/predictions/
-/experiments/**/inputs/
-/datasets/bundles/*
-!/datasets/bundles/README.md
-/experiments/**/logs/
-/experiments/**/history/
-/experiments/**/*split_manifest*.json
-/experiments/**/predictions*.json
-/experiments/**/*_logits.json
-/experiments/**/*.jsonl
-/experiments/**/*.xlsx
-/artifacts/reports/**/*.pdf
-/studies/*
-!/studies/README.md
-
-# Agent-generated outputs (logs, plans, receipts)
-/tools/artifacts/
-
-# Generated arrays, databases, datasets, checkpoints, and upload bundles.
-# Keep code and small experiment descriptions in Git, not binary run artifacts.
-*.npy
-*.npz
-*.sqlite
-*.sqlite-wal
-*.sqlite-shm
-*.sqlite-journal
-*.db
-*.db-wal
-*.db-shm
-*.parquet
-*.arrow
+# Data formats that never belong in Git, wherever they appear
 *.pt
 *.pth
 *.ckpt
 *.safetensors
+*.npy
+*.npz
+*.sqlite
+*.db
+*.parquet
+*.jsonl
+*.csv
+*.xlsx
 *.zip
-*.tar
-*.tar.gz
-*.tgz
-*.gz
-*.7z
-*.pkl
-*.pickle
-*.h5
+*.joblib
 *.log
-*.tmp
-*.bak
-nohup.out
 
-# Local models, training data, caches, and run outputs
-/.cache/
-/ds/
-/data/models/
-/outputs/
-/finetune/.cache/
-/finetune/outputs/
-/archive/finetune/.cache/
-/archive/finetune/outputs/
-
-# Authentication and local environment settings (never commit secrets).
+# Authentication and local settings (never commit secrets)
 .env
 .env.*
-!.env.example
 kaggle.json
 application_default_credentials.json
 service-account*.json
 service_account*.json
-
-# Local editor settings and diagnostic notes
 /.vscode/
 /.idea/
 /.claude/
-/archive/notes/PENMAN_WARNINGS.md
+venv*/
+.venv/
 Thumbs.db
 .DS_Store

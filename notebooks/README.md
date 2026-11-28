@@ -1,27 +1,23 @@
 # Notebooks
 
-The maintained workflow notebooks live in [`liputan6/`](liputan6/README.md).
-They remain self-contained so they can be uploaded to Kaggle or GCP without
-importing project scripts (the AMR parser still needs the custom model modules).
+Colab notebooks for the two main experiments. Each experiment has a training and
+an inference notebook. They read the data from Google Drive (see
+[datasets/README.md](../datasets/README.md)) and need nothing else from this repository.
 
-| Task | Notebook |
-| --- | --- |
-| Parse AMR, one file per document, Kaggle | [Document parser](liputan6/kaggle/amr_parse_id2id_abdi_kaggle_documents.ipynb) |
-| Parse AMR, GCP/local GPU | [GCP parser](liputan6/gcp/amr_parse_id2id_abdi_gcp_fixed.ipynb) |
-| Build SMATCH adjacency, Kaggle | [Kaggle adjacency](liputan6/kaggle/build_smatch_adjacency_kaggle.ipynb) |
-| Build SMATCH adjacency, GCP | [GCP adjacency](liputan6/gcp/build_smatch_adjacency_gcp.ipynb) |
-| Compare extractive oracle with SMATCH | `scripts/liputan6/graphs/check_extractive_vs_smatch.py --help` |
-| Pilot PyG GCN training | [Training](liputan6/local/train_gcn.ipynb) |
+| Notebook | What it does | Runtime |
+| --- | --- | --- |
+| [`e061_train.ipynb`](e061_train.ipynb) | E061: trains the extractive sentence GCN (SBERT + SMATCH graph), keeps the best dev epoch | Colab GPU, High-RAM; ~20 min on an L4 |
+| [`e061_inference.ipynb`](e061_inference.ipynb) | scores an E061 checkpoint on dev and test, writes per-article summaries | any GPU; ~10 min |
+| [`indot5_train.ipynb`](indot5_train.ipynb) | IndoT5 + sentence GCN abstractive model (Lina's pipeline); resumes after a disconnect | A100/L4 recommended; T4 ~5 h per epoch |
+| [`indot5_inference.ipynb`](indot5_inference.ipynb) | generates summaries with an IndoT5 checkpoint and scores dev and test | GPU; 1–2 h per split on a T4 |
 
-Single-document inspection is in
-[`diagnostics/document_pairwise_smatch.ipynb`](diagnostics/document_pairwise_smatch.ipynb).
-Older parsers, temporary experiments, the upstream demo, and all XLSum notebooks
-are preserved in [`../archive/`](../archive/README.md), not active entry points.
+## Before running
 
-Edit explicit input/output paths in each notebook before running. Do not assume
-the GCP and Kaggle variants accept identical graph layouts. Test a few documents
-before a full run. Local notebooks must use the `generate_amr` Conda kernel.
+1. Put the bundles on Drive (the folder `datasets/drive_upload/` of this project).
+2. In the first code cell set `DATA` to that Drive folder, and `BUNDLE` to the bundle to use:
+   `liputan6_full_193702`, `liputan6_noabsent_51290` or `liputan6_absent20_130531`.
+3. Run all cells. Outputs go to `DATA/runs/...`.
 
-```powershell
-conda run --name generate_amr jupyter notebook notebooks/diagnostics/document_pairwise_smatch.ipynb
-```
+Every notebook first checks `split_manifest.json` against `lock.json`, so a run
+always uses exactly the locked documents. ROUGE is macro-averaged F1 without
+stemming in all four notebooks.
