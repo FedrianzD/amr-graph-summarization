@@ -15,7 +15,7 @@ originally run on XL-Sum. The ablation is the same run with `USE_GCN = False`.
 | Training | 3 epochs, batch 8 × 2, AdamW LR 3e-4 (GCN 1e-3), 5% warm-up, fp32 |
 | Decoding | beam 4, no repeated trigrams, max 64 new tokens |
 | Selection | best dev ROUGE-1 over all 10,972 dev articles |
-| Notebooks | [`indot5_train.ipynb`](../../notebooks/indot5_train.ipynb), [`indot5_inference.ipynb`](../../notebooks/indot5_inference.ipynb) |
+| Notebooks | [`indot5_train.ipynb`](../../notebooks/indot5_train.ipynb) (Colab), [`indot5_train_kaggle.ipynb`](../../notebooks/indot5_train_kaggle.ipynb) (Kaggle), [`indot5_inference.ipynb`](../../notebooks/indot5_inference.ipynb) |
 
 ## Results (macro ROUGE F1 × 100)
 
