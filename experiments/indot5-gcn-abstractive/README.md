@@ -10,12 +10,12 @@ originally run on XL-Sum. The ablation is the same run with `USE_GCN = False`.
 | | |
 | --- | --- |
 | Model | `Wikidepia/IndoT5-base`, prefix `ringkas: `, 512 source / 64 target tokens |
-| Graph (`hybrid_tadaptive`) | edge if SBERT cosine > max(mean − std, 0) or shared TF-IDF vocabulary; weight 0.5 × cosine + 0.5 × TF-IDF |
+| Graph (`GRAPH`) | `hybrid_tadaptive`: edge if SBERT cosine > max(mean − std, 0) or shared TF-IDF vocabulary, weight 0.5 × cosine + 0.5 × TF-IDF. `amr_smatch`: the SMATCH similarity of the sentences' AMR graphs |
 | Fusion | sentence nodes = mean of their token states → 2-layer GCN → zero-initialised projection, added to every token through a sigmoid gate |
 | Training | 3 epochs, batch 8 × 2, AdamW LR 3e-4 (GCN 1e-3), 5% warm-up, fp32 |
 | Decoding | beam 4, no repeated trigrams, max 64 new tokens |
 | Selection | best dev ROUGE-1 over all 10,972 dev articles |
-| Notebooks | [`indot5_train.ipynb`](../../notebooks/indot5_train.ipynb) (Colab), [`indot5_train_kaggle.ipynb`](../../notebooks/indot5_train_kaggle.ipynb) (Kaggle), [`indot5_inference.ipynb`](../../notebooks/indot5_inference.ipynb) |
+| Notebooks | [`indot5_train_kaggle.ipynb`](../../notebooks/indot5_train_kaggle.ipynb) (Kaggle), [`indot5_train.ipynb`](../../notebooks/indot5_train.ipynb) and [`indot5_inference.ipynb`](../../notebooks/indot5_inference.ipynb) (Colab, same flow) |
 
 ## Results (macro ROUGE F1 × 100)
 
@@ -33,6 +33,7 @@ the `USE_GCN = False` baseline, which has not been run yet.
 ## Planned runs
 
 - Baseline: `USE_GCN = False` on `liputan6_full_193702`.
+- AMR graph: `GRAPH = "amr_smatch"`.
 - Training data without AMR-hallucinated entities: `liputan6_noabsent_51290` and
-  `liputan6_absent20_130531` (same dev/test). Note that `hybrid_tadaptive` itself does
-  not read AMR, so these bundles test the effect of the document selection only.
+  `liputan6_absent20_130531` (same dev/test). With `hybrid_tadaptive` the graph does not
+  read AMR, so these bundles then test the document selection only.

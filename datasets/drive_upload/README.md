@@ -15,6 +15,6 @@ Each bundle holds `split_manifest.json`, `lock.json`, the `.pt` shards (SBERT em
 SMATCH adjacency, sentences, reference, oracle labels), `articles/*.jsonl` and
 `checksums.json` (SHA-256 of every file). Dev and test are identical in all three.
 
-The IndoT5 checkpoint (`indot5_gcn_hybrid_tadaptive_3ep_s42`) is not included; to run
-`indot5_inference.ipynb` on it, put its `checkpoint/best` folder (`t5/`, `graph_fusion.pt`)
-in `checkpoints/indot5_gcn_hybrid_tadaptive_3ep_s42/`.
+The IndoT5 run `indot5_gcn_hybrid_tadaptive_3ep_s42` is not included. To score it with
+`indot5_inference.ipynb`, copy its Kaggle output folder `indot5-gcn-abstractive/` here and
+move `runs/indot5_gcn_hybrid_tadaptive_3ep_s42` to `runs/liputan6_full_193702/indot5_gcn_hybrid_tadaptive_3ep_s42`.
