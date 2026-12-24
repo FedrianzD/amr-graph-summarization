@@ -1,2 +1,54 @@
+# Only code, notebooks and READMEs go to the remote. Data, bundles, run outputs,
+# results and agent tools stay on this machine.
+
+# Local-only folders and agent instructions
+/AGENTS.md
+/archive/
+/tools/
+/data/
+
+# Datasets and experiments: keep READMEs only
+/datasets/**
+!/datasets/**/
+!/datasets/**/README.md
+/experiments/**
+!/experiments/**/
+!/experiments/**/README.md
+
+# Python and notebook caches
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Data formats that never belong in Git, wherever they appear
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.npy
+*.npz
+*.sqlite
+*.db
+*.parquet
+*.jsonl
+*.csv
+*.xlsx
+*.zip
+*.joblib
+*.log
+
+# Authentication and local settings (never commit secrets)
+.env
+.env.*
+kaggle.json
+application_default_credentials.json
+service-account*.json
+service_account*.json
+/.vscode/
+/.idea/
+/.claude/
 venv*/
-__pycache__
+.venv/
+Thumbs.db
+.DS_Store
