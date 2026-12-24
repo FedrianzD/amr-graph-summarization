@@ -22,8 +22,22 @@ originally run on XL-Sum. The ablation is the same run with `USE_GCN = False`.
 | Run | Bundle | Dev R1 | Dev R2 | Dev RL | Test R1 | Test R2 | Test RL |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
 | `indot5_gcn_hybrid_tadaptive_3ep_s42` | `liputan6_full_193702` | 37.1037 | 19.2729 | 31.0777 | 40.6902 | 22.7931 | 34.1263 |
+| `indot5_gcn_amr_smatch_3ep_s42` | `liputan6_full_193702` | 36.9711 | 19.2091 | 30.8825 | 40.7101 | 22.8273 | 34.1350 |
+| `indot5_gcn_amr_smatch_absent20_3ep_s42` | `liputan6_absent20_130531` | 36.8990 | 19.0901 | 30.7975 | 40.0475 | 22.2437 | 33.4782 |
+| `indot5_gcn_amr_smatch_noabsent_3ep_s42` | `liputan6_noabsent_51290` | 37.0265 | 19.1657 | 30.7330 | 39.9685 | 22.0715 | 33.1359 |
 
-Single seed, Kaggle Tesla T4. The checkpoint is in that run's Kaggle output.
+Single seed, Kaggle Tesla T4. The checkpoints are in each run's Kaggle output.
+
+The two graphs score almost the same. In both full-data runs the fusion gate collapses
+after epoch 1 (`gate_mean` per epoch: `hybrid_tadaptive` 0.088 → 4e-7 → 3e-9,
+`amr_smatch` 0.087 → 2e-6 → 7e-7), so the best (epoch-3) checkpoints barely use the
+graph. On the filtered bundles the gate stays higher (`absent20` 0.111 → 4e-4 → 4e-4,
+best epoch 2; `noabsent` 0.206 → 0.018 → 0.020, best epoch 1). Filtering costs about
+0.7 test ROUGE-1 but leaves fewer entities in the summaries that are absent from the
+article.
+
+Named entities in the generated summaries are checked against the articles in
+[docs/summary_entity_check.md](../../docs/summary_entity_check.md).
 
 An earlier 5-epoch run on the 116,663-document cohort showed the fusion gate
 collapsing after epoch 1 (`gate_mean` 0.145 → ~0), i.e. the decoder stopped using
@@ -33,7 +47,5 @@ the `USE_GCN = False` baseline, which has not been run yet.
 ## Planned runs
 
 - Baseline: `USE_GCN = False` on `liputan6_full_193702`.
-- AMR graph: `GRAPH = "amr_smatch"`.
-- Training data without AMR-hallucinated entities: `liputan6_noabsent_51290` and
-  `liputan6_absent20_130531` (same dev/test). With `hybrid_tadaptive` the graph does not
-  read AMR, so these bundles then test the document selection only.
+- `hybrid_tadaptive` on `liputan6_noabsent_51290` and `liputan6_absent20_130531`: the
+  graph does not read AMR, so these runs test the document selection alone.

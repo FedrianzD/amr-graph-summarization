@@ -5,18 +5,24 @@ embeddings and AMR (Abstract Meaning Representation) graphs.
 
 Two main experiments:
 
-| Experiment | Task | Notebooks | Result (test R1 / R2 / RL) |
-| --- | --- | --- | --- |
-| [E061](experiments/E061/README.md) | extractive: sentence GCN over a SMATCH (AMR similarity) graph | `e061_train`, `e061_inference` | 37.71 / 20.71 / 30.57 |
-| [IndoT5 + GCN](experiments/indot5-gcn-abstractive/README.md) | abstractive: IndoT5 with a sentence GCN fused into the encoder | `indot5_train`, `indot5_inference` | 40.69 / 22.79 / 34.13 |
+| Experiment | Task | Notebooks | Run | Test R1 / R2 / RL |
+| --- | --- | --- | --- | --- |
+| [E061](experiments/E061/README.md) | extractive: sentence GCN over a SMATCH (AMR similarity) graph | `e061_train`, `e061_inference` | seed 42 | 37.71 / 20.71 / 30.57 |
+| | | | mean of 7 seeds | 37.75 / 20.77 / 30.61 |
+| [IndoT5 + GCN](experiments/indot5-gcn-abstractive/README.md) | abstractive: IndoT5 with a sentence GCN fused into the encoder | `indot5_train`, `indot5_inference` | `hybrid_tadaptive` graph, seed 42 | 40.69 / 22.79 / 34.13 |
+| | | | `amr_smatch` graph, seed 42 | 40.71 / 22.83 / 34.14 |
+
+Scores are macro ROUGE F1 × 100 on the 10,972 test articles; all runs trained on the full
+193,702 articles. The two IndoT5 graphs differ by too little to rank them from one seed each.
 
 ## Layout
 
 ```
 notebooks/     Colab notebooks: training and inference for each experiment
-scripts/data/  cohort locks, AMR entity audit and filter, bundle builder
+scripts/data/  cohort locks, AMR entity audit and filter, bundle builder, summary entity check
 datasets/      README: bundle naming convention and contents (data files are local / on Drive)
 experiments/   one README per experiment: question, setup, results
+docs/          named entities in the generated summaries: method and results
 ```
 
 ## Running
