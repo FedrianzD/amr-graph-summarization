@@ -1,7 +1,8 @@
 # Only code, notebooks and READMEs go to the remote. Data, bundles, run outputs,
 # results and agent tools stay on this machine.
 
-# Local-only folders
+# Local-only folders and agent instructions
+/AGENTS.md
 /archive/
 /tools/
 /data/
