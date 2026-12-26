@@ -2,7 +2,7 @@
 
 **Question:** does a sentence GCN fused into the IndoT5 encoder improve abstractive
 summarization on Liputan6? It is a port of Lina's IndoT5 + GCN pipeline
-([README_ABS](https://github.com/linamardiana19/sbert-gcn/blob/main/README_ABS.md)),
+([gcn-summarization](https://github.com/linamardiana19/gcn-summarization/blob/main/docs/05_abstractive_experiments.md)),
 originally run on XL-Sum. The ablation is the same run with `USE_GCN = False`.
 
 ## Setup

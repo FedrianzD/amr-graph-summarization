@@ -14,7 +14,7 @@ else from this repository.
 
 ## Colab
 
-1. Put the bundles on Drive (the folder `datasets/drive_upload/` of this project).
+1. Put the bundle folder on Google Drive.
 2. In the first code cell set `DATA` to that Drive folder and `BUNDLE` to the bundle:
    `liputan6_full_193702`, `liputan6_noabsent_51290` or `liputan6_absent20_130531`.
 3. Run all cells. E061 writes to `DATA/runs/...`; IndoT5 writes to `DATA/indot5-gcn-abstractive/runs/<bundle>/<run name>/`

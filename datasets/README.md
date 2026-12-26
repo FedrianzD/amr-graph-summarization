@@ -35,8 +35,8 @@ new bundle.
 | `liputan6_noabsent_51290` | `liputan6_train_51290` | 51,290 | 10,972 | 10,972 | IndoT5 (filtered training data) |
 | `liputan6_absent20_130531` | `liputan6_train_130531` | 130,531 | 10,972 | 10,972 | IndoT5 (filtered training data) |
 
-The bundles are stored in the project's shared Google Drive, not in this repository. Each
-bundle folder contains everything a notebook needs for training:
+The bundles are not included in this repository. Each bundle folder contains everything a
+notebook needs for training:
 
 | File | Contents |
 | --- | --- |
@@ -50,6 +50,8 @@ Shards are not always in manifest order; the notebooks order documents by `split
 
 ## How the bundles were made
 
+These steps are a record. Their input data is not included in this repository.
+
 1. `datasets/bundles/liputan6_full_193702/` is the original E061 bundle (built from Lina's
    SBERT features, the SMATCH adjacency matrices and the canonical articles).
 2. The two filtered training lists come from the AMR named-entity audit:
@@ -60,8 +62,9 @@ Shards are not always in manifest order; the notebooks order documents by `split
    conda run --name generate_amr python scripts/data/lock_training_dataset.py --create --lock-dir datasets/locks/liputan6_train_51290 --manifest noabsent.json
    ```
 
-3. Each Drive bundle is written from its lock. Records are copied, never recomputed;
-   unchanged files are hard links, so the copies take no extra disk space:
+3. Each bundle is written from its lock to `datasets/drive_upload/<bundle>/`, which Git
+   ignores. Records are copied, never recomputed; unchanged files are hard links, so the
+   copies take no extra disk space:
 
    ```powershell
    conda run --name generate_amr python scripts/data/make_drive_bundle.py --lock-dir datasets/locks/liputan6_train_51290 --name liputan6_noabsent_51290
