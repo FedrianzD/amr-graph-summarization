@@ -35,8 +35,8 @@ new bundle.
 | `liputan6_noabsent_51290` | `liputan6_train_51290` | 51,290 | 10,972 | 10,972 | IndoT5 (filtered training data) |
 | `liputan6_absent20_130531` | `liputan6_train_130531` | 130,531 | 10,972 | 10,972 | IndoT5 (filtered training data) |
 
-The shared Google Drive copy is [`drive_upload/`](drive_upload/README.md). Each bundle
-folder there is self-contained:
+The bundles are stored in the project's shared Google Drive, not in this repository. Each
+bundle folder contains everything a notebook needs for training:
 
 | File | Contents |
 | --- | --- |
