@@ -87,8 +87,8 @@ Each notebook needs a GPU and a [data bundle](#data), and nothing else from this
 
 | | Train | Score a trained model |
 | --- | --- | --- |
-| E061 | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/FedrianzD/generate_amr/blob/main/notebooks/e061_train.ipynb) about 20 minutes on an L4 | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/FedrianzD/generate_amr/blob/main/notebooks/e061_inference.ipynb) about 10 minutes |
-| IndoT5 + GCN | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/FedrianzD/generate_amr/blob/main/notebooks/indot5_train.ipynb) or [Kaggle](notebooks/README.md#kaggle), about 5 hours per epoch on a T4 | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/FedrianzD/generate_amr/blob/main/notebooks/indot5_inference.ipynb) 1–2 hours per split on a T4 |
+| E061 | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/FedrianzD/amr-graph-summarization/blob/main/notebooks/e061_train.ipynb) about 20 minutes on an L4 | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/FedrianzD/amr-graph-summarization/blob/main/notebooks/e061_inference.ipynb) about 10 minutes |
+| IndoT5 + GCN | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/FedrianzD/amr-graph-summarization/blob/main/notebooks/indot5_train.ipynb) or [Kaggle](notebooks/README.md#kaggle), about 5 hours per epoch on a T4 | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/FedrianzD/amr-graph-summarization/blob/main/notebooks/indot5_inference.ipynb) 1–2 hours per split on a T4 |
 
 1. Put the bundle in Google Drive.
 2. In the notebook, set `DATA` to the folder that contains the bundle.
@@ -100,8 +100,8 @@ Each notebook needs a GPU and a [data bundle](#data), and nothing else from this
 <summary>Local setup for the data scripts</summary>
 
 ```bash
-git clone https://github.com/FedrianzD/generate_amr.git
-cd generate_amr
+git clone https://github.com/FedrianzD/amr-graph-summarization.git
+cd amr-graph-summarization
 conda create --name generate_amr python=3.10 pip
 conda run --name generate_amr python -m pip install -r requirements.txt
 ```
