@@ -13,7 +13,7 @@
 Verify the manifest a run will consume:
 
 ```powershell
-conda run --name generate_amr python scripts/data/lock_training_dataset.py --lock-dir datasets/locks/liputan6_train_193702 --manifest datasets/bundles/liputan6_full_193702/split_manifest.json
+conda run --name amr-graph-summarization python scripts/data/lock_training_dataset.py --lock-dir datasets/locks/liputan6_train_193702 --manifest datasets/bundles/liputan6_full_193702/split_manifest.json
 ```
 
 Add `--verify-inputs` to rehash the canonical articles and AMR rows (slower). Any selected document with a missing input must stop training rather than shrink the cohort. Created with `--create` from `lock_training_dataset.py`, which now takes the cohort size from the manifest.

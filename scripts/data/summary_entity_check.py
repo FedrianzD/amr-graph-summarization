@@ -17,7 +17,7 @@ Outputs go to ``<run>/analyses/entities/``: ``{split}_summary.json`` and
 ``{split}_flagged.xlsx`` (generated entities not found exactly in the article).
 
 Usage:
-  conda run --name generate_amr python scripts/data/summary_entity_check.py \
+  conda run --name amr-graph-summarization python scripts/data/summary_entity_check.py \
       --runs experiments/indot5-gcn-abstractive/runs/indot5_gcn_amr_smatch_3ep_s42 \
       --articles datasets/drive_upload/liputan6_full_193702/articles
 """

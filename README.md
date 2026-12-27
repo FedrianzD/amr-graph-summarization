@@ -1,4 +1,8 @@
+<div align="center">
+
 # Graph-Based Summarization of Indonesian News with AMR
+
+**Does knowing how the sentences of an article relate to each other help a model summarize it?**
 
 [![Python 3.10](https://img.shields.io/badge/python-3.10-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![PyTorch 2.4+](https://img.shields.io/badge/PyTorch-2.4%2B-EE4C2C?logo=pytorch&logoColor=white)](https://pytorch.org/)
@@ -6,13 +10,14 @@
 [![Dataset: Liputan6](https://img.shields.io/badge/dataset-Liputan6-2E7D32)](https://aclanthology.org/2020.aacl-main.60/)
 [![License: non-commercial research](https://img.shields.io/badge/license-non--commercial%20research-lightgrey)](LICENSE)
 
-Does knowing how the sentences of an article relate to each other help a model summarize it?
-This repository tests that on the Indonesian news dataset Liputan6. Each article becomes a
-graph with one node per sentence, and a graph convolutional network (GCN) passes information
+[Overview](#overview) · [Models](#models) · [Results](#results) · [Getting started](#getting-started) · [Data](#data) · [Documentation](#documentation) · [License](#license)
+
+</div>
+
+This repository tests that question on the Indonesian news dataset Liputan6. Each article becomes
+a graph with one node per sentence, and a graph convolutional network (GCN) passes information
 between similar sentences. Similarity is measured on the sentences' meaning, using Abstract
 Meaning Representation (AMR), or on their text.
-
-[Overview](#overview) · [Models](#models) · [Results](#results) · [Getting started](#getting-started) · [Data](#data) · [Documentation](#documentation) · [License](#license)
 
 ## Overview
 
@@ -102,8 +107,8 @@ Each notebook needs a GPU and a [data bundle](#data), and nothing else from this
 ```bash
 git clone https://github.com/FedrianzD/amr-graph-summarization.git
 cd amr-graph-summarization
-conda create --name generate_amr python=3.10 pip
-conda run --name generate_amr python -m pip install -r requirements.txt
+conda create --name amr-graph-summarization python=3.10 pip
+conda run --name amr-graph-summarization python -m pip install -r requirements.txt
 ```
 
 The scripts are described in [scripts/README.md](scripts/README.md). They need the project's AMR data,

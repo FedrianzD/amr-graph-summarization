@@ -7,7 +7,7 @@ every document with at least one. Dev and test are copied unchanged, and the
 kept train IDs stay in the original lock order.
 
 Usage:
-  conda run --name generate_amr python scripts/data/filter_absent_entities.py \
+  conda run --name amr-graph-summarization python scripts/data/filter_absent_entities.py \
       --max-share 0 --out tmp/noabsent_manifest.json
 Then lock the result with lock_training_dataset.py --create.
 """
