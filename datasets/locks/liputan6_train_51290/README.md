@@ -5,12 +5,12 @@ Train documents of [`liputan6_train_193702`](../liputan6_train_193702/README.md)
 Made on 2026-11-28 with:
 
 ```powershell
-conda run --name generate_amr python scripts/data/filter_absent_entities.py --max-share 0 --out noabsent.json
-conda run --name generate_amr python scripts/data/lock_training_dataset.py --create --lock-dir datasets/locks/liputan6_train_51290 --manifest noabsent.json
+conda run --name amr-graph-summarization python scripts/data/filter_absent_entities.py --max-share 0 --out noabsent.json
+conda run --name amr-graph-summarization python scripts/data/lock_training_dataset.py --create --lock-dir datasets/locks/liputan6_train_51290 --manifest noabsent.json
 ```
 
 Verify:
 
 ```powershell
-conda run --name generate_amr python scripts/data/lock_training_dataset.py --lock-dir datasets/locks/liputan6_train_51290 --manifest datasets/drive_upload/liputan6_noabsent_51290/split_manifest.json
+conda run --name amr-graph-summarization python scripts/data/lock_training_dataset.py --lock-dir datasets/locks/liputan6_train_51290 --manifest datasets/drive_upload/liputan6_noabsent_51290/split_manifest.json
 ```

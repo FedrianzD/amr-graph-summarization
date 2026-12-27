@@ -57,9 +57,9 @@ These steps are a record. Their input data is not included in this repository.
 2. The two filtered training lists come from the AMR named-entity audit:
 
    ```powershell
-   conda run --name generate_amr python scripts/data/filter_absent_entities.py --max-share 0 --out noabsent.json
-   conda run --name generate_amr python scripts/data/filter_absent_entities.py --max-share 0.2 --out absent20.json
-   conda run --name generate_amr python scripts/data/lock_training_dataset.py --create --lock-dir datasets/locks/liputan6_train_51290 --manifest noabsent.json
+   conda run --name amr-graph-summarization python scripts/data/filter_absent_entities.py --max-share 0 --out noabsent.json
+   conda run --name amr-graph-summarization python scripts/data/filter_absent_entities.py --max-share 0.2 --out absent20.json
+   conda run --name amr-graph-summarization python scripts/data/lock_training_dataset.py --create --lock-dir datasets/locks/liputan6_train_51290 --manifest noabsent.json
    ```
 
 3. Each bundle is written from its lock to `datasets/drive_upload/<bundle>/`, which Git
@@ -67,13 +67,13 @@ These steps are a record. Their input data is not included in this repository.
    copies take no extra disk space:
 
    ```powershell
-   conda run --name generate_amr python scripts/data/make_drive_bundle.py --lock-dir datasets/locks/liputan6_train_51290 --name liputan6_noabsent_51290
+   conda run --name amr-graph-summarization python scripts/data/make_drive_bundle.py --lock-dir datasets/locks/liputan6_train_51290 --name liputan6_noabsent_51290
    ```
 
 Verify a manifest against its lock before training:
 
 ```powershell
-conda run --name generate_amr python scripts/data/lock_training_dataset.py --lock-dir datasets/locks/liputan6_train_193702 --manifest datasets/drive_upload/liputan6_full_193702/split_manifest.json
+conda run --name amr-graph-summarization python scripts/data/lock_training_dataset.py --lock-dir datasets/locks/liputan6_train_193702 --manifest datasets/drive_upload/liputan6_full_193702/split_manifest.json
 ```
 
 ## Absent-entity filter

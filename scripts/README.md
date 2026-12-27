@@ -2,7 +2,7 @@
 
 Data preparation for the bundles used by the notebooks, and a check of the generated
 summaries. Run from the repository
-root with `conda run --name generate_amr python scripts/data/<script>.py --help`.
+root with `conda run --name amr-graph-summarization python scripts/data/<script>.py --help`.
 
 | Script | Purpose |
 | --- | --- |

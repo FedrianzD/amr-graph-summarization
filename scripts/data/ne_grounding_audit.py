@@ -13,7 +13,7 @@ whole-token match). Each name mention is classified as:
              "United Nations" for "PBB" also land here.
 
 Usage:
-  conda run --name generate_amr python scripts/data/ne_grounding_audit.py \
+  conda run --name amr-graph-summarization python scripts/data/ne_grounding_audit.py \
       --db data/liputan6/amr_graphs/sqlite/dev.sqlite --split dev \
       --manifest datasets/locks/liputan6_train_193702/split_manifest.json
 """

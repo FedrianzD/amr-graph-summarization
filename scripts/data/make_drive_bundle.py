@@ -13,7 +13,7 @@ unchanged (dev/test, or everything for the full cohort) are hard links, so a
 new bundle only costs the space of its filtered train files.
 
 Usage:
-  conda run --name generate_amr python scripts/data/make_drive_bundle.py \
+  conda run --name amr-graph-summarization python scripts/data/make_drive_bundle.py \
       --lock-dir datasets/locks/liputan6_train_51290 --name liputan6_noabsent_51290
 """
 import argparse
